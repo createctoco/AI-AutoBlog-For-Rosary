@@ -1,121 +1,18 @@
-{{/* Override: sticky thin header bar, full-width深色背景 */}}
-<style>
-  /* 页面内容区：≥1440px 限制最大宽度 1440px */
-  @media (min-width: 1440px) {
-    .max-w-7xl {
-      max-width: 1440px !important;
-    }
-  }
-  /* 导航栏：≥1920px 限制最大宽度 1920px */
-  @media (min-width: 1920px) {
-    header .main-menu {
-      max-width: 1920px !important;
-      margin-left: auto !important;
-      margin-right: auto !important;
-    }
-  }
-  /* 小于 1440px 时保持全宽自适应 */
-</style>
-<header class="sticky top-0 z-50 bg-neutral-100 dark:bg-neutral-800 border-b border-neutral-300 dark:border-neutral-600 shadow-sm">
-  <div class="main-menu flex items-center w-full gap-2 py-px px-4">
-    {{ if .Site.Params.Logo }}
-      {{ $logo := resources.Get .Site.Params.Logo }}
-      {{ if $logo }}
-        <div>
-          <a href="{{ "" | relLangURL }}" class="flex">
-            <span class="sr-only">{{ .Site.Title | markdownify }}</span>
-            {{ if eq $logo.MediaType.SubType "svg" }}
-              <span class="logo object-scale-down object-left nozoom">
-                {{ $logo.Content | safeHTML }}
-              </span>
-            {{ else }}
-              <img
-                src="{{ $logo.RelPermalink }}"
-                width="{{ div $logo.Width 2 }}"
-                height="{{ div $logo.Height 2 }}"
-                class="logo max-h-8 max-w-8 object-scale-down object-left nozoom"
-                alt="">
-            {{ end }}
-          </a>
-        </div>
-      {{ end }}
-    {{ end }}
-    {{ if not .Site.Params.disableTextInHeader | default true }}
-      <a href="{{ "" | relLangURL }}" class="text-base truncate min-w-0 shrink">
-        {{ site.Params.brandName | default .Site.Title | safeHTML }}
-      </a>
-    {{ end }}
-    <div class="flex items-center ms-auto">
-      <div class="hidden md:flex">
+<header class="rs-site-header">
+  <div class="main-menu">
+    <a class="rs-logo" href="{{ "" | relLangURL }}" aria-label="RosarySupply home">
+      <span class="rs-logo-word" aria-hidden="true">
+        <span class="rs-logo-primary">Rosary</span><span class="rs-logo-secondary">Supply</span>
+      </span>
+    </a>
+
+    <div class="rs-main-navigation">
+      <div class="rs-desktop-navigation">
         {{ partial "header/components/desktop-menu.html" . }}
       </div>
-      <div class="flex md:hidden">
+      <div class="rs-mobile-navigation">
         {{ partial "header/components/mobile-menu.html" . }}
       </div>
     </div>
   </div>
 </header>
-
-{{ if .Site.Menus.subnavigation }}
-  <div
-    class="main-menu flex pb-3 flex-col items-end justify-between md:justify-start space-x-3 {{ if .Site.Params.Logo }}
-      -mt-[15px]
-    {{ end }}">
-    <div class="hidden md:flex items-center space-x-5">
-      {{ range .Site.Menus.subnavigation }}
-        <a
-          href="{{ .URL }}"
-          {{ if or (strings.HasPrefix .URL "http:" ) (strings.HasPrefix .URL "https:" ) }}
-            target="_blank"
-          {{ end }}
-          class="flex items-center bf-icon-color-hover">
-          {{ if .Pre }}
-            <span {{ if and .Pre .Name }}class="mr-1"{{ end }}>
-              {{ partial "icon.html" .Pre }}
-            </span>
-          {{ end }}
-          <span class="text-xs font-light" title="{{ .Title }}">
-            {{ .Name | markdownify }}
-          </span>
-        </a>
-      {{ end }}
-    </div>
-  </div>
-{{ end }}
-
-{{ if .Site.Params.highlightCurrentMenuArea }}
-  <script>
-    (function () {
-      var mainmenu = document.querySelector(".main-menu");
-      if (!mainmenu) return;
-
-      var path = window.location.pathname;
-      var links = mainmenu.querySelectorAll('a[href="' + path + '"]');
-
-      links.forEach(function (link) {
-        var targets = link.querySelectorAll("span");
-        targets.forEach(function (el) {
-          el.classList.add("active");
-        });
-      });
-    })();
-  </script>
-{{ end }}
-
-{{/* 隐藏 /posts/ 页面的 "Posts" 标题 */}}
-<script>
-  (function () {
-    if (window.location.pathname === '/posts/' || window.location.pathname === '/posts/index.html') {
-      document.addEventListener('DOMContentLoaded', function () {
-        var h1 = document.querySelector('main#main-content > header > h1');
-        if (h1) h1.style.display = 'none';
-        /* 同时隐藏标题下方的 meta 行（作者/日期等，此处 /posts/ 没有 but keep it clean） */
-        var header = document.querySelector('main#main-content > header');
-        if (header) {
-          var meta = header.querySelector('.mt-1.mb-2');
-          if (meta) meta.style.display = 'none';
-        }
-      });
-    }
-  })();
-</script>

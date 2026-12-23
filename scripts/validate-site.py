@@ -86,6 +86,8 @@ def main():
         errors.append(str(exc))
 
     for path in sorted(POSTS.glob("*.md")):
+        if path.name.startswith("_"):
+            continue
         count += 1
         try:
             raw = path.read_text(encoding="utf-8")

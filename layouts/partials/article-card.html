@@ -1,0 +1,27 @@
+{{- $page := . -}}
+{{- $image := $page.Params.featureimage | default $page.Params.thumbnail | default "images/ctoco-products.jpg" -}}
+<article class="rs-card">
+  <a class="rs-card-link" href="{{ $page.RelPermalink }}" aria-label="Read {{ $page.Title | plainify }}">
+    <div class="rs-card-media">
+      <img
+        src="{{ $image }}"
+        alt=""
+        width="640"
+        height="400"
+        loading="lazy"
+        decoding="async">
+    </div>
+    <div class="rs-card-body">
+      <p class="rs-card-meta">
+        <time datetime="{{ $page.Date.Format "2006-01-02" }}">{{ $page.Date.Format "Jan 2, 2006" }}</time>
+        <span aria-hidden="true">&middot;</span>
+        <span>{{ $page.ReadingTime }} min read</span>
+      </p>
+      <h2 class="rs-card-title">{{ $page.Title | plainify }}</h2>
+      <p class="rs-card-excerpt">{{ partial "seo/description.html" (dict "page" $page "max" 150) }}</p>
+      <span class="rs-card-cta">
+        Read guide <span aria-hidden="true">→</span>
+      </span>
+    </div>
+  </a>
+</article>

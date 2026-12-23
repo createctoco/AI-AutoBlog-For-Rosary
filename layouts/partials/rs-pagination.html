@@ -1,0 +1,28 @@
+{{- $paginator := .Paginator -}}
+{{- if gt $paginator.TotalPages 1 -}}
+  <nav class="rs-pagination" aria-label="Guide pages">
+    {{- if $paginator.HasPrev -}}
+      <a class="rs-pagination-arrow" href="{{ $paginator.Prev.URL }}" rel="prev" aria-label="Previous page">&larr;</a>
+    {{- end -}}
+
+    {{- range $paginator.Pagers -}}
+      {{- $right := sub .TotalPages .PageNumber -}}
+      {{- $nearCurrent := and (gt .PageNumber (sub $paginator.PageNumber 3)) (lt .PageNumber (add $paginator.PageNumber 3)) -}}
+      {{- $showNumber := or (le .PageNumber 2) (lt $right 2) $nearCurrent -}}
+      {{- if $showNumber -}}
+        <a
+          class="rs-pagination-number{{ if eq .PageNumber $paginator.PageNumber }} is-active{{ end }}"
+          href="{{ .URL }}"
+          {{ if eq .PageNumber $paginator.PageNumber }}aria-current="page"{{ end }}>
+          {{ .PageNumber }}
+        </a>
+      {{- else if or (eq .PageNumber 3) (eq .PageNumber (add $paginator.PageNumber 3)) -}}
+        <span class="rs-pagination-gap" aria-hidden="true">&hellip;</span>
+      {{- end -}}
+    {{- end -}}
+
+    {{- if $paginator.HasNext -}}
+      <a class="rs-pagination-arrow" href="{{ $paginator.Next.URL }}" rel="next" aria-label="Next page">&rarr;</a>
+    {{- end -}}
+  </nav>
+{{- end -}}

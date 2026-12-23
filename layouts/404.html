@@ -1,0 +1,13 @@
+{{ define "main" }}
+  <section class="rs-listing-hero rs-not-found">
+    <div class="rs-container">
+      <p class="rs-eyebrow">404</p>
+      <h1>This page could not be found.</h1>
+      <p class="rs-listing-lede">The address may have changed, or the page is no longer available.</p>
+      <div class="rs-hero-actions">
+        <a class="rs-button rs-button-primary" href="{{ "/" | relURL }}">Return home <span aria-hidden="true">→</span></a>
+        <a class="rs-button rs-button-secondary" href="{{ "posts/" | relURL }}">Browse guides</a>
+      </div>
+    </div>
+  </section>
+{{ end }}

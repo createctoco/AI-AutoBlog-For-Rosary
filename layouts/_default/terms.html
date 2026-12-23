@@ -1,0 +1,33 @@
+{{ define "main" }}
+  {{- $terms := .Data.Terms.Alphabetical -}}
+  <div class="rs-listing">
+    <section class="rs-listing-hero">
+      <div class="rs-container">
+        <nav class="rs-breadcrumbs" aria-label="Breadcrumb">
+          <a href="{{ "/" | relURL }}">Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">{{ .Title }}</span>
+        </nav>
+        <p class="rs-eyebrow">Browse by topic</p>
+        <h1>{{ .Title }}</h1>
+        <p class="rs-listing-lede">Explore RosarySupply guides grouped by product focus and sourcing topic.</p>
+      </div>
+    </section>
+
+    <section class="rs-guides" aria-label="{{ .Title }}">
+      <div class="rs-container">
+        <div class="rs-term-grid">
+          {{ range $terms }}
+            <article class="rs-term-card">
+              <a href="{{ .Page.RelPermalink }}">
+                <p class="rs-term-count">{{ .Count }} guide{{ if ne .Count 1 }}s{{ end }}</p>
+                <h2>{{ .Page.LinkTitle }}</h2>
+                <span>View guides <span aria-hidden="true">→</span></span>
+              </a>
+            </article>
+          {{ end }}
+        </div>
+      </div>
+    </section>
+  </div>
+{{ end }}
