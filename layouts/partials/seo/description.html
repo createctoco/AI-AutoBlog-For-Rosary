@@ -1,0 +1,41 @@
+{{- $page := .page -}}
+{{- $max := .max | default 155 -}}
+{{- $text := "" -}}
+
+{{- with $page.Params.description -}}
+  {{- $text = . | plainify | htmlUnescape | replaceRE "\\s+" " " | strings.TrimSpace -}}
+{{- end -}}
+
+{{- if not $text -}}
+  {{- $source := $page.Content -}}
+  {{- $paragraphs := findRE "(?is)<p(?:\\s[^>]*)?>.*?</p>" $source -}}
+  {{- $selected := "" -}}
+  {{- range $paragraphs -}}
+    {{- $candidate := . | replaceRE "(?s)<[^>]+>" " " | htmlUnescape | replaceRE "\\s+" " " | strings.TrimSpace -}}
+    {{- if and (not $selected) (gt (len $candidate) 60) -}}
+      {{- $selected = $candidate -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if $selected -}}
+    {{- $source = $selected -}}
+  {{- end -}}
+  {{- $text = $source
+    | replaceRE "(?is)<(script|style)[^>]*>.*?</(script|style)>" " "
+    | replaceRE "(?s)<[^>]+>" " "
+    | htmlUnescape
+    | replaceRE "\\s+" " "
+    | strings.TrimSpace
+  -}}
+  {{- $text = $text
+    | replaceRE "^\\s*#+\\s*" ""
+    | replaceRE "\\s+#\\s+" ": "
+    | replaceRE "\\s+" " "
+    | strings.TrimSpace
+  -}}
+{{- end -}}
+
+{{- if not $text -}}
+  {{- $text = site.Params.description -}}
+{{- end -}}
+
+{{- return ($text | truncate $max) -}}

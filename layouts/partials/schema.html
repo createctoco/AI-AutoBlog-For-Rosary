@@ -1,0 +1,85 @@
+{{- $homeURL := site.Home.Permalink -}}
+{{- $organizationID := printf "%s#organization" $homeURL -}}
+{{- $logoURL := "apple-touch-icon.png" | absURL -}}
+{{- $organization := dict
+  "@type" "Organization"
+  "@id" $organizationID
+  "name" "RosarySupply"
+  "url" $homeURL
+  "logo" (dict "@type" "ImageObject" "url" $logoURL)
+-}}
+
+{{- if .IsHome -}}
+  {{- $website := dict
+    "@type" "WebSite"
+    "@id" (printf "%s#website" $homeURL)
+    "name" "RosarySupply"
+    "url" $homeURL
+    "description" (site.Params.description | plainify)
+    "inLanguage" "en"
+    "publisher" (dict "@id" $organizationID)
+  -}}
+  {{- $structuredData := dict "@context" "https://schema.org" "@graph" (slice $organization $website) -}}
+  <script type="application/ld+json">{{ $structuredData | jsonify | safeJS }}</script>
+{{- else -}}
+  {{- $description := partial "seo/description.html" (dict "page" . "max" 300) -}}
+  {{- $pageURL := .Permalink -}}
+  {{- $image := .Params.featureimage | default .Params.thumbnail | default site.Params.defaultSocialImage | default "images/ctoco-products.jpg" -}}
+  {{- if not (or (strings.HasPrefix $image "http://") (strings.HasPrefix $image "https://")) -}}
+    {{- $image = $image | absURL -}}
+  {{- end -}}
+
+  {{- $publisher := dict "@id" $organizationID -}}
+  {{- $author := dict "@type" "Organization" "@id" $organizationID "name" "RosarySupply" "url" $homeURL -}}
+  {{- $pageNode := dict
+    "@type" "WebPage"
+    "@id" $pageURL
+    "url" $pageURL
+    "name" (.Title | plainify)
+    "description" $description
+    "inLanguage" "en"
+    "isPartOf" (dict "@id" (printf "%s#website" $homeURL))
+  -}}
+
+  {{- if and .IsPage (eq .Section "posts") -}}
+    {{- $keywords := slice -}}
+    {{- with .Params.keyword }}{{ $keywords = $keywords | append . }}{{ end -}}
+    {{- range .Params.tags }}{{ $keywords = $keywords | append . }}{{ end -}}
+    {{- $section := "Guides" -}}
+    {{- with index .Params.categories 0 }}{{ $section = . }}{{ end -}}
+    {{- $published := .PublishDate.Format "2006-01-02T15:04:05-07:00" -}}
+    {{- $modified := .Lastmod.Format "2006-01-02T15:04:05-07:00" -}}
+    {{- $article := dict
+      "@type" "BlogPosting"
+      "@id" (printf "%s#article" $pageURL)
+      "headline" (.Title | plainify)
+      "description" $description
+      "url" $pageURL
+      "mainEntityOfPage" (dict "@id" $pageURL)
+      "datePublished" $published
+      "dateModified" $modified
+      "inLanguage" "en"
+      "articleSection" $section
+      "keywords" (delimit $keywords ", ")
+      "wordCount" .WordCount
+      "author" $author
+      "publisher" $publisher
+      "image" (slice $image)
+      "isPartOf" (dict "@type" "Blog" "@id" (printf "%s#blog" $homeURL) "url" ("posts/" | absURL) "name" "RosarySupply Sourcing Guides")
+    -}}
+    {{- $breadcrumbs := dict
+      "@type" "BreadcrumbList"
+      "@id" (printf "%s#breadcrumb" $pageURL)
+      "itemListElement" (slice
+        (dict "@type" "ListItem" "position" 1 "name" "Home" "item" $homeURL)
+        (dict "@type" "ListItem" "position" 2 "name" "Guides" "item" ("posts/" | absURL))
+        (dict "@type" "ListItem" "position" 3 "name" (.Title | plainify) "item" $pageURL)
+      )
+    -}}
+    {{- $structuredData := dict "@context" "https://schema.org" "@graph" (slice $organization $pageNode $article $breadcrumbs) -}}
+    <script type="application/ld+json">{{ $structuredData | jsonify | safeJS }}</script>
+  {{- else -}}
+    {{- $structuredData := dict "@context" "https://schema.org" "@graph" (slice $organization $pageNode) -}}
+    <script type="application/ld+json">{{ $structuredData | jsonify | safeJS }}</script>
+  {{- end -}}
+{{- end -}}

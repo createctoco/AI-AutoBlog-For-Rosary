@@ -1,47 +1,32 @@
-{{- /* Footer override: adds footer menu row + nofollow on outbound links */ -}}
-{{- /* nofollow policy: alibaba.com links get nofollow; mecrt.com links do not (pass SEO weight) */ -}}
-<footer class="py-6 sm:py-8 lg:py-10">
-  <div class="mx-auto max-w-3xl px-4 lg:px-6 overflow-x-clip">
+<footer class="rs-footer print:hidden">
+  <div class="rs-container">
+    <div class="rs-footer-grid">
+      <div class="rs-footer-brand">
+        <a href="{{ "/" | relURL }}">RosarySupply</a>
+        <p>
+          Practical sourcing guides for Catholic rosary beads, devotional jewelry, church supplies, and wholesale religious gifts.
+        </p>
+      </div>
 
-    {{- /* Footer menu row */ -}}
-    <nav class="mb-6 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm">
-      <a href="{{ "/" | relURL }}"
-         class="text-neutral-600 hover:text-primary-600 dark:text-neutral-400 dark:hover:text-primary-400 transition-colors">
-        Home
-      </a>
-      <a href="{{ "/posts/" | relURL }}"
-         class="text-neutral-600 hover:text-primary-600 dark:text-neutral-400 dark:hover:text-primary-400 transition-colors">
-        Posts
-      </a>
-       <a href="https://rosarysupply.com/sitemap.xml"
-         class="text-neutral-600 hover:text-primary-600 dark:text-neutral-400 dark:hover:text-primary-400 transition-colors">
-        Sitemap
-      </a>
-      <a href="https://mecrt.com/"
-         target="_blank" rel="noopener noreferrer"
-         class="text-neutral-600 hover:text-primary-600 dark:text-neutral-400 dark:hover:text-primary-400 transition-colors">
-        Catholic Gifts
-      </a>
-      <a href="https://mecrt.en.alibaba.com/"
-         target="_blank" rel="nofollow noopener noreferrer"
-         class="text-neutral-600 hover:text-primary-600 dark:text-neutral-400 dark:hover:text-primary-400 transition-colors">
-        Alibaba Store
-      </a>
-      <a href="https://mecrt.com/"
-         target="_blank" rel="noopener noreferrer"
-         class="text-neutral-600 hover:text-primary-600 dark:text-neutral-400 dark:hover:text-primary-400 transition-colors">
-        Wholesale Catholic Rosaries
-      </a>
-    </nav>
+      <nav class="rs-footer-nav" aria-label="Explore RosarySupply">
+        <p class="rs-footer-label">Explore</p>
+        <a href="{{ "/" | relURL }}">Home</a>
+        <a href="{{ "posts/" | relURL }}">Sourcing guides</a>
+        <a href="{{ "categories/catholic-gifts/" | relURL }}">Catholic gifts</a>
+        <a href="{{ "sitemap.xml" | relURL }}">Sitemap</a>
+      </nav>
 
-
-    {{- /* Copyright */ -}}
-    <div class="text-center text-xs text-neutral-500 dark:text-neutral-400">
-      © {{ now.Year }}
-      {{ if site.Params.copyright }}
-      {{ site.Params.copyright | safeHTML }}
-      {{ end }}
+      <nav class="rs-footer-nav" aria-label="Wholesale and manufacturer links">
+        <p class="rs-footer-label">Wholesale</p>
+        <a href="https://mecrt.com/" target="_blank" rel="noopener noreferrer">Catholic gifts catalog</a>
+        <a href="https://ctoco.com/" target="_blank" rel="noopener noreferrer">CTOCO rosary manufacturer</a>
+        <a href="https://mecrt.en.alibaba.com/" target="_blank" rel="nofollow noopener noreferrer">Alibaba store</a>
+      </nav>
     </div>
 
+    <div class="rs-footer-bottom">
+      <span>&copy; {{ now.Year }} RosarySupply. All rights reserved.</span>
+      <span>RosarySupply is a sourcing guide from <a href="https://ctoco.com/" target="_blank" rel="noopener noreferrer">CTOCO</a>.</span>
+    </div>
   </div>
 </footer>

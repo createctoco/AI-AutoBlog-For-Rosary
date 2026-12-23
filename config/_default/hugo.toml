@@ -1,7 +1,7 @@
 baseURL = "https://rosarysupply.com/"
 locale = "en-us"
-title = "Catholic Religious Gifts Guide - RosarySupply"
-description = "Practical guides for Catholic rosary beads, religious gifts, church supplies, and wholesale sourcing."
+title = "RosarySupply"
+description = "Practical sourcing guides for Catholic rosary beads, devotional jewelry, church supplies, and wholesale religious gifts."
 theme = "blowfish"
 enableGitInfo = false
 

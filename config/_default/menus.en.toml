@@ -6,21 +6,21 @@
   weight = 10
 
 [[main]]
-  name = "Posts"
+  name = "Guides"
   pageRef = "/posts/"
   weight = 20
 
 [[main]]
-  name = "Product"
+  name = "Catholic Gifts"
   pageRef = "/categories/catholic-gifts/"
   weight = 25
 
 [[main]]
-  name = "Catholic Gifts"
+  name = "Wholesale Catalog"
   url = "https://mecrt.com/"
   weight = 30
 
 [[main]]
-  name = "Catholic Rosary"
+  name = "Rosary Factory"
   url = "https://ctoco.com/"
   weight = 40

@@ -1,67 +1,128 @@
 {{ define "main" }}
-{{ .Scratch.Set "scope" "home" }}
-
-  {{/* Hero Section */}}
-  {{ $heroLayout := site.Params.homepage.layout | default "background" }}
-  {{ $heroStyle := print "hero/" $heroLayout ".html" }}
-  {{ if templates.Exists ( printf "partials/%s" $heroStyle ) }}
-    {{ partial $heroStyle . }}
-  {{ else }}
-    {{ partial "hero/background.html" . }}
-  {{ end }}
-
-  {{/* Intro Banner - two-column layout */}}
-  <section class="w-full bg-white dark:bg-neutral-900 border-y border-neutral-100 dark:border-neutral-800">
-    <div class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
-
-        {{/* Left column - text */}}
-        <div class="order-2 lg:order-1">
-          <h2 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-neutral-900 dark:text-neutral-100 leading-[1.1] mb-4">
-            Religious Products
-          </h2>
-          <h3 class="text-xl sm:text-2xl text-neutral-600 dark:text-neutral-400 font-semibold mb-6">
-            Wholesale of goods in stock<br>
-            Customized production
-          </h3>
-          <p class="text-base text-neutral-500 dark:text-neutral-400 leading-relaxed mb-8">
-            Our handcrafted products are made in collaboration with artisans from low-income rural families. Through this artisanal production we have enhanced their living standards and improved their income. This is the original intention our enterprise was founded upon.
-          </p>
-          <a href="https://ctoco.com/contact"
-             target="_blank" rel="nofollow noopener noreferrer"
-             class="inline-block rounded-md bg-primary-600 px-6 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-primary-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-600 transition-colors">
-            Contact Us
-          </a>
-        </div>
-
-        {{/* Right column - image */}}
-        <div class="order-1 lg:order-2">
-          <div class="aspect-square w-full max-w-sm mx-auto lg:max-w-none overflow-hidden rounded-2xl bg-neutral-100 dark:bg-neutral-800">
-            <img src="/images/sang2.jpg"
-                 alt="Catholic Religious Products - Rosary"
-                 class="h-full w-full object-cover object-center">
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  {{/* Latest 12 Articles - 3-column grid (九宫格) */}}
   {{ $pages := where site.RegularPages "Section" "posts" }}
   {{ $latest := first 12 ($pages.ByDate.Reverse) }}
 
-  {{ if gt (len $latest) 0 }}
-    <section class="mt-10 w-full">
-      <div class="max-w-[1200px] mx-auto px-4">
-        <h2 class="mb-6 text-2xl font-bold text-neutral-900 dark:text-neutral-100">Latest Articles</h2>
-        <div class="grid gap-6 grid-cols-1 sm:grid-cols-2 md:grid-cols-3">
-          {{ range $latest }}
-            {{ partial "article-link/card.html" . }}
-          {{ end }}
+  <div class="rs-home">
+    <section class="rs-hero" aria-labelledby="home-heading">
+      <div class="rs-container rs-hero-grid">
+        <div class="rs-hero-copy">
+          <p class="rs-eyebrow">Catholic rosary &amp; religious gift sourcing</p>
+          <h1 id="home-heading" class="rs-hero-title">
+            Catholic gifts,<br>
+            <span>sourced with clarity.</span>
+          </h1>
+          <p class="rs-hero-lede">
+            Practical guides to rosary beads, devotional jewelry, church supplies, and custom religious gifts for wholesale buyers, parishes, and retailers.
+          </p>
+          <div class="rs-hero-actions">
+            <a class="rs-button rs-button-primary" href="{{ "posts/" | relURL }}">
+              Browse sourcing guides
+              <span aria-hidden="true">→</span>
+            </a>
+            <a class="rs-button rs-button-secondary" href="https://mecrt.com/" target="_blank" rel="noopener noreferrer">
+              Explore wholesale products
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <ul class="rs-hero-topics" aria-label="Guide topics">
+            <li>Materials</li>
+            <li>Customization</li>
+            <li>Packaging</li>
+            <li>Wholesale sourcing</li>
+          </ul>
+        </div>
+
+        <figure class="rs-hero-media">
+          <img
+            src="{{ "images/sang2.jpg" | relURL }}"
+            width="600"
+            height="676"
+            alt="Artisan carefully assembling a beaded rosary in a workshop"
+            fetchpriority="high"
+            decoding="async">
+          <figcaption>Handcrafted supply &middot; Custom production</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    {{ if gt (len $latest) 0 }}
+      <section class="rs-guides" aria-labelledby="latest-guides">
+        <div class="rs-container">
+          <div class="rs-section-heading">
+            <div>
+              <p class="rs-eyebrow">Sourcing guides</p>
+              <h2 id="latest-guides">Useful answers before you order.</h2>
+              <p>Compare materials, understand specifications, and make clearer wholesale sourcing decisions.</p>
+            </div>
+            <a class="rs-text-link" href="{{ "posts/" | relURL }}">
+              View all guides <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <div class="rs-card-grid">
+            {{ range $latest }}
+              {{ $category := "Sourcing Guide" }}
+              {{ with .Params.categories }}
+                {{ $category = index . 0 | humanize | title }}
+              {{ end }}
+              {{ $image := .Params.featureimage | default .Params.thumbnail | default "images/ctoco-products.jpg" }}
+              <article class="rs-card">
+                <a class="rs-card-link" href="{{ .RelPermalink }}" aria-label="Read {{ .Title | plainify }}">
+                  <div class="rs-card-media">
+                    <img
+                      src="{{ $image }}"
+                      alt=""
+                      width="640"
+                      height="400"
+                      loading="lazy"
+                      decoding="async">
+                    <span class="rs-card-badge">{{ $category }}</span>
+                  </div>
+                  <div class="rs-card-body">
+                    <p class="rs-card-meta">
+                      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
+                      <span aria-hidden="true">&middot;</span>
+                      <span>{{ .ReadingTime }} min read</span>
+                    </p>
+                    <h2 class="rs-card-title">{{ .Title | plainify }}</h2>
+                    <p class="rs-card-excerpt">{{ partial "seo/description.html" (dict "page" . "max" 150) }}</p>
+                    <span class="rs-card-cta">
+                      Read guide <span aria-hidden="true">→</span>
+                    </span>
+                  </div>
+                </a>
+              </article>
+            {{ end }}
+          </div>
+        </div>
+      </section>
+    {{ end }}
+
+    <section class="rs-method" aria-labelledby="buying-decisions">
+      <div class="rs-container rs-method-grid">
+        <div>
+          <p class="rs-eyebrow rs-eyebrow-gold">Built for better buying decisions</p>
+          <h2 id="buying-decisions">From the first sample to the final specification.</h2>
+        </div>
+        <div class="rs-method-points">
+          <div class="rs-method-point">
+            <span>01</span>
+            <p>Compare rosary materials and finishes</p>
+          </div>
+          <div class="rs-method-point">
+            <span>02</span>
+            <p>Plan custom details and packaging</p>
+          </div>
+          <div class="rs-method-point">
+            <span>03</span>
+            <p>Understand quantities and production options</p>
+          </div>
+          <div class="rs-method-point">
+            <span>04</span>
+            <p>Source with clearer wholesale guides</p>
+          </div>
         </div>
       </div>
     </section>
-  {{ end }}
-
+  </div>
 {{ end }}
