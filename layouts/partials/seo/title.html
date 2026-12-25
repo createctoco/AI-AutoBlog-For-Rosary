@@ -1,4 +1,9 @@
 {{- $title := .Title | plainify | emojify | strings.TrimSpace -}}
+{{- with .File -}}
+  {{- with index site.Data.seo_titles .ContentBaseName -}}
+    {{- $title = . | strings.TrimSpace -}}
+  {{- end -}}
+{{- end -}}
 
 {{- with .Params.seoTitle -}}
   {{- $title = . | plainify | strings.TrimSpace -}}
