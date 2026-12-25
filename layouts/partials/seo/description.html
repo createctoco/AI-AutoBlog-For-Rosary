@@ -2,7 +2,7 @@
 {{- $max := .max | default 155 -}}
 {{- $text := "" -}}
 
-{{- with $page.Params.description -}}
+{{- with $page.Description -}}
   {{- $text = . | plainify | htmlUnescape | replaceRE "\\s+" " " | strings.TrimSpace -}}
 {{- end -}}
 
