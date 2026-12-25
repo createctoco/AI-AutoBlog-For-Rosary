@@ -35,7 +35,7 @@ You'll want to confirm the exact chain length and pendant dimensions before you 
 
 ## Wholesale and OEM Terms
 
-Mecrt isn't a middleman reselling stock photos. The company is based in Yiwu, Zhejiang — the world's largest small commodity hub — and has been operating since 2015 as a manufacturer and exporter of Catholic religious crafts and devotional jewelry. Their lineup spans wooden and Peruvian knotted rosaries, rosary bracelets, crucifix pendants, St. Benedict medals, scapulars, holy water bottles, wall crucifixes, and metal jewelry accessories. This prayer hand pendant fits squarely within that metal jewelry category.
+Mecrt isn't a middleman reselling stock photos. The company is based in Yiwu, Zhejiang — the world's largest small commodity hub — and has been operating since 2015 as a manufacturer and exporter of Catholic religious crafts and devotional jewelry. Their lineup spans wooden and Peruvian knotted rosaries, [rosary bracelets](/categories/rosary/), crucifix pendants, St. Benedict medals, scapulars, holy water bottles, wall crucifixes, and metal jewelry accessories. This prayer hand pendant fits squarely within that metal jewelry category.
 
 Production capacity is worth knowing before you negotiate. Mecrt's artisan team includes more than 160 Peruvian knot craftsmen, with a monthly output above 100,000 pieces and an annual production capacity exceeding USD 12 million. That scale means they can handle steady reorders, not just one-off batches. If you're an Amazon seller with recurring inventory needs or a distributor managing multiple retail accounts, that kind of consistency matters.
 

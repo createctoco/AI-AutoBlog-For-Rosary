@@ -1,0 +1,202 @@
+clusters:
+  - id: rosary-bead-materials
+    intent: informational
+    priority: 100
+    max_links: 45
+    target: /posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/
+    keywords:
+      - rosary bead materials
+      - catholic rosary bead materials
+      - rosary bead material comparison
+      - rosary beads compared
+      - best wood for rosary beads
+      - wooden rosary beads
+      - glass rosary beads
+      - metal rosary beads
+      - natural stone rosary beads
+      - rosary bead sizes
+      - 6mm rosary beads
+      - 8mm rosary beads
+      - 10mm rosary beads
+      - 12mm rosary beads
+
+  - id: rosary-history-symbolism
+    intent: informational
+    priority: 98
+    max_links: 35
+    target: /posts/the-history-and-symbolism-of-the-59-bead-catholic-rosary/
+    keywords:
+      - history of the rosary
+      - 59-bead rosary
+      - 59 bead rosary
+      - rosary symbolism
+      - meaning of the rosary
+      - five decades of the rosary
+      - structure of a rosary
+      - rosary mysteries
+      - history and symbolism
+
+  - id: rosary-beginners
+    intent: informational
+    priority: 96
+    max_links: 35
+    target: /posts/2026-06-07-how-to-choose-catholic-rosary-beads-for-beginners-a-simple-g/
+    keywords:
+      - rosary for beginners
+      - rosary beads for beginners
+      - how to choose rosary beads
+      - choosing rosary beads
+      - choose catholic rosary beads
+      - first rosary
+      - beginner rosary
+
+  - id: custom-rosary-packaging
+    intent: commercial-investigation
+    priority: 94
+    max_links: 45
+    target: /posts/2026-06-05-custom-logo-rosary-packaging-find-the-right-factory-supplier/
+    keywords:
+      - custom rosary packaging
+      - custom logo rosary packaging
+      - private label rosary packaging
+      - rosary packaging
+      - rosary pouch packaging
+      - custom rosary pouches
+      - rosary gift packaging
+      - branded rosary packaging
+
+  - id: import-from-china
+    intent: commercial-investigation
+    priority: 92
+    max_links: 40
+    target: /posts/2026-06-05-how-to-import-religious-items-from-china-a-complete-guide/
+    keywords:
+      - import religious items from china
+      - importing religious goods from china
+      - religious goods import guide
+      - sourcing religious items from china
+      - china religious goods supplier
+      - import catholic goods from china
+
+  - id: bulk-church-supplies
+    intent: commercial-investigation
+    priority: 90
+    max_links: 40
+    target: /posts/2026-06-05-bulk-church-supply-orders-save-on-religious-items-for-your-c/
+    keywords:
+      - bulk church supplies
+      - church supply orders
+      - bulk religious items
+      - bulk church goods
+      - wholesale church supplies
+      - parish supply orders
+      - church supply sourcing
+
+  - id: confirmation-gifts
+    intent: commercial
+    priority: 88
+    max_links: 30
+    target: /posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/
+    keywords:
+      - confirmation gifts
+      - wholesale confirmation gifts
+      - catholic confirmation gifts
+      - confirmation favors
+      - confirmation gift sets
+      - confirmation jewelry
+
+  - id: catholic-goods-manufacturer
+    intent: vendor-evaluation
+    priority: 86
+    max_links: 40
+    target: /posts/2026-06-05-top-catholic-religious-goods-manufacturer-in-china-quality-f/
+    keywords:
+      - catholic goods manufacturer
+      - religious goods manufacturer
+      - catholic manufacturer in china
+      - religious goods factory
+      - rosary manufacturer
+      - oem religious jewelry manufacturer
+      - religious goods supplier
+
+  - id: stainless-steel-cross-pendants
+    intent: product-research
+    priority: 84
+    max_links: 40
+    target: /posts/2026-09-27-a-wholesale-buyers-guide-to-stainless-steel-cross-pendants-f/
+    keywords:
+      - stainless steel cross pendants
+      - stainless steel cross pendant
+      - stainless steel cross necklace
+      - mens stainless steel cross pendant
+      - silver cross pendants
+      - cross pendant necklaces
+      - wholesale cross pendants
+
+  - id: wood-vs-metal-cross
+    intent: comparison
+    priority: 82
+    max_links: 35
+    target: /posts/2026-06-05-wooden-cross-pendant-vs-metal-cross-which-style-suits-you-be/
+    keywords:
+      - wooden cross pendant vs metal cross
+      - wooden vs metal cross
+      - wood cross pendant
+      - wooden cross pendant
+      - metal cross pendant
+      - wooden cross necklaces
+
+  - id: b2b-sourcing-tips
+    intent: informational
+    priority: 80
+    max_links: 35
+    target: /posts/2026-06-26-5-essential-b2b-sourcing-tips-for-catholic-religious-jewelry/
+    keywords:
+      - b2b sourcing tips
+      - religious jewelry sourcing
+      - sourcing religious jewelry
+      - catholic religious goods sourcing
+      - religious goods sourcing
+      - sourcing religious goods
+
+  - id: rosary-guides-hub
+    intent: category
+    priority: 50
+    max_links: 75
+    target: /categories/rosary/
+    keywords:
+      - rosary necklace
+      - rosary prayer beads
+      - rosary bracelets
+      - catholic rosaries
+      - wholesale rosary
+      - rosary wholesale
+      - rosary products
+
+  - id: rosary-beads-hub
+    intent: category
+    priority: 45
+    max_links: 75
+    target: /categories/rosary-beads/
+    keywords:
+      - rosary beads
+      - catholic rosary beads
+      - wholesale rosary beads
+      - bulk rosary beads
+      - rosary supplies
+      - rosary parts
+      - rosary components
+
+  - id: catholic-gifts-hub
+    intent: category
+    priority: 40
+    max_links: 45
+    target: /categories/catholic-gifts/
+    keywords:
+      - catholic gifts
+      - wholesale catholic gifts
+      - religious gifts
+      - catholic gift ideas
+      - catholic religious gifts
+      - church gifts
+      - devotional gifts

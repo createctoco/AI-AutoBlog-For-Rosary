@@ -104,7 +104,7 @@ One more thing — if you’re planning to add custom logo tags or packaging wit
 
 Funny thing — we’ve seen metal cross spacer beads used in ways we didn’t expect.
 
-Some buyers use them for rosary bracelets. Others integrate them into scapular designs. We’ve even had requests for spacer beads on [Catholic scapulars and liturgical stoles](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html). Not our typical order, but hey — if it works, it works.
+Some buyers use them for [rosary bracelets](/categories/rosary/). Others integrate them into scapular designs. We’ve even had requests for spacer beads on [Catholic scapulars and liturgical stoles](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html). Not our typical order, but hey — if it works, it works.
 
 The point is: metal cross spacers aren’t just for full rosaries. They work in smaller devotional items too. And that opens up your product line without adding complexity.
 

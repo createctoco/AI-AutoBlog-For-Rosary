@@ -48,7 +48,7 @@ A buyer from a streetwear brand emailed us last month: *"Do you make crucifixes 
 
 Fair point.  
 
-We're a Catholic rosary beads factory. We make prayer beads, scapulars, liturgical items. But we also make crucifixes. And some of our best-selling crucifixes end up on necks that never step inside a church.  
+We're a [Catholic rosary beads](/categories/rosary-beads/) factory. We make prayer beads, scapulars, liturgical items. But we also make crucifixes. And some of our best-selling crucifixes end up on necks that never step inside a church.  
 
 Let's talk about that.
 

@@ -60,7 +60,7 @@ Our confirmation medals use solid brass or sterling silver — not plated zinc a
 
 The St. Joseph worker medal specifically — the one with him holding a carpenter's square and sometimes a lily — we engrave that with a laser, not a stamp. The detail holds up better. The lines stay sharp even after years of wear.
 
-And here's a detail most people miss: we can pair that medal with our wooden rosary beads. The [8mm and 10mm solid wood rosaries](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) match the earthy feel of a St. Joseph medal perfectly. No plastic. No resin. Just real wood, hand-carved and polished.
+And here's a detail most people miss: we can pair that medal with our [wooden rosary beads](/posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/). The [8mm and 10mm solid wood rosaries](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) match the earthy feel of a St. Joseph medal perfectly. No plastic. No resin. Just real wood, hand-carved and polished.
 
 ---
 

@@ -25,7 +25,7 @@ Handmade production means subtle variations piece to piece — small differences
 
 There's also a practical design detail worth flagging: the necklace is DIY-friendly, so chain length and bead arrangement can be adjusted. Buyers who want to tailor the piece to a specific program — a confirmation gift, a parish giveaway, a retail set — have room to do that without changing the basic design.
 
-Mecrt (Yiwu) International Trade Co., Ltd. has been supplying Catholic religious crafts since 2015 from Yiwu, Zhejiang, the world's largest small commodity hub. The catalog runs from wooden and Peruvian knotted rosaries to rosary bracelets, crucifix pendants, St. Benedict medals, scapulars, holy water bottles and wall crucifix ornaments. In-house artisan capacity sits at more than 160 Peruvian knot craftsmen, with monthly output above 100,000 pieces and annual production capacity exceeding USD 12 million. Products ship to Europe, North America and South America, and the team runs 24/7 online customer service.
+Mecrt (Yiwu) International Trade Co., Ltd. has been supplying Catholic religious crafts since 2015 from Yiwu, Zhejiang, the world's largest small commodity hub. The catalog runs from wooden and Peruvian knotted rosaries to [rosary bracelets](/categories/rosary/), crucifix pendants, St. Benedict medals, scapulars, holy water bottles and wall crucifix ornaments. In-house artisan capacity sits at more than 160 Peruvian knot craftsmen, with monthly output above 100,000 pieces and annual production capacity exceeding USD 12 million. Products ship to Europe, North America and South America, and the team runs 24/7 online customer service.
 
 ## Who This Fits: Buyers and Use Cases
 

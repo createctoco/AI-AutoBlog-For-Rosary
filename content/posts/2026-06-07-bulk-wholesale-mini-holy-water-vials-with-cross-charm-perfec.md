@@ -121,7 +121,7 @@ If you want a sample first, we can send one. Just cover the shipping.
 
 For OEM with your logo, the MOQ is 1200 pieces. For our stock items, start at 12 pieces. The more you order, the cheaper per piece. That’s just how manufacturing works.
 
-We’re a Catholic rosary beads factory. We’ve been doing this a long time. If you have questions about anything — vials, rosaries, baptism favors, whatever — just ask. We’ll tell you straight.
+We’re a [Catholic rosary beads](/categories/rosary-beads/) factory. We’ve been doing this a long time. If you have questions about anything — vials, rosaries, baptism favors, whatever — just ask. We’ll tell you straight.
 
 No fluff. Just good stuff for the faithful.
 

@@ -100,7 +100,7 @@ The extra large wall mounted wooden crucifix is more than a purchase; it is an i
 
 ## Shop Wholesale Rosary Beads
 
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
+Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
 
 ### Featured Products
 

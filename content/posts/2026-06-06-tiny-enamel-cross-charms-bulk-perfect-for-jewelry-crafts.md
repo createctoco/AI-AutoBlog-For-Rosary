@@ -48,11 +48,11 @@ These aren’t your average bulk charms. They’re enamel-filled, about 15mm tal
 
 Our factory in Putian runs about 8 production lines. Half of them are dedicated to rosaries, the other half to small metal goods like these crosses. The enamel process is actually pretty straightforward – we stamp the base shape, apply the color, then bake it at high temp. Each batch takes about 6 hours from start to finish. For a bulk order of 50,000 pieces, we’re looking at 3-4 days of production.
 
-You want numbers? Here’s a real one. Last year, we shipped 340,000 of these enamel cross charms total. That’s across maybe 15 different colors. White is still the most popular. Then blue. Then red. But gold enamel? That’s catching up. I’ve seen a lot of church supply catalogs, and gold is showing up more in confirmation gifts and first communion jewelry.
+You want numbers? Here’s a real one. Last year, we shipped 340,000 of these enamel cross charms total. That’s across maybe 15 different colors. White is still the most popular. Then blue. Then red. But gold enamel? That’s catching up. I’ve seen a lot of church supply catalogs, and gold is showing up more in [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/) and first communion jewelry.
 
 ### Why Church Buyers and Importers Keep Coming Back
 
-I had a conversation with a buyer from Ireland last week. She runs an online shop for Catholic gifts. Her problem? She was getting charms from a supplier in India, but the quality was all over the place. Some batches had bubbles in the enamel. Others had rough edges that would snag on clothing. She switched to us after a sample run. Now she orders every 6 weeks, about 5,000 pieces at a time.
+I had a conversation with a buyer from Ireland last week. She runs an online shop for [Catholic gifts](/categories/catholic-gifts/). Her problem? She was getting charms from a supplier in India, but the quality was all over the place. Some batches had bubbles in the enamel. Others had rough edges that would snag on clothing. She switched to us after a sample run. Now she orders every 6 weeks, about 5,000 pieces at a time.
 
 We don’t just sell the charms loose. If you need them on a card, we can do that. If you want them with a small chain, we’ve got that too. One customer in Brazil wanted them attached to rosary chains as centerpieces – that’s how they use them for their community prayer groups. We made a custom die for that.
 
@@ -94,7 +94,7 @@ That’s it. If you’ve got questions, ask. I’ll answer directly, no sales sc
 
 ## Shop Wholesale Rosary Beads
 
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
+Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
 
 ### Featured Products
 

@@ -35,7 +35,7 @@ When sourcing rosaries for wholesale, consider how the design and materials supp
 #### Material and Durability
 If a rosary is worn regularly—even under clothing—it will face more friction, moisture, and wear than one used only during prayer. For wholesale buyers, this means selecting materials that withstand daily use while maintaining their sacred character. Our relevant wooden rosaries use natural solid wood rather than plastic or resin imitation wood, which offers both durability and a traditional aesthetic. The beads are hand polished, which reduces splintering and improves comfort against the skin.
 
-Bead size is another consideration. Common rosary bead sizes are 6 mm, 8 mm, 10 mm, and 12 mm; availability varies by item. Smaller beads (6–8 mm) are more discreet for wearing under clothing, while larger beads (10–12 mm) are easier to handle during prayer and more visible when worn as a necklace. Your inventory should reflect this range to accommodate different devotional practices.
+Bead size is another consideration. Common [rosary bead sizes](/posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/) are 6 mm, 8 mm, 10 mm, and 12 mm; availability varies by item. Smaller beads (6–8 mm) are more discreet for wearing under clothing, while larger beads (10–12 mm) are easier to handle during prayer and more visible when worn as a necklace. Your inventory should reflect this range to accommodate different devotional practices.
 
 #### Cord vs. Chain Construction
 For cord rosaries, the type of knot affects both appearance and functionality. Peruvian knots and flat knots are available for relevant cord rosaries; confirm the selected item before ordering. Peruvian knots create a more textured, traditional look, while flat knots lie closer to the skin and may be more comfortable for extended wear. If your clients intend to wear the rosary daily, flat knots are often preferred for comfort.
@@ -44,7 +44,7 @@ For cord rosaries, the type of knot affects both appearance and functionality. P
 Many parishes and religious orders want rosaries that carry their name, logo, or a special intention. A logo, church name, or parish name can be customized on eligible tags or packaging for OEM orders. The minimum order quantity for OEM/custom-logo work is 1200 pieces. For standard in-stock rosaries, the minimum is 12 pieces. This allows smaller parishes to purchase a modest quantity for First Communion or baptism gifts, while larger diocesan orders can take advantage of custom branding.
 
 #### Intended Use Cases
-Catholic rosaries may be used for baptism, First Communion, Confirmation, weddings, memorials, daily prayer, and rosary groups. Each occasion may call for different styling. For example:
+[Catholic rosaries](/categories/rosary/) may be used for baptism, First Communion, Confirmation, weddings, memorials, daily prayer, and rosary groups. Each occasion may call for different styling. For example:
 - **Baptism and First Communion**: Smaller, simpler rosaries (6–8 mm beads) are common, often in white or pastel colors.
 - **Weddings**: Elegant rosaries with matching crucifix and centerpiece are popular as bridal party gifts.
 - **Memorials**: Darker woods or black beads are traditional.

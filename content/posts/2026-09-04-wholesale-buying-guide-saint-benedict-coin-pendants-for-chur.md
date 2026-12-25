@@ -31,7 +31,7 @@ Engraving quality is where a product like this lives or dies. The source materia
 
 Stainless steel is a practical call for this category. You won't have to warn your retail customers about plating wear or tarnish. The polished, tarnish-resistant finish holds up through long warehouse storage, repeated handling in a display tray, and years of everyday wear. For church supply stores where items might sit for months before purchase, that durability is a real selling point.
 
-The scale also signals discretion. A 15mm pendant works as everyday jewelry without shouting about it, which appeals to Catholic consumers who want a quiet devotional accessory rather than an ornate centerpiece. That same small footprint makes the piece easy to pair with rosary bracelets, keychains, or prayer card sets in your existing lineup.
+The scale also signals discretion. A 15mm pendant works as everyday jewelry without shouting about it, which appeals to Catholic consumers who want a quiet devotional accessory rather than an ornate centerpiece. That same small footprint makes the piece easy to pair with [rosary bracelets](/categories/rosary/), keychains, or prayer card sets in your existing lineup.
 
 Here's a practical detail for repeat orders: because the metal is uncoated stainless steel, the finish stays consistent across batches. That matters when you reorder and don't want color variation between your first run and your third.
 

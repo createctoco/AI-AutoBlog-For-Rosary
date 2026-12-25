@@ -92,7 +92,7 @@ So go ahead. Check out our product links. Or just message us through the Alibaba
 
 ## Shop Wholesale Rosary Beads
 
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
+Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
 
 ### Featured Products
 

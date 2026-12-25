@@ -14,7 +14,7 @@ faqJson: |
 
 ## Evaluating Antique Silver Finish Three-Dimensional Virgin Mary Medals for Bulk Church Orders
 
-When sourcing religious goods for a parish, school, or ministry, the visual and tactile quality of a medal matters as much as its devotional meaning. For buyers considering an antique silver finish three-dimensional Virgin Mary medal in bulk, the key decisions involve finish consistency, dimensional detail, and how the medal will be used in context with other sacramentals. This article outlines the practical checks and tradeoffs to make before placing a large order.
+When [sourcing religious goods](/posts/2026-06-26-5-essential-b2b-sourcing-tips-for-catholic-religious-jewelry/) for a parish, school, or ministry, the visual and tactile quality of a medal matters as much as its devotional meaning. For buyers considering an antique silver finish three-dimensional Virgin Mary medal in bulk, the key decisions involve finish consistency, dimensional detail, and how the medal will be used in context with other sacramentals. This article outlines the practical checks and tradeoffs to make before placing a large order.
 
 ### Understanding the Antique Silver Finish and Three-Dimensional Detail
 
@@ -78,7 +78,7 @@ To move forward, identify the specific antique silver finish three-dimensional V
 - Desired attachment style (jump ring, bail, or loop).
 - Whether you need custom packaging or logo branding.
 
-We will confirm availability, dimensions, and finish details for that specific item. For related rosary components, see our Catholic Rosary Prayer Beads 8-10mm (https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) and Catholic Rosary Crucifix Religious Jewelry Saint (https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) for pairing options.
+We will confirm availability, dimensions, and finish details for that specific item. For related rosary components, see our Catholic [Rosary Prayer Beads](/categories/rosary/) 8-10mm (https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) and Catholic Rosary Crucifix Religious Jewelry Saint (https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) for pairing options.
 
 ---
 

@@ -17,7 +17,7 @@ faqJson: |
 
 ## Product Snapshot
 
-This retro-style metal jewelry box sits in an interesting middle ground between packaging and product. It's a square alloy gift box with intricate surface patterning, offered in gold and silver finishes, and it does the job most religious-goods buyers actually need: presenting a small item in a way that justifies its retail price. For rosary bracelets, crucifix pendants, St. Benedict medals or small devotional gifts, the box becomes part of the perceived value rather than an afterthought.
+This retro-style metal jewelry box sits in an interesting middle ground between packaging and product. It's a square alloy gift box with intricate surface patterning, offered in gold and silver finishes, and it does the job most religious-goods buyers actually need: presenting a small item in a way that justifies its retail price. For rosary bracelets, crucifix pendants, St. Benedict medals or small [devotional gifts](/categories/catholic-gifts/), the box becomes part of the perceived value rather than an afterthought.
 
 The construction is where it earns its keep. Mecrt builds these from alloy with a polished metal finish, which gives the box a substantial feel in hand — the kind of weight that tells a customer something deliberate went into the package. The vintage-inspired pattern work is pressed into the surface rather than printed, so the design reads as texture under light instead of flat decoration. Buyers sourcing for gift shops and jewelry counters tend to notice that distinction quickly.
 

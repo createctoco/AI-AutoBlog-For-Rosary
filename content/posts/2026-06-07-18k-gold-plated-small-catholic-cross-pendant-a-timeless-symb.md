@@ -128,7 +128,7 @@ If you’re not sure what sells best, just ask. We’ve been in this business lo
 
 Faith is personal. A cross pendant isn’t just jewelry. It’s a statement of belief, a reminder of Christ’s sacrifice, a comfort in hard times. When we make these pendants, we keep that in mind. Every polish, every plating check, every careful inspection — it’s all for someone who will wear this cross close to their heart.
 
-We’re a Catholic rosary beads factory. We know what matters to Catholic buyers. If you’ve got questions about our 18k gold plated small cross pendants, reach out. We’re happy to talk specifics — pricing, customization, shipping timelines. No pressure. Just good products made by people who care.
+We’re a [Catholic rosary beads](/categories/rosary-beads/) factory. We know what matters to Catholic buyers. If you’ve got questions about our 18k gold plated small cross pendants, reach out. We’re happy to talk specifics — pricing, customization, shipping timelines. No pressure. Just good products made by people who care.
 
 ---
 

@@ -120,7 +120,7 @@ For **funeral homes and memorial services**: plain dark wood rosaries. No red, n
 
 ## Final Thoughts
 
-Christmas is the busiest season for Catholic rosaries — not Easter, not Lent, not even Pentecost. People are buying gifts, preparing baptisms, decorating churches, and looking for meaningful ways to share their faith.
+Christmas is the busiest season for [Catholic rosaries](/categories/rosary/) — not Easter, not Lent, not even Pentecost. People are buying gifts, preparing baptisms, decorating churches, and looking for meaningful ways to share their faith.
 
 We've been making rosaries for over a decade. We know what works and what doesn't. If you have questions about sizes, materials, knot styles, or shipping timelines — just reach out through our [Alibaba store](https://mecrt.en.alibaba.com/). We answer fast.
 
@@ -132,7 +132,7 @@ We'll get your order out. You'll get it in time. And your parishioners will have
 
 ## Shop Wholesale Rosary Beads
 
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
+Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
 
 ### Featured Products
 

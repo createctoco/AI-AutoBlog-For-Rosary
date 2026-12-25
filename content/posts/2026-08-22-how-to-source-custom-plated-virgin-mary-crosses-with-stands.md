@@ -15,7 +15,7 @@ faqJson: |
 
 ![Custom Colorful Plated Metal Gold Silver Virgin Mary Cross with Stand Religious Decoration Gift](https://mecrt.com/wp-content/uploads/2026/06/H44064606916d460c9aefd8d8377b0d23R.webp)
 
-When you're building a wholesale catalog for faith-based retail, the challenge is usually the same: find pieces that carry genuine devotional weight but still move off the shelf. That's exactly the balance Mecrt's Custom Colorful Plated Metal Gold Silver Virgin Mary Cross with Stand tries to hit. It's a traditional subject done in a finish that feels current, and for buyers sourcing religious goods in volume, that combination is worth a careful look.
+When you're building a wholesale catalog for faith-based retail, the challenge is usually the same: find pieces that carry genuine devotional weight but still move off the shelf. That's exactly the balance Mecrt's Custom Colorful Plated Metal Gold Silver Virgin Mary Cross with Stand tries to hit. It's a traditional subject done in a finish that feels current, and for buyers [sourcing religious goods](/posts/2026-06-26-5-essential-b2b-sourcing-tips-for-catholic-religious-jewelry/) in volume, that combination is worth a careful look.
 
 ## Product Snapshot
 
@@ -44,7 +44,7 @@ And because Mecrt already works with church retailers, Amazon sellers, and relig
 
 This is where the product gets interesting for wholesale buyers. Mecrt supports custom orders, and for this piece specifically they can adjust color combinations, plating finishes, and packaging. If you're merchandising to a regional market with certain color traditions, or you want a finish that matches the rest of your line, that flexibility makes a difference.
 
-The OEM/ODM side goes further. Mecrt's core lines include wooden and Peruvian knotted rosaries, rosary bracelets, crucifix pendants, medals, scapulars, and other faith-themed gift items, all with options for sizes and logo customization. So if you're building a broader religious goods assortment, this cross doesn't have to be a standalone buy — it can come as part of a mixed order.
+The OEM/ODM side goes further. Mecrt's core lines include wooden and Peruvian knotted rosaries, [rosary bracelets](/categories/rosary/), crucifix pendants, medals, scapulars, and other faith-themed gift items, all with options for sizes and logo customization. So if you're building a broader religious goods assortment, this cross doesn't have to be a standalone buy — it can come as part of a mixed order.
 
 One thing to flag: customization has different terms than stock. In-stock orders can start at 12 pieces, which makes it easy to test the item in your store or on a listing without taking on heavy inventory risk. Custom OEM orders require a minimum of 1200 pieces. That's a standard threshold, but it's worth planning around — if you're going custom, calculate whether the order volume justifies the differentiation. For many buyers, it does. A custom color combination or your own packaging can justify a higher retail price point.
 

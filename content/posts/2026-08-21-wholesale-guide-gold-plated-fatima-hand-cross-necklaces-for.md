@@ -45,7 +45,7 @@ For stock orders, the in-stock MOQ is 12 pieces. That's an unusually low entry p
 
 For OEM or custom work, the MOQ rises to 1,200 pieces. That's the tier where Mecrt's customization options kick in. According to the product page, bulk buyers can request adjustments to packaging, pendant size, and chain length. So if you're a church procurement officer who needs a specific chain length for a confirmation class, or a gift distributor who wants branded packaging for a commemorative event, that's handled at the custom tier.
 
-There's also meaningful flexibility in the broader product line. Beyond this necklace, Mecrt carries wooden and Peruvian knotted rosaries, rosary bracelets, crucifix pendants, St. Benedict medals, religious scapulars, holy water bottles, wall crucifix ornaments, and metal jewelry accessories. If you're planning a seasonal catalog or a store reset, consolidating multiple devotional categories with one supplier reduces freight complexity and vendor management overhead.
+There's also meaningful flexibility in the broader product line. Beyond this necklace, Mecrt carries wooden and Peruvian knotted rosaries, [rosary bracelets](/categories/rosary/), crucifix pendants, St. Benedict medals, religious scapulars, holy water bottles, wall crucifix ornaments, and metal jewelry accessories. If you're planning a seasonal catalog or a store reset, consolidating multiple devotional categories with one supplier reduces freight complexity and vendor management overhead.
 
 ## Questions to Ask Before Ordering
 

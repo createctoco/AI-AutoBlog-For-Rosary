@@ -26,7 +26,7 @@ We carry a range of Catholic religious goods in our [Alibaba store](https://mecr
 
 Guardian angel medals are naturally associated with protection, so they are commonly chosen for sacramental and memorial moments. In Catholic practice, baptism, First Communion, Confirmation, and wedding anniversaries all present opportunities for a small devotional souvenir. A keychain is practical because it can be carried every day, attached to a bag, or kept in a pocket — a reminder of faith that extends beyond the day of the ceremony.
 
-If you are planning a parish gift program, consider how the keychain will be distributed. A single bulk order of identical medals is straightforward, but you may also want to pair the keychain with a rosary for a more complete gift set. A guardian angel medal keychain alongside a simple rosary gives the recipient both a personal reminder and a tool for daily prayer. Catholic rosaries may be used for baptism, First Communion, Confirmation, weddings, memorials, daily prayer, and rosary groups, so a rosary-and-keychain bundle can serve multiple occasions at once.
+If you are planning a parish gift program, consider how the keychain will be distributed. A single bulk order of identical medals is straightforward, but you may also want to pair the keychain with a rosary for a more complete gift set. A guardian angel medal keychain alongside a simple rosary gives the recipient both a personal reminder and a tool for daily prayer. [Catholic rosaries](/categories/rosary/) may be used for baptism, First Communion, Confirmation, weddings, memorials, daily prayer, and rosary groups, so a rosary-and-keychain bundle can serve multiple occasions at once.
 
 ### Customization: Adding a Parish Name or Logo
 

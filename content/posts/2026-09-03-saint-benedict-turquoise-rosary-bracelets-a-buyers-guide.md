@@ -17,7 +17,7 @@ faqJson: |
 
 ## What This Product Is
 
-Most rosary bracelets in a wholesale catalog start to look interchangeable after a while. That's precisely why the Saint Benedict Rosary Prayer Bracelet from Mecrt earns a second look — its turquoise beads give retailers something different from the black and brown that dominate this category. It's still a classic, devotion-first product. The color just does the merchandising work for you.
+Most [rosary bracelets](/categories/rosary/) in a wholesale catalog start to look interchangeable after a while. That's precisely why the Saint Benedict Rosary Prayer Bracelet from Mecrt earns a second look — its turquoise beads give retailers something different from the black and brown that dominate this category. It's still a classic, devotion-first product. The color just does the merchandising work for you.
 
 Practically, this is an adjustable-string bracelet rather than a fixed-size cuff. That means one unit has to accommodate the range of wrist sizes you'd see across a parish, from a teenager at confirmation prep to an older woman at daily Mass. There's no clasp to fail and no sizing decision at the register. For a church bookstore or gift shop, that's a refreshingly simple item to stock and sell.
 

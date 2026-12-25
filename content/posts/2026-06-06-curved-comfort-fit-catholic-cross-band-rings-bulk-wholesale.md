@@ -57,9 +57,9 @@ One thing I always tell wholesale buyers: don’t underestimate the importance o
 
 I know, I know — you came here for rings, not a metallurgy lesson. But hear me out. We’ve tested a dozen different alloys over the years. Brass looks nice but turns green after six months. Sterling silver scratches too easily. Titanium is strong but hard to engrave. For a comfort fit Catholic ring, stainless steel is the sweet spot.
 
-We also do gold plating (18k or 24k) if your customers want something fancier. Just be aware: plated rings need more care. They’re not indestructible. If you’re selling to a church that buys in bulk for confirmation gifts, I’d recommend sticking with the steel. It’s more practical, and the cross band design still looks sharp.
+We also do gold plating (18k or 24k) if your customers want something fancier. Just be aware: plated rings need more care. They’re not indestructible. If you’re selling to a church that buys in bulk for [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/), I’d recommend sticking with the steel. It’s more practical, and the cross band design still looks sharp.
 
-One more thing — we recently added a rose-gold PVD option. Don’t ask me why. It just sells. Maybe because it matches the rosary beads we produce. Speaking of which, check out our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) if you’re looking for matching sets. Some of our wholesale clients pair the rings with a rosary necklace for a complete gift package. Works well for baptisms and confirmations.
+One more thing — we recently added a rose-gold PVD option. Don’t ask me why. It just sells. Maybe because it matches the rosary beads we produce. Speaking of which, check out our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) if you’re looking for matching sets. Some of our wholesale clients pair the rings with a [rosary necklace](/categories/rosary/) for a complete gift package. Works well for baptisms and confirmations.
 
 ---
 
@@ -73,7 +73,7 @@ Second, we’re flexible on packaging. Some churches want simple poly bags with 
 
 Third, we ship worldwide. Our Alibaba store ([https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/)) has all our current catalog. You can browse the ring options there, but I’ll give you a direct link to one of our bestsellers: the [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html). It’s a pendant, not a ring, but it uses the same cross design. Customers love the consistency.
 
-Oh, and one more thing — we offer samples. If you’re not sure about the comfort fit, order a single ring sample first. It’ll cost you shipping only. We’ll even throw in a couple of our wooden rosary beads for free. Try the [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) — they smell amazing and are a hit with older parishioners.
+Oh, and one more thing — we offer samples. If you’re not sure about the comfort fit, order a single ring sample first. It’ll cost you shipping only. We’ll even throw in a couple of our [wooden rosary beads](/posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/) for free. Try the [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) — they smell amazing and are a hit with older parishioners.
 
 ---
 

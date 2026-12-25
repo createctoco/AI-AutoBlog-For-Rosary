@@ -45,7 +45,7 @@ For OEM orders, customization is limited to eligible tags or packaging. The rosa
 
 ### Practical Use Cases: Matching the Rosary to the Occasion
 
-A one-decade rosary keychain is not a substitute for a full rosary, but it serves distinct purposes well. Catholic rosaries may be used for baptism, First Communion, Confirmation, weddings, memorials, daily prayer, and rosary groups. Here is how the one-decade format fits each context:
+A one-decade rosary keychain is not a substitute for a full rosary, but it serves distinct purposes well. [Catholic rosaries](/categories/rosary/) may be used for baptism, First Communion, Confirmation, weddings, memorials, daily prayer, and rosary groups. Here is how the one-decade format fits each context:
 
 - **Baptism and First Communion:** A small keychain rosary is a meaningful but non-intimidating gift for a child. It fits in a pocket or can be clipped to a backpack. The one-decade format is easier for a child to learn than a full rosary.
 - **Memorials and funerals:** A pocket rosary can be distributed to attendees as a keepsake. The keychain clip allows it to be attached to a purse or carried discreetly. Natural wood beads are appropriate for a reverent tone.

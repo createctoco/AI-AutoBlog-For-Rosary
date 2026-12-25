@@ -20,7 +20,7 @@ Before placing a large order, work through the following decision points with yo
 
 ### Identify the Recipient and the Rite First
 
-Catholic rosaries are used across a wide range of sacramental and devotional moments: baptism, First Communion, Confirmation, weddings, memorials, daily prayer, and rosary groups. Each context implies a different user, and that changes the specification you should order.
+[Catholic rosaries](/categories/rosary/) are used across a wide range of sacramental and devotional moments: baptism, First Communion, Confirmation, weddings, memorials, daily prayer, and rosary groups. Each context implies a different user, and that changes the specification you should order.
 
 For an infant baptism, the gift is often kept by the parents until the child is old enough to use it. A smaller bead size tends to be more appropriate here. For adult baptism, a standard-size rosary is usually expected. For First Communion or Confirmation, the recipient may carry or wear the rosary during the ceremony, so weight and cord type matter more. For memorials, buyers often look for a more subdued, classic design rather than a brightly colored one.
 

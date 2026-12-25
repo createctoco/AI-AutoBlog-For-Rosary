@@ -41,7 +41,7 @@ For stock colors, the minimum order quantity is 12 pieces. That's a low-risk way
 
 For custom work, the OEM/custom MOQ is 1,200 pieces. At that volume, Mecrt supports logo printing and color adjustments to align the pouches with your brand or with a specific program. The company runs independent design plus OEM and ODM services out of Yiwu, Zhejiang, and maintains an artisan team of more than 160 professional Peruvian knot craftsmen. Monthly output exceeds 100,000 pieces, with annual production capacity above USD 12 million — useful context if you're planning a seasonal launch and need volume held steady across several shipment dates.
 
-One argument for consolidating here: Mecrt's core lines extend well past packaging. The catalog covers wooden and Peruvian knotted rosaries, rosary bracelets, crucifix pendants, St. Benedict medals, religious scapulars, holy water bottles, wall crucifix ornaments, metal jewelry accessories, and other faith-themed gift supplies. A buyer who sources pouches and rosaries from the same supplier spends less time reconciling colors, and less time chasing two production timelines.
+One argument for consolidating here: Mecrt's core lines extend well past packaging. The catalog covers wooden and Peruvian knotted rosaries, [rosary bracelets](/categories/rosary/), crucifix pendants, St. Benedict medals, religious scapulars, holy water bottles, wall crucifix ornaments, metal jewelry accessories, and other faith-themed gift supplies. A buyer who sources pouches and rosaries from the same supplier spends less time reconciling colors, and less time chasing two production timelines.
 
 ## Questions to Ask Before Ordering
 

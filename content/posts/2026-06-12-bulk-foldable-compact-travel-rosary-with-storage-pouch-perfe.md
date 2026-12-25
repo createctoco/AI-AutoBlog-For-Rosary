@@ -81,7 +81,7 @@ The more you order, the less you pay per piece. Simple math.
 
 You can browse our travel rosary options on our Alibaba store: [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/). Check out this 8mm wooden rosary with crucifix — it’s a popular pick for travel sets: [https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
 
-We also have a version with a saint centerpiece, which some buyers prefer for confirmation gifts: [https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
+We also have a version with a saint centerpiece, which some buyers prefer for [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/): [https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
 
 And if you’re looking for something with a pendant cross that can also be worn as a necklace: [https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
 

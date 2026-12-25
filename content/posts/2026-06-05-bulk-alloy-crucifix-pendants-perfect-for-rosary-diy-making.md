@@ -86,7 +86,7 @@ The crucifix should feature a corpus that is respectful and anatomically proport
 
 Customization options available for bulk orders include:
 
-- **Engraving:** Add a parish name, event date, or sponsor logo on the back of the crucifix. This is popular for First Communion or Confirmation gifts.
+- **Engraving:** Add a parish name, event date, or sponsor logo on the back of the crucifix. This is popular for First Communion or [Confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/).
 - **Plating Variations:** We can match specific Pantone colors for gold or silver finishes to coordinate with your existing product line.
 - **Size Adjustments:** Standard crucifix lengths for rosaries range from 35mm to 55mm. We can produce custom sizes for special orders (minimum order quantities apply).
 - **Blessing Services:** For church distributors, we can coordinate with a local priest to bless the crucifixes before shipment, adding spiritual value for end users.
@@ -101,7 +101,7 @@ Sourcing bulk alloy crucifix pendants for rosary DIY manufacturing requires atte
 
 ## Shop Wholesale Rosary Beads
 
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
+Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
 
 ### Featured Products
 

@@ -106,7 +106,7 @@ We’re not a drop-shipper. We’re the factory. You can visit our Alibaba store
 Not all buyers want the same thing. Here’s what we’ve learned:
 
 **For church gift shops:**  
-Go with the 8mm wood bead rosary necklace with a St. Michael centerpiece. It’s unisex, affordable, and sells fast. Check this one: [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
+Go with the 8mm wood bead [rosary necklace](/categories/rosary/) with a St. Michael centerpiece. It’s unisex, affordable, and sells fast. Check this one: [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
 
 **For confirmation or first communion:**  
 Parents usually want something that looks a little fancier. A St. Michael crucifix pendant on a cord or chain works well. This one gets ordered a lot: [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
@@ -160,7 +160,7 @@ We ship worldwide. We answer emails within 24 hours. And we actually know what a
 
 ## Shop Wholesale Rosary Beads
 
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
+Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
 
 ### Featured Products
 

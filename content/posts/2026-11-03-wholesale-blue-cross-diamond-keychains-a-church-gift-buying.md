@@ -17,7 +17,7 @@ faqJson: |
 
 ## Product Overview
 
-Sourcing devotional gifts for a parish program or a church bookshop usually comes down to one tension: the item has to feel like a gift, not a trinket, and it still has to work at volume pricing. Keychains sit right in that gap. They're small enough to hand out by the hundred at a confirmation retreat, substantial enough to sell in a gift shop case, and useful enough that people actually keep them on their keys instead of dropping them in a drawer.
+Sourcing [devotional gifts](/categories/catholic-gifts/) for a parish program or a church bookshop usually comes down to one tension: the item has to feel like a gift, not a trinket, and it still has to work at volume pricing. Keychains sit right in that gap. They're small enough to hand out by the hundred at a confirmation retreat, substantial enough to sell in a gift shop case, and useful enough that people actually keep them on their keys instead of dropping them in a drawer.
 
 The Mecrt Blue Cross Catholic Church Gift Metal Keychain is built for exactly that middle ground. It pairs a diamond-encrusted cross with a blue finish, in a unisex format that suits men's and women's keyrings equally. The body is metal with a polished surface, and the crystal embellishments are set to hold through daily handling. Compact, easy to carry, and quietly symbolic — no oversized iconography, just a cross in blue.
 

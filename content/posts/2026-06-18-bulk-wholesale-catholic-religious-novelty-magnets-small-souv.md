@@ -48,7 +48,7 @@ Magnet souvenirs. Little ones. The kind people stick on fridges, filing cabinets
 
 We’ve been making these for years. Not the flimsy plastic kind that peel apart after a week. Our magnets use solid backing, strong magnets, and legit Catholic imagery. Crucifixes, Our Lady of Guadalupe, Saint Michael, Sacred Heart — the classics. They’re cheap enough to buy in bulk, durable enough to last.
 
-And here’s the thing: they sell year-round. Not just Easter or Christmas. People pick them up for First Communion favors, confirmation gifts, even as little tokens at retreats. One parish ordered 400 for a youth group event. They gave them out as door prizes. Gone in ten minutes.
+And here’s the thing: they sell year-round. Not just Easter or Christmas. People pick them up for First Communion favors, [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/), even as little tokens at retreats. One parish ordered 400 for a youth group event. They gave them out as door prizes. Gone in ten minutes.
 
 ## What Makes a Good Religious Magnet?
 
@@ -99,7 +99,7 @@ People overthink religious novelties. They want complicated designs, fancy mater
 
 We’ve been doing this long enough to know what works. And we’re happy to help you figure out what fits your customer base. Just reach out through our Alibaba store or send us a message directly. We’ll walk you through the options.
 
-Oh, and one more thing. If you’re wondering about 6mm rosary beads — yes, we make those too. But they’re small. Most people prefer 8mm or 10mm. The 6mm works well for children or for travel rosaries that fit in a pocket. Just something to keep in mind.
+Oh, and one more thing. If you’re wondering about [6mm rosary beads](/posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/) — yes, we make those too. But they’re small. Most people prefer 8mm or 10mm. The 6mm works well for children or for travel rosaries that fit in a pocket. Just something to keep in mind.
 
 For now, start with the magnets. They’re cheap, they’re Catholic, and they sell. What more do you need?
 

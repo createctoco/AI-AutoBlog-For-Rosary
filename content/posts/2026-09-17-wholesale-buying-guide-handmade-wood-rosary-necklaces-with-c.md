@@ -17,7 +17,7 @@ faqJson: |
 
 ## The Product in Brief
 
-This is a hand-strung Catholic rosary necklace built around natural wood beads, with a crucifix and Jesus pendant as the focal point. It's unisex, wearable every day, and designed to sit comfortably against the skin — which matters more than most buyers realize when they're sourcing for parish gift shops or devotional retail.
+This is a hand-strung Catholic [rosary necklace](/categories/rosary/) built around natural wood beads, with a crucifix and Jesus pendant as the focal point. It's unisex, wearable every day, and designed to sit comfortably against the skin — which matters more than most buyers realize when they're sourcing for parish gift shops or devotional retail.
 
 Who's it for? Church gift shops, faith-based retailers, spiritual boutiques, and importers who already carry a religious goods line and want a wooden rosary that doesn't look mass-produced. It also fits commemorative gifting: baptisms, confirmations, anniversaries, prayer group supplies. That range of use cases is useful for sourcing because one SKU can serve several retail contexts without a redesign.
 

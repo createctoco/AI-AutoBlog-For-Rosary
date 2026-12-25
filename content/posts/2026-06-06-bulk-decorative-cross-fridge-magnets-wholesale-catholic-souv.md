@@ -46,7 +46,7 @@ You know what surprised me last year? A church supply distributor from Texas pla
 
 That stuck with me. Because it’s true — people don’t just wear their faith anymore. They put it on their refrigerator. On their locker. On their office filing cabinet. And for wholesale buyers, that’s a goldmine of repeat orders.
 
-We’re a Catholic rosary beads factory in operation since 2003. We’ve shipped over 1.8 million units to 40+ countries. But the decorative cross fridge magnet category? That’s been growing at 22% year-over-year for us. And I think I know why.
+We’re a [Catholic rosary beads](/categories/rosary-beads/) factory in operation since 2003. We’ve shipped over 1.8 million units to 40+ countries. But the decorative cross fridge magnet category? That’s been growing at 22% year-over-year for us. And I think I know why.
 
 ### The Real Demand Behind Decorative Cross Fridge Magnets
 

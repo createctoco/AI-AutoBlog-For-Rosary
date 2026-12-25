@@ -23,7 +23,7 @@ The pendant offers a classic depiction of the Virgin Mary cradling the infant Je
 
 What matters for a wholesale buyer, though, goes beyond the design. The supplier behind this item is Mecrt (Yiwu) International Trade Co., Ltd., a company founded in 2015 and based in Yiwu, Zhejiang — the world's largest small commodity hub. Mecrt integrates independent design, handmade production, bulk wholesale, and OEM/ODM services under one roof, and it runs an artisan team of more than 160 professional Peruvian knot craftsmen. Monthly output on its devotional lines exceeds 100,000 pieces, with annual production capacity valued above USD 12 million. That's the kind of operational context you want before committing to a supplier relationship.
 
-The company's catalog also covers wooden and Peruvian knotted rosaries, rosary bracelets, crucifix pendants, St. Benedict medals, scapulars, holy water bottles, and wall crucifix ornaments. So the Marian pendant doesn't have to be a standalone SKU. For importers and distributors, it can anchor a broader devotional collection from one vetted manufacturer.
+The company's catalog also covers wooden and Peruvian knotted rosaries, [rosary bracelets](/categories/rosary/), crucifix pendants, St. Benedict medals, scapulars, holy water bottles, and wall crucifix ornaments. So the Marian pendant doesn't have to be a standalone SKU. For importers and distributors, it can anchor a broader devotional collection from one vetted manufacturer.
 
 ## Who This Fits: Buyers and Use Cases
 

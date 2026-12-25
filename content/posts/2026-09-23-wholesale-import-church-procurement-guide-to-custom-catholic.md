@@ -47,7 +47,7 @@ There are two paths here, and the right one depends on who you're selling to.
 
 That combination covers most of what a private-label buyer actually needs. Engraving handles the institutional market — parish names, retreat themes, memorial dedications, anniversary commissions. Bead color selection lets you build a coordinated line rather than a single SKU. Custom packaging is what turns a commodity rosary into something a gift shop can price with confidence.
 
-OEM and ODM work is part of Mecrt's standard service model, alongside its core lines of wooden and Peruvian knotted rosaries, rosary bracelets, crucifix pendants, St. Benedict medals, scapulars, holy water bottles, and wall crucifix ornaments. If you're sourcing a full devotional assortment rather than one item, that breadth saves you a second supplier conversation. OEM and custom minimum order quantity is 1,200 pieces.
+OEM and ODM work is part of Mecrt's standard service model, alongside its core lines of wooden and Peruvian knotted rosaries, [rosary bracelets](/categories/rosary/), crucifix pendants, St. Benedict medals, scapulars, holy water bottles, and wall crucifix ornaments. If you're sourcing a full devotional assortment rather than one item, that breadth saves you a second supplier conversation. OEM and custom minimum order quantity is 1,200 pieces.
 
 One thing worth saying plainly: pricing depends on your configuration. Bead color, engraving complexity, and packaging all move the number. Request a quote with your specs rather than assuming a flat per-unit rate.
 

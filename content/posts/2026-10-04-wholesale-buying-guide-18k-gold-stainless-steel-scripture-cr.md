@@ -31,7 +31,7 @@ Religious retailers and church gift shops are the obvious first fit. So are fait
 
 Confirmation, first communion, baptism, and retreat weekends all create repeat demand for exactly this kind of piece. Youth group leaders buy in modest quantities; parish offices buy in larger ones. Because it's unisex, you're not guessing at sizing splits or ordering two SKUs to cover the same shelf space — one line item serves the whole congregation.
 
-The gifting angle matters too. Distributors selling into Amazon or faith-based catalogs usually want an item that photographs well and doesn't need a long explanation. A gold-plated cross on a vintage strand is easy to merchandise. If you're sourcing for a mixed religious-goods catalog, this slots alongside crucifix pendants, St. Benedict medals, and rosary bracelets without competing with them.
+The gifting angle matters too. Distributors selling into Amazon or faith-based catalogs usually want an item that photographs well and doesn't need a long explanation. A gold-plated cross on a vintage strand is easy to merchandise. If you're sourcing for a mixed religious-goods catalog, this slots alongside crucifix pendants, St. Benedict medals, and [rosary bracelets](/categories/rosary/) without competing with them.
 
 Wondering whether it's better positioned as jewelry or as a gift item? In practice, most buyers do both — the plain strand sells it as an accessory, the scripture engraving sells it as a devotional piece, and the packaging you choose pushes it one direction or the other.
 

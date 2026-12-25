@@ -90,7 +90,7 @@ That’s the kind of relationship we build. We’re not a faceless factory. We�
 
 ### What About the Crucifix and Scapulars?
 
-Some buyers want a complete kit — rosary plus crucifix plus scapular. We get that. Especially for first communion or confirmation gifts. We make a [crucifix and saint medal rosary combo](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) that’s been really popular with catechists. The crucifix is attached with a jump ring that’s strong enough to hold, but not so tight that a kid can’t remove it if they want. We also offer [embroidered scapulars](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) that match the rosary. They’re made from a soft cotton blend that doesn’t scratch sensitive skin.
+Some buyers want a complete kit — rosary plus crucifix plus scapular. We get that. Especially for first communion or [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/). We make a [crucifix and saint medal rosary combo](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) that’s been really popular with catechists. The crucifix is attached with a jump ring that’s strong enough to hold, but not so tight that a kid can’t remove it if they want. We also offer [embroidered scapulars](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) that match the rosary. They’re made from a soft cotton blend that doesn’t scratch sensitive skin.
 
 One thing I’ve noticed: when you offer a matching set, churches buy more. It’s like a uniform effect. Kids feel special when everything coordinates. And parents appreciate not having to shop around for separate pieces.
 
@@ -110,7 +110,7 @@ Anyway, that’s my spiel. If you’re serious about helping children learn the 
 
 ## Shop Wholesale Rosary Beads
 
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
+Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
 
 ### Featured Products
 

@@ -90,7 +90,7 @@ We’ve seen some buyers start with 12 pieces, test the market, then come back f
 
 A baroque crucifix needs a good chain. A thin snake chain? No. A delicate cable chain? Also no. You need something substantial — a curb chain at least 2mm wide, or a rolo chain with solid links. We supply both.
 
-If you’re ordering just the crucifix (no chain), we can package them individually in velvet pouches or bulk in poly bags. If you want the full necklace, we string it and package it ready for retail. Our [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) comes with a matching chain already attached. That one’s popular for confirmation gifts.
+If you’re ordering just the crucifix (no chain), we can package them individually in velvet pouches or bulk in poly bags. If you want the full necklace, we string it and package it ready for retail. Our [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) comes with a matching chain already attached. That one’s popular for [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/).
 
 ### A Few Practical Tips for Wholesale Buyers
 

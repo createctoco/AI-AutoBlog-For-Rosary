@@ -149,7 +149,7 @@ Honestly, these bulk packs don't just work for weddings.
 Parish gift shops buy them for:
 - Baptism gifts
 - First Communion favors
-- Confirmation gifts
+- [Confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/)
 - Funeral memorials
 - Daily prayer groups
 

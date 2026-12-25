@@ -75,7 +75,7 @@ Here's a link to one of our best-selling sympathy rosaries — the 8mm wood with
 
 ### The Crucifix Matters
 
-Let me be blunt: some Catholic rosaries on the market have crucifixes that look like an afterthought. Tiny. Flimsy. The Corpus (the body of Christ) is barely visible.
+Let me be blunt: some [Catholic rosaries](/categories/rosary/) on the market have crucifixes that look like an afterthought. Tiny. Flimsy. The Corpus (the body of Christ) is barely visible.
 
 For a sympathy gift? That's a problem.
 

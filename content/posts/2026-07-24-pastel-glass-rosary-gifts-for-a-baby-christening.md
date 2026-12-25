@@ -60,7 +60,7 @@ While we cannot state specific lead times here, always request a physical sample
 
 ### Devotional and Occasion Suitability
 
-Catholic rosaries may be used for baptism, First Communion, Confirmation, weddings, memorials, daily prayer, and rosary groups. A pastel glass rosary is especially fitting for a christening because:
+[Catholic rosaries](/categories/rosary/) may be used for baptism, First Communion, Confirmation, weddings, memorials, daily prayer, and rosary groups. A pastel glass rosary is especially fitting for a christening because:
 
 - **Color Symbolism:** Pastel shades evoke purity, new life, and joy—themes central to baptism.  
 - **Keepsake Value:** Glass beads are durable enough to be stored for years, making the rosary a heirloom-quality reminder of the sacrament.  

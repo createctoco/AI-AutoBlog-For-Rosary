@@ -31,7 +31,7 @@ If you're sourcing for a religious goods store, a church supply shop, or a gift 
 
 Gift shops and cathedral or pilgrimage-site outlets tend to move these as standalone items, because the box is attractive enough to sell on its own. Church procurement officers come at it from a different angle: bulk quantities for parish events, retreats, or volunteer-run gift tables, where the box needs to look proper without a big unit cost.
 
-The most natural fit, though, is bundling. Mecrt's core range already covers wooden and Peruvian knotted rosaries, rosary bracelets, crucifix pendants, St. Benedict medals, scapulars, holy water bottles, and wall crucifix ornaments — so a distributor can order a rosary and matching box from one supplier and sell the pair as a ready-to-gift set. That's a better margin story than selling loose beads in a polybag, and it reduces the number of suppliers on your purchase order.
+The most natural fit, though, is bundling. Mecrt's core range already covers wooden and Peruvian knotted rosaries, [rosary bracelets](/categories/rosary/), crucifix pendants, St. Benedict medals, scapulars, holy water bottles, and wall crucifix ornaments — so a distributor can order a rosary and matching box from one supplier and sell the pair as a ready-to-gift set. That's a better margin story than selling loose beads in a polybag, and it reduces the number of suppliers on your purchase order.
 
 Event organizers use them the same way. Whether it's a confirmation class, a parish anniversary, or a diocesan gathering, a boxed rosary lands better than an unboxed one, and the buyer doesn't have to source packaging and contents separately.
 

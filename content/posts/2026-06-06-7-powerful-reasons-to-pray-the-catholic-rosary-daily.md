@@ -26,7 +26,7 @@ faqJson: |
 
 ## Why Our Rosaries Cost Less (and Last Longer) Than You Think
 
-Look, I’ll be straight with you. We’ve been making Catholic rosaries in our factory since 2005, and I’ve seen buyers get burned by cheap imports that fall apart after three Hail Marys. That’s not how we do things.
+Look, I’ll be straight with you. We’ve been making [Catholic rosaries](/categories/rosary/) in our factory since 2005, and I’ve seen buyers get burned by cheap imports that fall apart after three Hail Marys. That’s not how we do things.
 
 We’re a family-run operation in [City], China, but don’t let the location fool you. Every single rosary we ship is made with materials sourced from suppliers we’ve worked with for over a decade. The silver-plated crucifixes? We get them from a foundry that also supplies liturgical items to a diocese in Italy. The wooden beads? Rosewood from a trusted mill in Fujian. No shortcuts.
 
@@ -78,7 +78,7 @@ Oh, and one last thing. If you order before the 15th of the month, we can usuall
 
 ## Shop Wholesale Rosary Beads
 
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
+Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
 
 ### Featured Products
 

@@ -50,7 +50,7 @@ We’ve been making rosaries for Catholic churches for over a decade now. Our fa
 
 ### The 8mm Wooden Rosary — Our Most Requested Confirmation Gift
 
-Honestly, the 8mm size outsells everything else by a mile. For confirmation gifts, it hits the sweet spot — not too chunky for a teenager, not too dainty for an adult.
+Honestly, the 8mm size outsells everything else by a mile. For [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/), it hits the sweet spot — not too chunky for a teenager, not too dainty for an adult.
 
 Our [8mm and 10mm Catholic Rosary Prayer Beads](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) use real solid wood. Not plastic. Not resin pretending to be wood. Each bead gets hand-carved and polished by our craftsmen. You can feel the difference when you hold it.
 

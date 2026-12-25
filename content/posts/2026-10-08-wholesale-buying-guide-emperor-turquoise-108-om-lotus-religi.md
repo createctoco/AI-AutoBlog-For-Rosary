@@ -23,7 +23,7 @@ The piece is built around genuine emperor turquoise, cut into beads with a rich,
 
 So it serves two purchase motivations at once: devotional use, and the natural-stone appeal that wellness shoppers respond to. That dual positioning matters for retail sell-through — one strand can sit in a Catholic gift shop window and in a studio retail corner without looking out of place.
 
-Mecrt names yoga studios, Buddhist supply stores and wellness retailers as the target channel, and the product spec also points to luxury religious gifts and holistic wellness collections. For a sourcing buyer, that's a useful planning signal. It tells you where the item tends to move, and roughly who else will be quoting against you.
+Mecrt names yoga studios, Buddhist supply stores and wellness retailers as the target channel, and the product spec also points to luxury [religious gifts](/categories/catholic-gifts/) and holistic wellness collections. For a sourcing buyer, that's a useful planning signal. It tells you where the item tends to move, and roughly who else will be quoting against you.
 
 Worth being clear on one thing up front: this is a meditation and wellness-adjacent piece rather than a Catholic devotional item. If your catalog is strictly rosaries and sacramentals, treat it as a line extension, not a core replacement.
 

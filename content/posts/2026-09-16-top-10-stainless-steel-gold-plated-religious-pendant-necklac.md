@@ -31,7 +31,7 @@ For wholesale purposes, the vintage direction is worth a second look. Antique-le
 
 What the material spec doesn't cover, you should ask about. Chain length, pendant dimensions, clasp type, plating thickness, and packaging format aren't fixed across every order — they vary by item and configuration. Contact us to confirm the exact spec sheet for the variant you're quoting, and if plating durability is a deciding factor in your market, get the plating spec in writing rather than inferring it from a photo.
 
-It also helps to know where this sits in the wider production picture. Mecrt's core lines cover wooden and Peruvian knotted rosaries, rosary bracelets, crucifix pendants, St. Benedict medals, scapulars, holy water bottles, wall crucifix ornaments, and metal jewelry accessories. The company operates from Yiwu, Zhejiang, with an artisan team of more than 160 Peruvian knot craftsmen and monthly output above 100,000 pieces. For a buyer consolidating faith-goods supply, that breadth matters as much as the individual piece.
+It also helps to know where this sits in the wider production picture. Mecrt's core lines cover wooden and Peruvian knotted rosaries, [rosary bracelets](/categories/rosary/), crucifix pendants, St. Benedict medals, scapulars, holy water bottles, wall crucifix ornaments, and metal jewelry accessories. The company operates from Yiwu, Zhejiang, with an artisan team of more than 160 Peruvian knot craftsmen and monthly output above 100,000 pieces. For a buyer consolidating faith-goods supply, that breadth matters as much as the individual piece.
 
 ## Ordering: MOQ and Customization
 

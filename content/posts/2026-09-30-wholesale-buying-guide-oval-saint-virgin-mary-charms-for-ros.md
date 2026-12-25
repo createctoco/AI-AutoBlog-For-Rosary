@@ -47,7 +47,7 @@ OEM and custom orders start at 1,200 pieces. At that volume you're not really bu
 
 What can be adjusted? Finish is one lever — antique or bright plating — and custom packaging is another. Specific saint variations are also on the table, and that's usually the first question buyers raise, because a mix is only useful if the saints in it match your market. A parish with a particular devotion wants that medal represented.
 
-Beyond charms, the catalog covers Peruvian knotted rosaries, rosary bracelets, crucifix pendants, St. Benedict medals, scapulars, holy water bottles and wall crucifix ornaments. If you're consolidating vendors, that's useful — one purchase order, one set of shipping documents, one contact. The company runs a stable artisan team of over 160 Peruvian knot craftsmen with monthly output above 100,000 pieces, so volume orders aren't a stretch.
+Beyond charms, the catalog covers Peruvian knotted rosaries, [rosary bracelets](/categories/rosary/), crucifix pendants, St. Benedict medals, scapulars, holy water bottles and wall crucifix ornaments. If you're consolidating vendors, that's useful — one purchase order, one set of shipping documents, one contact. The company runs a stable artisan team of over 160 Peruvian knot craftsmen with monthly output above 100,000 pieces, so volume orders aren't a stretch.
 
 Pricing for large-scale or tailored projects is quoted directly. There's no published tier table, so request a quote and you'll get numbers built around your quantity, finish and packaging.
 

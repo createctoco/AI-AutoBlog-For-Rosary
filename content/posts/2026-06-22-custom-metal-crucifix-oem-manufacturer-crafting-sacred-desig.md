@@ -90,7 +90,7 @@ We can match your existing church decor or liturgical season colors. For Advent,
 
 Custom metal crucifixes take 4-6 weeks from mold creation to production. That's if everything goes smooth. Prototyping adds another week. We always tell buyers: plan 8 weeks for the first order. Reorders? Faster — 3-4 weeks, since the mold is already done.
 
-We've had parishes panic because they forgot to order confirmation gifts. We get it. For rush orders, we can sometimes pull from our existing crucifix stock and do custom packaging instead. Not ideal, but it works in a pinch.
+We've had parishes panic because they forgot to order [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/). We get it. For rush orders, we can sometimes pull from our existing crucifix stock and do custom packaging instead. Not ideal, but it works in a pinch.
 
 ### The Rosary Connection
 

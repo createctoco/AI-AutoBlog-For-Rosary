@@ -59,7 +59,7 @@ We had a client from a Catholic bookstore chain in the Philippines who originall
 
 ### The Crucifix That Matches
 
-If you’re stocking pendants, you probably need matching crucifixes too. We make a [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) that pairs well with this Sacred Heart. Same brass alloy, same hand-polish. We’ve had customers buy them together for confirmation gift sets. The cross is 50mm tall, so it’s not dwarfed by the pendant.
+If you’re stocking pendants, you probably need matching crucifixes too. We make a [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) that pairs well with this Sacred Heart. Same brass alloy, same hand-polish. We’ve had customers buy them together for [confirmation gift sets](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/). The cross is 50mm tall, so it’s not dwarfed by the pendant.
 
 Oh, and don’t get me started on the “Saint” part of that listing. That’s actually a small St. Benedict medal attached to the crucifix. Some buyers use it as a standalone pendant, but most combine it with the Sacred Heart for a full set. We ship them boxed or bulk — your call.
 
@@ -97,7 +97,7 @@ Our Alibaba store is open 24/7: [https://mecrt.en.alibaba.com/](https://mecrt.en
 
 ## Shop Wholesale Rosary Beads
 
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
+Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
 
 ### Featured Products
 

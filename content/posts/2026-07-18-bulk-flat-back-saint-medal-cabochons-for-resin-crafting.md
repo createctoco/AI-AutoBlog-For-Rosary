@@ -40,7 +40,7 @@ For OEM orders (1200+ pieces), you can customize the packaging or a small tag wi
 
 ### Integration with Other Catholic Religious Goods
 
-If your project involves multiple components, consider how the cabochon fits with other items from the same source. For instance, a resin pendant featuring a saint cabochon could be paired with a cord rosary from our selection. Our Catholic rosaries are used for baptism, First Communion, Confirmation, weddings, memorials, daily prayer, and rosary groups. A resin-embedded cabochon pendant on a wooden bead chain (6 mm, 8 mm, or 10 mm) could serve as a baptismal gift or a Confirmation keepsake.
+If your project involves multiple components, consider how the cabochon fits with other items from the same source. For instance, a resin pendant featuring a saint cabochon could be paired with a cord rosary from our selection. Our [Catholic rosaries](/categories/rosary/) are used for baptism, First Communion, Confirmation, weddings, memorials, daily prayer, and rosary groups. A resin-embedded cabochon pendant on a wooden bead chain (6 mm, 8 mm, or 10 mm) could serve as a baptismal gift or a Confirmation keepsake.
 
 For larger parish orders, you might explore our Catholic rosary products that use natural solid wood beads. The hand-polished finish on those beads complements the smooth surface of a resin cabochon. Similarly, our scapulars and liturgical stoles could be part of a broader devotional product line, but note that cabochon integration with fabric items requires separate adhesive considerations.
 

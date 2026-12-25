@@ -46,7 +46,7 @@ Let me tell you something. St. Michael is a big deal in Catholic tradition. Prot
 
 We make these pendants in-house. Two-tone finish: gold and silver. Not painted, not plated thin. It’s real metal work, and we’ve been doing it long enough to know what holds up.
 
-Now, you might be wondering — why two-tone? Simple. It matches everything. Silver chain? Gold chain? Both work. Some buyers tell us their customers wear it daily, even under work clothes. Others buy it for confirmation gifts or baptism keepsakes.
+Now, you might be wondering — why two-tone? Simple. It matches everything. Silver chain? Gold chain? Both work. Some buyers tell us their customers wear it daily, even under work clothes. Others buy it for [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/) or baptism keepsakes.
 
 We’ve seen a lot of suppliers try to cut corners on this stuff. Thin plating. Fake gold. Cheap clasps. That’s not how we do it. Every pendant we ship gets checked. No loose parts. No fading after a month of wear.
 
@@ -126,7 +126,7 @@ No pressure. Just good Catholic goods, made right.
 
 ## Shop Wholesale Rosary Beads
 
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
+Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
 
 ### Featured Products
 

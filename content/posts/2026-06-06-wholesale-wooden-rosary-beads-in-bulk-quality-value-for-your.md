@@ -40,7 +40,7 @@ faqJson: |
   }
 ---
 
-We've been making rosaries since before "fast fashion" was a thing. I'm talking about the kind of wood that feels warm in your hand, not that cold plastic stuff. Our wholesale wooden rosary beads bulk orders go out to parishes, gift shops, and importers who actually care about what people hold when they pray.
+We've been making rosaries since before "fast fashion" was a thing. I'm talking about the kind of wood that feels warm in your hand, not that cold plastic stuff. Our wholesale [wooden rosary beads](/posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/) bulk orders go out to parishes, gift shops, and importers who actually care about what people hold when they pray.
 
 Let me tell you something. A few months back, we shipped 12,000 units of our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) to a distributor in the Philippines. They wanted the olive wood finish, 8mm beads, with a simple brass crucifix. No bells and whistles. But the client specifically asked about the cord — could it handle humidity? We use a twisted waxed cord that doesn't fray easy. That order took three weeks to produce, and we tested every 50th piece for knot tightness. I don't trust machines for that part. We do it by hand.
 
@@ -96,7 +96,7 @@ And if you have questions — about custom packaging, mixed sizes, or even the c
 
 ## Shop Wholesale Rosary Beads
 
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
+Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
 
 ### Featured Products
 

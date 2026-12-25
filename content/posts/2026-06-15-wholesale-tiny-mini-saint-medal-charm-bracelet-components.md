@@ -69,7 +69,7 @@ If you’re looking to source bulk components like these, check our [Alibaba sto
 
 ### Mixing Medals with Wooden Beads
 
-We’ve seen a growing number of buyers pairing these tiny saint medals with our wooden rosary beads. Not full rosaries — just the beads and the medal, sold as a DIY kit. The customer strings it themselves. It’s a hit with Catholic craft groups and homeschool families.
+We’ve seen a growing number of buyers pairing these tiny saint medals with our [wooden rosary beads](/posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/). Not full rosaries — just the beads and the medal, sold as a DIY kit. The customer strings it themselves. It’s a hit with Catholic craft groups and homeschool families.
 
 Our wooden beads are real solid wood. Not plastic. Not resin. Real olive wood or rosewood, hand-carved and polished one bead at a time. You can feel the grain. Some buyers tell us their customers specifically request “the wooden ones that smell like a church.” That’s the olive wood.
 

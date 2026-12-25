@@ -82,7 +82,7 @@ Let’s talk numbers. A lot of buyers come in expecting $0.50 per rosary. That�
 
 For example, if you order 500 rosaries and 500 scapulars together, we can give you a volume discount. We’ve done that for several parish groups. They get a consistent look across all their baptism supplies, and they save 10-15% compared to ordering separately.
 
-If you’re looking for something more premium, this [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) is a step up. It’s a necklace-style rosary with a detailed crucifix. Great for adult baptisms or confirmation gifts. We’ve sold these to churches in Canada and the UK. The feedback is always the same — “feels substantial, not cheap.”
+If you’re looking for something more premium, this [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) is a step up. It’s a necklace-style rosary with a detailed crucifix. Great for adult baptisms or [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/). We’ve sold these to churches in Canada and the UK. The feedback is always the same — “feels substantial, not cheap.”
 
 ### One More Thing About Scapulars
 
@@ -106,7 +106,7 @@ Now go ahead and browse our store. Or send us a message. We’ll take it from th
 
 ## Shop Wholesale Rosary Beads
 
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
+Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
 
 ### Featured Products
 

@@ -64,7 +64,7 @@ And here’s something we’re proud of: we can match the medal to a rosary. Say
 
 A lot of our rosaries use real solid wood. We’re talking natural beechwood, olive wood, sometimes rosewood. Not resin, not plastic imitation. Each bead is hand-carved and polished. You can feel the grain.
 
-We’ve got a [rose fragrance wooden bead rosary](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) that’s been very popular for confirmation gifts. The scent is subtle, not chemical. People like that.
+We’ve got a [rose fragrance wooden bead rosary](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) that’s been very popular for [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/). The scent is subtle, not chemical. People like that.
 
 If you’re pairing a St Benedict medal with a wooden rosary, the contrast works well — dark medal, light wood. Or silver medal, dark wood. We can do both.
 
@@ -121,7 +121,7 @@ We also offer mixed containers — you can combine St Benedict pendants with ros
 
 ### What We Don’t Do
 
-We don’t make Islamic prayer beads. No Buddhist malas. No Hindu jewelry. Nothing against those — we just don’t do them. We’re a Catholic religious goods factory. That’s our lane.
+We don’t make Islamic prayer beads. No Buddhist malas. No Hindu jewelry. Nothing against those — we just don’t do them. We’re a Catholic [religious goods factory](/posts/2026-06-05-top-catholic-religious-goods-manufacturer-in-china-quality-f/). That’s our lane.
 
 We also don’t use cheap metal alloys that turn green. Our medals are brass or zinc alloy, plated in gold, silver, or antique bronze. If you order a sample and test it, you’ll see.
 

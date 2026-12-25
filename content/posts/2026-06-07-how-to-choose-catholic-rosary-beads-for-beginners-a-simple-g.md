@@ -44,7 +44,7 @@ faqJson: |
 
 I’ve been making rosaries for over a decade now. Seen a lot of beginners walk into this completely lost. They pick something pretty, then realize the beads are too small for their fingers, or the chain breaks after two weeks. Let’s cut through the noise.
 
-You’re here because you want to buy Catholic rosary beads — maybe for yourself, maybe for a parish group, maybe for a first communion class. Good. We’ll talk about what matters and what doesn’t.
+You’re here because you want to buy [Catholic rosary beads](/categories/rosary-beads/) — maybe for yourself, maybe for a parish group, maybe for a first communion class. Good. We’ll talk about what matters and what doesn’t.
 
 ### Start With the Bead Size
 

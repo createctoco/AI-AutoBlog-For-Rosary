@@ -47,7 +47,7 @@ For wholesale buyers serving parishes, schools, or diocesan gift shops, customiz
 
 ### Matching the Rosary to Its Use Case
 
-Catholic rosaries serve multiple sacramental and devotional purposes. A relic rosary with Holy Land olive wood beads is particularly appropriate for:
+[Catholic rosaries](/categories/rosary/) serve multiple sacramental and devotional purposes. A relic rosary with Holy Land olive wood beads is particularly appropriate for:
 
 - **First Communion and Confirmation:** These milestones often call for a meaningful, durable gift that the recipient can keep for years. Olive wood’s natural beauty and hand-polished finish make it a dignified choice.
 - **Weddings and memorials:** A relic rosary can serve as a wedding favor or memorial keepsake, especially if customized with the couple’s or deceased’s name.

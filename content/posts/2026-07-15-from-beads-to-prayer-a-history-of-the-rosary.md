@@ -77,7 +77,7 @@ When sourcing rosaries for resale or church distribution, keep these historical 
 
 ### Next Steps for the Wholesale Buyer
 
-The history of the rosary is a history of adaptation: from prayer ropes to structured decades, from simple wood to varied materials, from private devotion to public parish use. As a buyer, your job is to match that history to the needs of your customers.
+The [history of the rosary](/posts/the-history-and-symbolism-of-the-59-bead-catholic-rosary/) is a history of adaptation: from prayer ropes to structured decades, from simple wood to varied materials, from private devotion to public parish use. As a buyer, your job is to match that history to the needs of your customers.
 
 We invite you to browse our product listings to see the range of options available. For standard in-stock rosaries (minimum 12 pieces), consider the [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) or the [Rose Fragrance Wooden Bead 6mm Holy Rosary](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html). For a more decorative option, the [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) may suit weddings or Confirmation gifts.
 

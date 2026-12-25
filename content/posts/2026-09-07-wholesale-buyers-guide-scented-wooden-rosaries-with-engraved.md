@@ -47,7 +47,7 @@ For established retailers and distributors who want to move quickly, the stock r
 
 For buyers planning larger runs — or who need the product to carry their own identity — the OEM/ODM route opens up more possibilities. Custom orders start around 1,200 pieces, which suits established church supply brands, Amazon sellers, and distributors with steady volume. You can discuss branding, custom packaging, and product adjustments directly with the supplier, and the company's core services include independent design, handmade production, and bulk wholesale.
 
-Mecrt's catalog spans far beyond this one rosary, too: wooden and Peruvian knotted rosaries, rosary bracelets, crucifix pendants, St. Benedict medals, scapulars, holy water bottles, and wall crucifixes, among other faith-themed gifts. So if this design gets you interested in the supplier, there's a broader relationship worth exploring. Multiple optional colors, sizes, and logo customization are available across the range.
+Mecrt's catalog spans far beyond this one rosary, too: wooden and Peruvian knotted rosaries, [rosary bracelets](/categories/rosary/), crucifix pendants, St. Benedict medals, scapulars, holy water bottles, and wall crucifixes, among other faith-themed gifts. So if this design gets you interested in the supplier, there's a broader relationship worth exploring. Multiple optional colors, sizes, and logo customization are available across the range.
 
 One more practical note: the company runs 24/7 online customer service, which helps when you're coordinating orders from a different time zone. Your questions don't have to wait for a business-hours email window.
 

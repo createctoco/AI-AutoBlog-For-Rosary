@@ -17,7 +17,7 @@ faqJson: |
 
 ## Overview
 
-Church supply buyers and importers working the devotional category are usually balancing two demands at once: a unit cost low enough to move in volume, and a product that still feels worth handing to someone. A natural wooden bead cross bracelet lands in that middle ground fairly neatly. It's a retro rosary bracelet built around smooth wooden beads and a brown wooden cross pendant — simple to display, simple to price, and easy to bundle into gift or giveaway programs.
+Church supply buyers and importers working the devotional category are usually balancing two demands at once: a unit cost low enough to move in volume, and a product that still feels worth handing to someone. A natural wooden bead cross bracelet lands in that middle ground fairly neatly. It's a retro rosary bracelet built around smooth wooden beads and a brown [wooden cross pendant](/posts/2026-06-05-wooden-cross-pendant-vs-metal-cross-which-style-suits-you-be/) — simple to display, simple to price, and easy to bundle into gift or giveaway programs.
 
 Where does it fit on a shelf? Religious retailers and gift shops tend to place it near rosaries and rosary bracelets. Church supply stores can stack it with sacramental gifts. Event organizers buy it in bulk for parish giveaways, retreats, and youth group handouts. Faith-based subscription boxes use pieces like this as an add-in that doesn't blow the box budget. It also works as a marketplace listing for Amazon sellers who already carry Catholic devotional jewelry, since one SKU covers both a wearable and a gifting use case.
 

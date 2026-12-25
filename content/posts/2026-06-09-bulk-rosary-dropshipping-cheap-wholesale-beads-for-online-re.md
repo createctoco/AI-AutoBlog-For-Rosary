@@ -78,7 +78,7 @@ We’ve had resellers start with 12 pieces, sell out in a week, and come back fo
 
 We have a lot of options. Some customers want a simple cross. Others want a detailed crucifix with Corpus. Some want a Saint Benedict medal attached. We’ve got all of that.
 
-Check this one — it’s a [Catholic Rosary Crucifix with Saint Benedict medal](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html). Sells well for confirmation gifts and first communion.
+Check this one — it’s a [Catholic Rosary Crucifix with Saint Benedict medal](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html). Sells well for [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/) and first communion.
 
 ## Dropshipping specific tips
 
@@ -130,7 +130,7 @@ One last thing — don’t overthink it. People need rosaries. They pray with th
 
 ## Shop Wholesale Rosary Beads
 
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
+Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
 
 ### Featured Products
 

@@ -22,7 +22,7 @@ The most common question from buyers is whether wooden rosaries offer advantages
 
 A practical tradeoff exists: solid wood beads are hand polished, giving them a smooth finish that resists splintering, but they are more porous than coated alternatives. For children who may handle the rosary frequently or carry it in a pocket, consider whether a sealed finish is important. Because finish specifications vary by item, confirm the sealing method for the particular bead size you need before placing a bulk order.
 
-Common rosary bead sizes for children are 6 mm, 8 mm, 10 mm, and 12 mm. Availability varies by item, so check the product listing for your selected model. A 6 mm bead is often suitable for smaller hands or for a rosary worn as a bracelet, while 8 mm or 10 mm beads are more typical for a standard-length rosary that a child can grasp comfortably. Larger beads, such as 12 mm, may be too bulky for young children but can work for older communicants or for rosaries intended as keepsakes.
+Common [rosary bead sizes](/posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/) for children are 6 mm, 8 mm, 10 mm, and 12 mm. Availability varies by item, so check the product listing for your selected model. A 6 mm bead is often suitable for smaller hands or for a rosary worn as a bracelet, while 8 mm or 10 mm beads are more typical for a standard-length rosary that a child can grasp comfortably. Larger beads, such as 12 mm, may be too bulky for young children but can work for older communicants or for rosaries intended as keepsakes.
 
 ### Evaluating Cord Rosaries for Durability and Safety
 
@@ -55,7 +55,7 @@ Before finalizing your order, review these decision criteria:
 - **Customization eligibility**: For OEM orders, ensure the rosary includes a tag or packaging that can be printed with your church or school name.
 - **Order quantity**: For custom-logo orders, 1200 pieces is the minimum. For standard in-stock rosaries, 12 pieces is the minimum.
 
-You can browse our selection of First Holy Communion rosaries at our Alibaba store: [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/). Two relevant product lines to consider are the Catholic Rosary Prayer Beads in 8-10mm wood ([link](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)) and the Catholic Rosary Crucifix Religious Jewelry Saint model ([link](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)). Both are suitable for children and can be ordered in the quantities described above.
+You can browse our selection of First Holy Communion rosaries at our Alibaba store: [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/). Two relevant product lines to consider are the Catholic [Rosary Prayer Beads](/categories/rosary/) in 8-10mm wood ([link](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)) and the Catholic Rosary Crucifix Religious Jewelry Saint model ([link](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)). Both are suitable for children and can be ordered in the quantities described above.
 
 ### Next Step for Buyers
 

@@ -38,7 +38,7 @@ Peruvian knots are tightly wound and create a rounded, textured bump. They hold 
 
 ### Sacramental Occasions and Inventory Planning
 
-Catholic rosaries are used across a wide range of sacramental and devotional events. Understanding these use cases helps a wholesale buyer stock appropriate designs for each occasion.
+[Catholic rosaries](/categories/rosary/) are used across a wide range of sacramental and devotional events. Understanding these use cases helps a wholesale buyer stock appropriate designs for each occasion.
 
 - **Baptism and First Communion:** Rosaries for these events are often smaller (6 mm or 8 mm beads) and may feature white, pastel, or light blue finishes. They are frequently given as keepsakes, so packaging and tag customization are common requests. For OEM orders of 1200 pieces or more, you can add a church name or event date to the packaging or an attached tag.
 

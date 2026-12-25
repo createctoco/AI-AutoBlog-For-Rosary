@@ -43,7 +43,7 @@ Stock ordering is the faster route. Need to test demand in a new market, repleni
 
 Custom runs are where the deeper margin opportunities live. Mecrt offers OEM and ODM services, meaning you can have the medal produced to your own specifications. Logo customization is a standard option across the company's product lines, so adding a parish emblem, a ministry mark, or a brand logo to the pendant or its packaging is well within scope. Custom orders carry an MOQ of 1,200 pieces, which is realistic for a supplier that runs dedicated production for brand clients and established distributors.
 
-The customization possibilities extend beyond the medal itself. Mecrt's catalog spans wooden and Peruvian knotted rosaries, rosary bracelets, crucifix pendants, St. Benedict medals, scapulars, holy water bottles, wall crucifixes, and other faith-themed gifts. If you're building a coordinated line — say, a medal paired with a matching rosary or a gift card — the same supplier can cover the whole range. That consolidation simplifies your supply chain and can strengthen your position when negotiating combined orders.
+The customization possibilities extend beyond the medal itself. Mecrt's catalog spans wooden and Peruvian knotted rosaries, [rosary bracelets](/categories/rosary/), crucifix pendants, St. Benedict medals, scapulars, holy water bottles, wall crucifixes, and other faith-themed gifts. If you're building a coordinated line — say, a medal paired with a matching rosary or a gift card — the same supplier can cover the whole range. That consolidation simplifies your supply chain and can strengthen your position when negotiating combined orders.
 
 ## Questions to Ask Before Ordering
 

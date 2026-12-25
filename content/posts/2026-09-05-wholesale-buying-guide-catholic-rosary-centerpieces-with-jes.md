@@ -43,7 +43,7 @@ Custom finishes are the first thing to explore. Perhaps your market prefers an a
 
 Packaging is a quiet lever in Catholic goods retail. A carded display version with a printed prayer on the back might sell well in a gift shop, while a loose bulk pack suits a rosary assembly line. Since Mecrt can align packaging to your market needs, this is worth raising during your inquiry rather than after your first order arrives.
 
-And the centerpiece doesn't have to be your only conversation with this supplier. Mecrt's product lines already cover wooden and Peruvian-knotted rosaries, rosary bracelets, crucifix pendants, St. Benedict medals, religious scapulars, holy water bottles, wall crucifix ornaments, and metal jewelry accessories. If this pendant earns a place in your catalog, adjacent products from the same manufacturer can consolidate your vendor list — always a good thing for a procurement officer juggling freight and payment terms.
+And the centerpiece doesn't have to be your only conversation with this supplier. Mecrt's product lines already cover wooden and Peruvian-knotted rosaries, [rosary bracelets](/categories/rosary/), crucifix pendants, St. Benedict medals, religious scapulars, holy water bottles, wall crucifix ornaments, and metal jewelry accessories. If this pendant earns a place in your catalog, adjacent products from the same manufacturer can consolidate your vendor list — always a good thing for a procurement officer juggling freight and payment terms.
 
 One commercial figure deserves attention. The in-stock MOQ of 12 pieces makes sampling easy. Custom work, however, starts at 1,200 pieces. Read that second number as a signal: if you want a custom finish or packaging, come with a demand forecast that supports real volume.
 

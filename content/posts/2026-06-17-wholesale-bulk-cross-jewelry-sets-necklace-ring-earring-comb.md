@@ -64,7 +64,7 @@ Third: sizing.
 
 A necklace with a 2-inch cross pendant? That’s a standard size for adults. But for children’s first communion sets, you want something smaller — maybe 1.2 inches. Earrings should match proportionally. Rings too.
 
-We’ve been getting a lot of orders lately for matching sets from parish gift shops. They sell them as baptism keepsakes or mother-daughter gift combos. The 8mm rosary beads we make pair nicely with a matching cross pendant. Honestly, that combination outsells standalone pieces by a good margin.
+We’ve been getting a lot of orders lately for matching sets from parish gift shops. They sell them as baptism keepsakes or mother-daughter gift combos. The [8mm rosary beads](/posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/) we make pair nicely with a matching cross pendant. Honestly, that combination outsells standalone pieces by a good margin.
 
 ### The Difference Between Our Jewelry and Cheap Imports
 

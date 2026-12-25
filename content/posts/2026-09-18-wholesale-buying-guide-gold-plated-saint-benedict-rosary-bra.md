@@ -21,7 +21,7 @@ The Saint Benedict cross pendant rosary bracelet is a dual-purpose devotional ac
 
 It sits in the baptism and confirmation gifts category, though it isn't limited to those occasions. Church gift shops, religious goods retailers, and baptism supply stores are the natural channels. So are parish bookstores that need a small, meaningful item under a gifting budget, and online sellers who want a devotional piece light enough for low-cost parcel shipping.
 
-Mecrt is the supplier behind it — a Yiwu-based company founded in 2015, specializing in Catholic religious crafts and devotional jewelry, and trading worldwide through mecrt.com. The wider catalogue includes wooden and Peruvian knotted rosaries, rosary bracelets, crucifix pendants, St. Benedict medals, scapulars, holy water bottles, wall crucifix ornaments, and metal jewelry accessories. If you're already buying rosaries from a China-based supplier, this bracelet fits the same purchase order without adding a new vendor relationship.
+Mecrt is the supplier behind it — a Yiwu-based company founded in 2015, specializing in Catholic religious crafts and devotional jewelry, and trading worldwide through mecrt.com. The wider catalogue includes wooden and Peruvian knotted rosaries, [rosary bracelets](/categories/rosary/), crucifix pendants, St. Benedict medals, scapulars, holy water bottles, wall crucifix ornaments, and metal jewelry accessories. If you're already buying rosaries from a China-based supplier, this bracelet fits the same purchase order without adding a new vendor relationship.
 
 ## Design and Craft Details
 

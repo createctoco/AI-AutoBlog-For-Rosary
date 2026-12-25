@@ -42,7 +42,7 @@ faqJson: |
 
 ## How to Clean and Maintain Wooden Rosary Beads (From a Factory That Makes Them)
 
-We get this question a lot. "How do I keep my wooden rosary beads looking good?" And honestly, it's a fair question. Wood is alive — it breathes, it changes. Unlike plastic beads that just sit there forever, wood responds to temperature, humidity, and even the oils on your fingers.
+We get this question a lot. "How do I keep my [wooden rosary beads](/posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/) looking good?" And honestly, it's a fair question. Wood is alive — it breathes, it changes. Unlike plastic beads that just sit there forever, wood responds to temperature, humidity, and even the oils on your fingers.
 
 Let's talk about it. Straight from our workshop.
 

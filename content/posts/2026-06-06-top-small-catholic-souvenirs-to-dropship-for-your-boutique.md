@@ -98,11 +98,11 @@ We’ve been on Alibaba since 2016. We have a 4.9 rating. I’m proud of that.
 
 You’d think the classic rosary is the only thing that moves. But honestly? Some of our best sellers are the ones I didn’t expect.
 
-The Rose Fragrance Wooden Bead rosary — [https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) — that thing sells like crazy. Women buy it for their mothers. Young girls buy it for confirmation gifts. It smells like roses. I didn’t think people cared about that. They do.
+The Rose Fragrance Wooden Bead rosary — [https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) — that thing sells like crazy. Women buy it for their mothers. Young girls buy it for [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/). It smells like roses. I didn’t think people cared about that. They do.
 
 And scapulars. I swear, scapulars are the forgotten gem of Catholic souvenirs. We make embroidered ones that look really sharp. [https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) — these are popular for parish groups and First Communion events. They’re small, easy to ship, and have a high perceived value. You can sell them for $15-$20 easy.
 
-Another surprise? The rosary necklace with the cross pendant. [https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) — it’s not a traditional rosary. But people wear it as jewelry. It’s fashionable. Young Catholics love it. I’ve seen it on Instagram. That’s not a market I expected, but hey, it works.
+Another surprise? The [rosary necklace](/categories/rosary/) with the cross pendant. [https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) — it’s not a traditional rosary. But people wear it as jewelry. It’s fashionable. Young Catholics love it. I’ve seen it on Instagram. That’s not a market I expected, but hey, it works.
 
 ### Why You Should Talk to Us Directly
 
@@ -126,7 +126,7 @@ And hey, if you order 20 rosaries and sell them all in a week, don’t be surpri
 
 ## Shop Wholesale Rosary Beads
 
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
+Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
 
 ### Featured Products
 

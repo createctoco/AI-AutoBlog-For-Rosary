@@ -49,7 +49,7 @@ When evaluating wholesale prayer notebooks, several features distinguish high-qu
 
 Second, *durability* matters for long-term use. Hardcover options with linen or leatherette finishes resist wear, while spiral bindings allow the notebook to lay flat during prayer. For bulk church supply, uniformity in size (e.g., 6x9 inches) simplifies storage and distribution. Many parishes prefer notebooks that match the aesthetic of their existing liturgical materials, such as gold foil crosses or Marian imagery.
 
-Finally, *sourcing from a Catholic factory* ensures theological accuracy. Our production team understands the importance of correct iconography and approved prayer texts. For example, we can integrate references to the Rosary mysteries alongside journaling prompts. Wholesale buyers can also request sample batches to verify print quality before placing large orders. By prioritizing these features, church procurement officers can confidently invest in devotional journals that support spiritual growth.
+Finally, *sourcing from a Catholic factory* ensures theological accuracy. Our production team understands the importance of correct iconography and approved prayer texts. For example, we can integrate references to the [Rosary mysteries](/posts/the-history-and-symbolism-of-the-59-bead-catholic-rosary/) alongside journaling prompts. Wholesale buyers can also request sample batches to verify print quality before placing large orders. By prioritizing these features, church procurement officers can confidently invest in devotional journals that support spiritual growth.
 
 ## Complementing Devotional Journals with Rosaries and Sacramentals
 
@@ -96,7 +96,7 @@ We invite wholesale buyers, importers, and church procurement officers to explor
 
 ## Shop Wholesale Rosary Beads
 
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
+Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
 
 ### Featured Products
 

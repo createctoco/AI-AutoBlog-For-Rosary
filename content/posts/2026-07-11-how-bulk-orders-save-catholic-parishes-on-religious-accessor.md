@@ -38,7 +38,7 @@ However, customization is not automatic. The MOQ of 1,200 pieces applies, and no
 
 ### Common Use Cases and Matching Product Features
 
-Catholic rosaries serve multiple sacramental and devotional purposes. Understanding the primary use helps narrow product selection.
+[Catholic rosaries](/categories/rosary/) serve multiple sacramental and devotional purposes. Understanding the primary use helps narrow product selection.
 
 - **Baptism and First Communion**: These events often involve children. Smaller bead sizes (6 mm or 8 mm) and lighter materials are appropriate. Consider a rosary that is durable but not heavy, and one that can be blessed and kept as a lifelong reminder. A product like the [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) offers a versatile size range suitable for both children and adults.
 

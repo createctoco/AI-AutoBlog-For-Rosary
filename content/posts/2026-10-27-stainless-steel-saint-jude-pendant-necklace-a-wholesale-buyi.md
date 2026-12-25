@@ -43,7 +43,7 @@ For OEM and custom work, the MOQ is 1,200 pieces. Buyers can request customizati
 
 Worth knowing who you're dealing with at that volume. Mecrt (Yiwu) International Trade Co., Ltd. was founded in 2015 and operates from Yiwu, Zhejiang — the world's largest small commodity hub — as a supplier and trader specializing in Catholic religious crafts and devotional jewelry, selling worldwide through mecrt.com. The company handles independent design, handmade production, bulk wholesale and OEM/ODM in-house. Core lines run across wooden and Peruvian knotted rosaries, rosary bracelets, crucifix pendants, St. Benedict medals, scapulars, holy water bottles, wall crucifix ornaments and metal jewelry accessories, with a stable artisan team of over 160 Peruvian knot craftsmen, monthly output above 100,000 pieces and annual production capacity exceeding USD 12 million. Products ship to Europe, North America and South America, and 24/7 online customer service is standard.
 
-That specialization is the practical argument. A religious goods supplier already knows the liturgical calendar, which feasts drive demand, how devotional items are conventionally packed, and what a parish procurement officer means by a "gift box." You spend less time explaining the category.
+That specialization is the practical argument. A [religious goods supplier](/posts/2026-06-05-top-catholic-religious-goods-manufacturer-in-china-quality-f/) already knows the liturgical calendar, which feasts drive demand, how devotional items are conventionally packed, and what a parish procurement officer means by a "gift box." You spend less time explaining the category.
 
 ## Questions to Ask Before Ordering
 

@@ -74,7 +74,7 @@ We make a specific product for this. Our [Catholic Rosary Necklace Jesus Cross P
 
 The beads on this piece? 8mm solid wood. Real wood. Not that plastic imitation stuff that feels like toys. Each bead is hand-polished. You can feel the grain when you hold it.
 
-We get guys who buy these for themselves. And church groups who buy them in bulk for confirmation gifts or retreats. The reaction is always the same. "This feels like quality."
+We get guys who buy these for themselves. And church groups who buy them in bulk for [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/) or retreats. The reaction is always the same. "This feels like quality."
 
 ### The Size Question: 8mm, 10mm, or Go Big?
 

@@ -44,7 +44,7 @@ This arrangement is useful for church procurement teams because it creates a cle
 
 ## Matching Rosaries to Real Ministry and Retail Occasions
 
-Catholic rosaries serve a range of sacramental and devotional moments, and your purchasing decisions should reflect that range. The same basic item may be used for baptism, First Communion, Confirmation, weddings, memorials, daily prayer, and rosary groups. A parish buyer might stock one style to support a rosary group that meets weekly, and a different style for families purchasing a gift after a baptism. A retail store, by contrast, needs to communicate those uses to customers without confusing a children’s item with a formal bridal rosary.
+[Catholic rosaries](/categories/rosary/) serve a range of sacramental and devotional moments, and your purchasing decisions should reflect that range. The same basic item may be used for baptism, First Communion, Confirmation, weddings, memorials, daily prayer, and rosary groups. A parish buyer might stock one style to support a rosary group that meets weekly, and a different style for families purchasing a gift after a baptism. A retail store, by contrast, needs to communicate those uses to customers without confusing a children’s item with a formal bridal rosary.
 
 Bead size plays a role in that distinction, but the appropriate size depends on the exact item and its intended user. Since availability varies, avoid building an assortment around a bead size that a particular product does not offer. Instead, decide which occasions matter most for your store or parish, then confirm that the selected rosaries come in a size suited to those events.
 

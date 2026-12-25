@@ -35,7 +35,7 @@ Event organizers are another natural buyer. Parish anniversaries, confirmation a
 
 Add to that Amazon sellers, religious gift distributors, and private-label brand clients who need a consistent component across a product line rather than a one-off.
 
-Wondering whether it fits your catalog? Ask yourself one question: does your customer buy Catholic gifts, jewelry, or both? If the answer is either, this part has a place in the assortment.
+Wondering whether it fits your catalog? Ask yourself one question: does your customer buy [Catholic gifts](/categories/catholic-gifts/), jewelry, or both? If the answer is either, this part has a place in the assortment.
 
 ## Customization and OEM Options
 

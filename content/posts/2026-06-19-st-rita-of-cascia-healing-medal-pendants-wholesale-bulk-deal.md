@@ -44,7 +44,7 @@ faqJson: |
 
 You run a church goods store. Or maybe you import religious items for parishes. Either way, you've seen the demand for St. Rita. She's the saint of impossible causes, and people buy her medals like crazy.
 
-We get it. Trust us — we've been making Catholic rosaries and medals for over a decade. Our factory in [location] produces thousands of pieces every month. And St. Rita medals? They're always moving.
+We get it. Trust us — we've been making [Catholic rosaries](/categories/rosary/) and medals for over a decade. Our factory in [location] produces thousands of pieces every month. And St. Rita medals? They're always moving.
 
 Here's something most suppliers won't tell you: the quality of the pendant matters. A lot. Cheap stamped medals that look like they came from a gumball machine? They don't sell. But a well-made St. Rita medal with good detail? That flies off the shelf.
 
@@ -84,7 +84,7 @@ People who love St. Rita don't stop at medals. They buy rosaries. They buy scapu
 
 We've got a [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) that works as a daily wear piece. And for something unique, try our [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) rosary — the beads have a subtle rose scent. St. Rita is often associated with roses. See the connection?
 
-We also make [Catholic Scapulars Worship Embroidery Liturgical Stole](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) — good for parish supply orders. Some buyers combine these with medals for a complete St. Rita gift set.
+We also make [Catholic Scapulars Worship Embroidery Liturgical Stole](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) — good for [parish supply orders](/posts/2026-06-05-bulk-church-supply-orders-save-on-religious-items-for-your-c/). Some buyers combine these with medals for a complete St. Rita gift set.
 
 ### Practical Advice for Your Order
 

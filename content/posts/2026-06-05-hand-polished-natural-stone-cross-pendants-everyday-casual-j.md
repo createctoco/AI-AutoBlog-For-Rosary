@@ -107,13 +107,13 @@ These complementary products allow you to offer a comprehensive “Everyday Fait
 
 The hand polished natural stone cross pendant is more than a trend—it is a return to authentic, tactile expressions of Catholic faith. For wholesale buyers and church procurement officers, sourcing these items from a dedicated Catholic manufacturer ensures you receive products that are theologically sound, beautifully crafted, and designed for the modern daily wear market.
 
-By partnering with our factory, you gain access to a full range of Catholic rosaries, crucifixes, and devotional jewelry, all produced with the care and respect your customers deserve. Explore our Alibaba store at [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/) to view our complete catalog and place your bulk order today. Let us help you bring the beauty of natural stone and the power of the cross to believers everywhere.
+By partnering with our factory, you gain access to a full range of [Catholic rosaries](/categories/rosary/), crucifixes, and devotional jewelry, all produced with the care and respect your customers deserve. Explore our Alibaba store at [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/) to view our complete catalog and place your bulk order today. Let us help you bring the beauty of natural stone and the power of the cross to believers everywhere.
 
 ---
 
 ## Shop Wholesale Rosary Beads
 
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
+Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
 
 ### Featured Products
 

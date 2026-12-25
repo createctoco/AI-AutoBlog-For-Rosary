@@ -16,7 +16,7 @@ faqJson: |
 
 Baptism favors are handed out in volume and usually kept as a memento, not used daily. That changes how a buyer should evaluate a rosary: compactness, consistency across units, and whether the object still reads as a genuine devotional item when it is small.
 
-Bead diameter is the most controllable variable. Common rosary bead sizes are 6 mm, 8 mm, 10 mm, and 12 mm, and availability varies by item. Smaller beads generally produce a more compact favor, but finished length also depends on knot spacing and crucifix size, which are item-specific. If the favor must fit inside a fixed envelope, pouch, or gift box, confirm the finished dimensions of the exact item instead of assuming that a small bead size guarantees a short overall length.
+Bead diameter is the most controllable variable. Common [rosary bead sizes](/posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/) are 6 mm, 8 mm, 10 mm, and 12 mm, and availability varies by item. Smaller beads generally produce a more compact favor, but finished length also depends on knot spacing and crucifix size, which are item-specific. If the favor must fit inside a fixed envelope, pouch, or gift box, confirm the finished dimensions of the exact item instead of assuming that a small bead size guarantees a short overall length.
 
 Cord construction deserves the same attention as bead size. For relevant cord rosaries, Peruvian knots and flat knots are available, and each produces a different texture along the cord. Knot options are not universal across every cord rosary, so confirm the selected item before ordering rather than assuming both styles apply. Buyers comparing [6 mm wooden bead rosaries](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) against larger formats should treat this as a specification question, not a style preference alone.
 
@@ -34,7 +34,7 @@ In-stock MOQ is 12 pieces. This suits smaller guest lists, single-parish orders,
 
 OEM/custom-logo MOQ is 1200 pieces. This applies when you need a logo, church name, or parish name customized on eligible tags or packaging. The distance between 12 and 1,200 is the number to verify before promising personalized favors to a planning committee.
 
-If the guest list is smaller than the custom threshold, the practical routes are to order in-stock rosaries and handle tagging locally, or to combine the baptism order with other events using the same design. Catholic rosaries may be used for baptism, First Communion, Confirmation, weddings, memorials, daily prayer, and rosary groups, so a single design can often serve several occasions across a parish year rather than one afternoon.
+If the guest list is smaller than the custom threshold, the practical routes are to order in-stock rosaries and handle tagging locally, or to combine the baptism order with other events using the same design. [Catholic rosaries](/categories/rosary/) may be used for baptism, First Communion, Confirmation, weddings, memorials, daily prayer, and rosary groups, so a single design can often serve several occasions across a parish year rather than one afternoon.
 
 ## Personalization: Text Fit and Item Eligibility
 

@@ -90,7 +90,7 @@ For children’s confirmations, we sometimes recommend 6mm. It’s smaller, ligh
 
 ### A Quick Word on Other Gift Items
 
-While birthstone rosaries are our focus here, some buyers pair them with other items for confirmation gift sets. A rosary plus a scapular, for example. We make those too. Our [Catholic Scapulars Worship Embroidery Liturgical Stole](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) line includes hand-embroidered designs that complement the rosaries nicely.
+While birthstone rosaries are our focus here, some buyers pair them with other items for [confirmation gift sets](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/). A rosary plus a scapular, for example. We make those too. Our [Catholic Scapulars Worship Embroidery Liturgical Stole](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) line includes hand-embroidered designs that complement the rosaries nicely.
 
 But if you’re just starting, stick with the birthstone rosary. It’s the item that gets the most positive feedback. We’ve had buyers reorder three, four times because the first batch sold out so fast.
 
@@ -106,7 +106,7 @@ And if you’ve got questions about birthstone colors, custom packaging, or MOQ 
 
 ## Shop Wholesale Rosary Beads
 
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
+Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
 
 ### Featured Products
 

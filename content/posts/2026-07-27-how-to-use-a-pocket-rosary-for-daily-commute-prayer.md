@@ -22,7 +22,7 @@ The defining feature of a pocket rosary is its portability. Bead diameter direct
 
 When evaluating inventory for a pocket mini rosary line, consider the trade‑off between discretion and tactile comfort. A 6 mm or 8 mm rosary is ideal for the commuter who wants to pray without drawing attention—perhaps while waiting for a train or during a lunch break. On the other hand, some users prefer a slightly larger bead for easier finger movement during the decades, especially if they have reduced dexterity. Because availability varies by item, we recommend confirming the bead size that matches the intended use case before placing a bulk order.
 
-For cord‑type rosaries—common in pocket designs—the options for knots also affect the feel and durability. Peruvian knots and flat knots are available for relevant cord rosaries. Each knot style offers a different tactile experience and visual finish. Peruvian knots are traditional in many Catholic rosaries, while flat knots can produce a slimmer profile. Confirm the knot type with us for the specific item you are considering, as not all models offer both.
+For cord‑type rosaries—common in pocket designs—the options for knots also affect the feel and durability. Peruvian knots and flat knots are available for relevant cord rosaries. Each knot style offers a different tactile experience and visual finish. Peruvian knots are traditional in many [Catholic rosaries](/categories/rosary/), while flat knots can produce a slimmer profile. Confirm the knot type with us for the specific item you are considering, as not all models offer both.
 
 ## Material Choice: Why Natural Solid Wood Matters for Daily Use
 

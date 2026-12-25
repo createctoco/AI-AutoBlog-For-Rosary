@@ -31,7 +31,7 @@ The beads are natural wood, polished to a smooth finish, and the grain texture i
 
 Mecrt's production background is built on handmade knotting. The company maintains an artisan team of more than 160 professional Peruvian knot craftsmen, and the traditional hand-knotting technique is retained across handmade rosaries rather than being replaced by machine assembly. For a wooden rosary, that matters on two levels: knots that hold their spacing through repeated use, and a cord-and-bead junction that doesn't loosen after a few weeks in a pocket or a handbag.
 
-The cross pendant serves as the clear symbol of faith and anchors the length of the piece. Finish options on the pendant and beads are part of the customization menu, so buyers can steer the look — a plainer natural wood treatment for parish supply orders, or something more decorative for gift-shop merchandising. Exact wood species, bead diameter, cord material, and pendant metal composition aren't fixed in the published product description, so those are details to confirm with the supplier before committing.
+The cross pendant serves as the clear symbol of faith and anchors the length of the piece. Finish options on the pendant and beads are part of the customization menu, so buyers can steer the look — a plainer natural wood treatment for [parish supply orders](/posts/2026-06-05-bulk-church-supply-orders-save-on-religious-items-for-your-c/), or something more decorative for gift-shop merchandising. Exact wood species, bead diameter, cord material, and pendant metal composition aren't fixed in the published product description, so those are details to confirm with the supplier before committing.
 
 ## Wholesale and OEM Terms
 

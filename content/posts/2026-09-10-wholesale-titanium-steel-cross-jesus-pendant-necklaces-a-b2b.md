@@ -34,7 +34,7 @@ One thing the source material doesn't specify is chain length, pendant dimension
 
 ### What This Means for Your Category
 
-Think about how this fits your existing lineup. If you already carry rosary bracelets or crucifix pendants, this is a natural adjacency — same buyer, slightly different aesthetic. If you're a men's fashion retailer with no religious category at all, this is a low-risk test piece. Either way, the material spec is the part that carries the commercial weight, not the styling.
+Think about how this fits your existing lineup. If you already carry [rosary bracelets](/categories/rosary/) or crucifix pendants, this is a natural adjacency — same buyer, slightly different aesthetic. If you're a men's fashion retailer with no religious category at all, this is a low-risk test piece. Either way, the material spec is the part that carries the commercial weight, not the styling.
 
 ## Ordering: MOQ and Customization
 

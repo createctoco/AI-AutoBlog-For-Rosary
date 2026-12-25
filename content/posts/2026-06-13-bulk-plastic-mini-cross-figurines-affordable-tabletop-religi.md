@@ -58,7 +58,7 @@ And here's a real insider tip: Many churches order these for baptism gifts or fi
 
 ## The 8mm Size Thing — and Why It Applies to Crosses Too
 
-We talk about bead sizes a lot because that's our thing. 8mm rosary beads? Best seller. 10mm close second. 6mm too small for most adults. 12mm too chunky for daily carry.
+We talk about bead sizes a lot because that's our thing. [8mm rosary beads](/posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/)? Best seller. 10mm close second. 6mm too small for most adults. 12mm too chunky for daily carry.
 
 Same logic applies to mini crosses. You want a tabletop cross that's visible but not overwhelming. About 4-6 inches tall works for most settings. Ours fit that range. We've shipped hundreds to parish gift shops and they always come back for more.
 

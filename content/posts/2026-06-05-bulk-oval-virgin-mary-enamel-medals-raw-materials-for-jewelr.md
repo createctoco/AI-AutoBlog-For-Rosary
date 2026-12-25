@@ -75,7 +75,7 @@ Consider these assembly strategies:
 - **Rosary bracelets**: Use a 15mm oval medal as a charm, paired with 6mm beads and a small cross.
 - **Necklace pendants**: Attach a 20mm medal to a sterling silver or stainless steel chain.
 - **Scapular medals**: Sew a 12mm oval medal onto a wool or cotton scapular for a complete devotional set.
-- **Gift sets**: Combine a rosary, medal, and prayer card in a branded box for first communion or confirmation gifts.
+- **Gift sets**: Combine a rosary, medal, and prayer card in a branded box for first communion or [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/).
 
 Our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) product line offers matching bead strands in various colors, allowing you to create cohesive collections. For a more unique tactile experience, consider our [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) option, which pairs beautifully with enamel medals for a sensory devotional product.
 
@@ -98,7 +98,7 @@ Sourcing bulk oval shaped Virgin Mary enamel medal jewelry raw material from a d
 
 ## Shop Wholesale Rosary Beads
 
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
+Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
 
 ### Featured Products
 

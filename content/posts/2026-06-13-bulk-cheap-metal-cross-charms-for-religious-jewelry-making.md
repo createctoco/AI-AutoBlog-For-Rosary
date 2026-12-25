@@ -62,7 +62,7 @@ The 8mm size is our best seller. 10mm comes close second. Some people want 6mm f
 
 Here’s something most blog posts won’t tell you: the knot matters.
 
-We can tie our rosaries with Peruvian knot or flat knot, depending on what you want. The Peruvian knot is traditional for Catholic rosaries — it’s the knotted style you see in most churches. Flat knot is more common in modern designs. Some buyers want one, some want the other. We do both.
+We can tie our rosaries with Peruvian knot or flat knot, depending on what you want. The Peruvian knot is traditional for [Catholic rosaries](/categories/rosary/) — it’s the knotted style you see in most churches. Flat knot is more common in modern designs. Some buyers want one, some want the other. We do both.
 
 Same goes for the cross charms. Do you want a simple Latin cross? A Celtic cross? A crucifix with the corpus? We have molds for all of them. And if you’re ordering 1200 pieces or more, we can engrave your parish name or church name on the packaging.
 
@@ -84,7 +84,7 @@ Honestly, we’ve seen some suppliers sell "metal" crosses that are just painted
 
 If you’re buying bulk cross charms to attach to rosaries, you need to think about the loop. Some crosses have a small jump ring attached. Some have a hole drilled through the top. Some have a flat back with a glued-on bail. We can do all three. But we recommend the jump ring style — it’s the easiest to attach to a cord or chain.
 
-We also make complete rosaries with these crosses. Look at our [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html). That’s a full rosary necklace with a metal cross pendant. The cross is the same one we sell as a charm. So if you want to test the quality before placing a bulk order, buy one of these. See the metal finish. Feel the weight. Then order 500 crosses.
+We also make complete rosaries with these crosses. Look at our [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html). That’s a full rosary necklace with a [metal cross pendant](/posts/2026-06-05-wooden-cross-pendant-vs-metal-cross-which-style-suits-you-be/). The cross is the same one we sell as a charm. So if you want to test the quality before placing a bulk order, buy one of these. See the metal finish. Feel the weight. Then order 500 crosses.
 
 ## The price question
 

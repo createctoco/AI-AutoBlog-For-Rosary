@@ -46,7 +46,7 @@ Let’s be honest. Confirmation gifts are a pain to get right.
 
 You want something meaningful. Something that lasts. But you also have a budget and a deadline. And if you’re ordering for a whole parish or a school group, you need consistency — not a mix of random styles from different suppliers.
 
-We’ve been making rosaries and religious gifts for years. Our Alibaba store (https://mecrt.en.alibaba.com/) sees a lot of repeat orders for confirmation season. And one item keeps coming up again and again: the custom engraved name cross pendant.
+We’ve been making rosaries and [religious gifts](/categories/catholic-gifts/) for years. Our Alibaba store (https://mecrt.en.alibaba.com/) sees a lot of repeat orders for confirmation season. And one item keeps coming up again and again: the custom engraved name cross pendant.
 
 Not every supplier does this well. Some use cheap metal that tarnishes in months. Others can’t handle bulk orders with individual names. We do things differently.
 
@@ -70,7 +70,7 @@ We also offer different chain lengths. 18 inches for teens. 20 inches for adults
 
 ### The Wooden Rosary Connection
 
-Here’s something we noticed. A lot of confirmation gift sets include both a cross pendant and a rosary. Makes sense. They complement each other.
+Here’s something we noticed. A lot of [confirmation gift sets](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/) include both a cross pendant and a rosary. Makes sense. They complement each other.
 
 Our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) are a common pairing. These are real solid wood, not that plastic imitation stuff you see on cheap imports. Each bead is hand-carved and polished. The 8mm size? That’s our best seller. 10mm comes close second.
 

@@ -32,7 +32,7 @@ For Catholic goods buyers, MOQ directly affects inventory risk and cash flow. Ba
 - **In-stock items:** Minimum order is 12 pieces. This allows you to test a design or fill a small parish order without overcommitting.
 - **OEM/custom-logo orders:** Minimum is 1,200 pieces. This tier is suitable for a diocese-wide sacramental program or a chain of bookstores needing consistent branding.
 
-Customization options include adding a church name, parish name, or logo on eligible tags or packaging. For the charms themselves, confirm whether the medal’s reverse side can be engraved or if customization is limited to the accompanying card or pouch. If you need a specific bead size for a rosary incorporating this charm, note that common rosary bead sizes are 6 mm, 8 mm, 10 mm, and 12 mm—availability varies by item, so verify before ordering.
+Customization options include adding a church name, parish name, or logo on eligible tags or packaging. For the charms themselves, confirm whether the medal’s reverse side can be engraved or if customization is limited to the accompanying card or pouch. If you need a specific bead size for a rosary incorporating this charm, note that common [rosary bead sizes](/posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/) are 6 mm, 8 mm, 10 mm, and 12 mm—availability varies by item, so verify before ordering.
 
 ### Material and Craftsmanship Considerations for Raw Stock
 
@@ -57,7 +57,7 @@ For a different devotional item that might complement a heart-shaped medal line,
 
 ### Matching the Charm to Sacramental Occasions
 
-Catholic rosaries and medals are used for baptism, First Communion, Confirmation, weddings, memorials, daily prayer, and rosary groups. The heart-shaped Miraculous Medal fits several contexts:
+[Catholic rosaries](/categories/rosary/) and medals are used for baptism, First Communion, Confirmation, weddings, memorials, daily prayer, and rosary groups. The heart-shaped Miraculous Medal fits several contexts:
 
 - **First Communion gifts:** A small heart medal on a white cord is age-appropriate for children.
 - **Confirmation:** An antique bronze heart medal pairs well with a wooden rosary for teens or adults.

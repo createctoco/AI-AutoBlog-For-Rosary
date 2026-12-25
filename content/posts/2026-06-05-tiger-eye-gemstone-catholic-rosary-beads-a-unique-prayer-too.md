@@ -99,11 +99,11 @@ For church procurement, tiger eye rosaries are excellent for:
 - **Retreat centers** where participants value natural, meditative tools.
 - **Special occasions** like ordinations or jubilees.
 
-Our Alibaba store, [MECRT](https://mecrt.en.alibaba.com/), provides detailed specifications, bulk pricing, and sample requests. We encourage buyers to order samples before committing to large quantities, ensuring the color and feel meet their expectations. With our factory-direct pricing and fast shipping, we aim to be your trusted partner in supplying beautiful, authentic Catholic rosaries.
+Our Alibaba store, [MECRT](https://mecrt.en.alibaba.com/), provides detailed specifications, bulk pricing, and sample requests. We encourage buyers to order samples before committing to large quantities, ensuring the color and feel meet their expectations. With our factory-direct pricing and fast shipping, we aim to be your trusted partner in supplying beautiful, authentic [Catholic rosaries](/categories/rosary/).
 
 ## Conclusion
 
-Tiger eye gemstone Catholic rosary beads represent a perfect synthesis of natural beauty and sacred tradition. For wholesale buyers, importers, and church procurement specialists, they offer a premium product that meets the growing demand for meaningful, durable, and visually appealing devotional items. By sourcing from a dedicated Catholic factory like ours, you ensure that each rosary is crafted with care, reverence, and a commitment to quality.
+Tiger eye gemstone [Catholic rosary beads](/categories/rosary-beads/) represent a perfect synthesis of natural beauty and sacred tradition. For wholesale buyers, importers, and church procurement specialists, they offer a premium product that meets the growing demand for meaningful, durable, and visually appealing devotional items. By sourcing from a dedicated Catholic factory like ours, you ensure that each rosary is crafted with care, reverence, and a commitment to quality.
 
 We invite you to explore our full range of tiger eye rosaries and other religious goods on our Alibaba store. Whether you need a small batch for a local parish or a large container for international distribution, we are ready to serve your needs with professionalism and faith.
 

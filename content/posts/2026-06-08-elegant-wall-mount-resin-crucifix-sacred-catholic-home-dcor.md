@@ -46,7 +46,7 @@ Let me be straight with you. We get a lot of questions about rosary beads — th
 
 Not the cheap plastic ones. I'm talking about resin crucifixes that look like carved wood or stone. The kind that makes people stop and say, "Where did you get that?"
 
-We make them here in our factory. Same workshop where we hand-finish our wooden rosary beads. Same attention to detail.
+We make them here in our factory. Same workshop where we hand-finish our [wooden rosary beads](/posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/). Same attention to detail.
 
 ### The Resin Advantage Nobody Talks About
 
@@ -126,7 +126,7 @@ We're here to help. Just ask.
 
 ## Shop Wholesale Rosary Beads
 
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
+Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
 
 ### Featured Products
 

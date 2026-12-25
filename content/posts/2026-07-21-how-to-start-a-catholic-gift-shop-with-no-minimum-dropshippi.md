@@ -36,7 +36,7 @@ The material decision is equally important. The relevant wooden rosaries use nat
 
 If you are sourcing cord rosaries—those where beads are strung on a cord with knots between them—you have two knotting options: Peruvian knots and flat knots. The choice affects both appearance and durability.
 
-- **Peruvian knots** are round, tight, and symmetrical. They create a uniform look and keep beads securely spaced. They are traditional for many Catholic rosaries and are favored for their clean, consistent appearance.
+- **Peruvian knots** are round, tight, and symmetrical. They create a uniform look and keep beads securely spaced. They are traditional for many [Catholic rosaries](/categories/rosary/) and are favored for their clean, consistent appearance.
 - **Flat knots** (also called square knots) lie flatter against the cord and can give a slightly more rustic or handmade look. They are less common on mass-produced rosaries but may be preferred for certain styles.
 
 Because availability of these knot types varies by item, you must confirm which style is used on the specific product before placing an order. A simple way to handle this with your customers is to offer both options if available, or to clearly state the knot type on your product page. If a customer has a strong preference, you can check with us to see if the item can be produced with their desired knot.
