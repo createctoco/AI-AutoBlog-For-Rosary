@@ -1,0 +1,26 @@
+{{ define "main" }}
+  <div class="rs-listing">
+    <section class="rs-listing-hero">
+      <div class="rs-container">
+        <nav class="rs-breadcrumbs" aria-label="Breadcrumb">
+          <a href="{{ "/" | relURL }}">Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">{{ .Title }}</span>
+        </nav>
+        <p class="rs-eyebrow">{{ .Params.eyebrow | default "RosarySupply" }}</p>
+        <h1>{{ .Title }}</h1>
+        {{ with .Description }}
+          <p class="rs-listing-lede">{{ . }}</p>
+        {{ end }}
+      </div>
+    </section>
+
+    <section class="rs-guides">
+      <div class="rs-container">
+        <div class="rs-static-page">
+          <div class="rs-prose">{{ .Content }}</div>
+        </div>
+      </div>
+    </section>
+  </div>
+{{ end }}

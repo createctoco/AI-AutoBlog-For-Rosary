@@ -52,6 +52,9 @@ class GeneratorSafetyTests(unittest.TestCase):
     def test_title_uses_first_clean_line(self):
         self.assertEqual(generate_post.validate_title("# Safe title\nextra"), "Safe title")
 
+    def test_generated_title_is_capped_for_search_results(self):
+        self.assertEqual(len(generate_post.validate_title("x" * 80)), 65)
+
     def test_h2_and_h3_headings_are_counted(self):
         words = " ".join("detail" for _ in range(850))
         article = f"## First\n\n{words}\n\n### Second\n\nText\n\n## Third\n\nText"

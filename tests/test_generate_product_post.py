@@ -30,6 +30,9 @@ class ProductPostFilenameTests(unittest.TestCase):
         self.assertNotIn("View this product on mecrt.com", content)
         self.assertNotIn("Request a Wholesale Quote", content)
 
+    def test_product_title_is_capped_for_search_results(self):
+        self.assertEqual(len(generate_product_post.validate_title("x" * 80)), 65)
+
 
 if __name__ == "__main__":
     unittest.main()

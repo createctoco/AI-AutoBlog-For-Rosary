@@ -1,0 +1,26 @@
+{{- $title := .Title | plainify | emojify | strings.TrimSpace -}}
+
+{{- with .Params.seoTitle -}}
+  {{- $title = . | plainify | strings.TrimSpace -}}
+{{- else -}}
+  {{- $candidate := replaceRE `(?i)^(?:a\s+)?(?:b2b\s+)?(?:wholesale\s+)?(?:buyer(?:s)?[’']?s?\s+)?(?:buying\s+)?(?:sourcing\s+)?guide(?:\s+(?:to|for))?\s*[:\-–—]?\s*` "" $title -}}
+  {{- if and (ne $candidate $title) (ge (len $candidate) 18) -}}
+    {{- $title = $candidate -}}
+  {{- else -}}
+    {{- $candidate = replaceRE `(?i)^(?:a\s+)?(?:wholesale\s+)?buyers?[’']?s?\s+guide\s+to\s+` "" $title -}}
+    {{- if and (ne $candidate $title) (ge (len $candidate) 18) -}}
+      {{- $title = $candidate -}}
+    {{- end -}}
+  {{- end -}}
+
+  {{- if gt (len $title) 65 -}}
+    {{- $normalized := replaceRE `\s+[–—-]\s+` ":" $title -}}
+    {{- $parts := split $normalized ":" -}}
+    {{- $lead := index $parts 0 | strings.TrimSpace -}}
+    {{- if and (ge (len $lead) 26) (le (len $lead) 65) -}}
+      {{- $title = $lead -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- return $title -}}

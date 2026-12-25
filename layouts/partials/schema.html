@@ -7,6 +7,8 @@
   "name" "RosarySupply"
   "url" $homeURL
   "logo" (dict "@type" "ImageObject" "url" $logoURL)
+  "description" (site.Params.description | plainify)
+  "publishingPrinciples" ("editorial-policy/" | absURL)
 -}}
 
 {{- if .IsHome -}}
@@ -30,7 +32,12 @@
   {{- end -}}
 
   {{- $publisher := dict "@id" $organizationID -}}
-  {{- $author := dict "@type" "Organization" "@id" $organizationID "name" "RosarySupply" "url" $homeURL -}}
+  {{- $author := dict
+    "@type" "Organization"
+    "name" "RosarySupply Editorial Team"
+    "url" ("about/" | absURL)
+    "parentOrganization" (dict "@id" $organizationID)
+  -}}
   {{- $pageNode := dict
     "@type" "WebPage"
     "@id" $pageURL

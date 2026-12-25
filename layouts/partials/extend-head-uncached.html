@@ -21,13 +21,35 @@
 })();
 </script>
 
-{{/* Google Analytics 4 */}}
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-WFEVWK8VKH"></script>
+{{/* Load Google Analytics during idle time or after the first interaction. */}}
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  (function () {
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', 'G-WFEVWK8VKH');
 
-  gtag('config', 'G-WFEVWK8VKH');
+    var analyticsLoaded = false;
+    function loadAnalytics() {
+      if (analyticsLoaded) return;
+      analyticsLoaded = true;
+      var script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=G-WFEVWK8VKH';
+      document.head.appendChild(script);
+    }
+
+    function scheduleAnalytics() {
+      if ('requestIdleCallback' in window) {
+        window.requestIdleCallback(loadAnalytics, { timeout: 6000 });
+      } else {
+        window.setTimeout(loadAnalytics, 6000);
+      }
+    }
+
+    window.addEventListener('load', scheduleAnalytics, { once: true });
+    ['pointerdown', 'keydown', 'touchstart'].forEach(function (eventName) {
+      window.addEventListener(eventName, loadAnalytics, { once: true, passive: true });
+    });
+  })();
 </script>

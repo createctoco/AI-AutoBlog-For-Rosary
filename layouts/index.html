@@ -1,6 +1,10 @@
 {{ define "main" }}
   {{ $pages := where site.RegularPages "Section" "posts" }}
   {{ $latest := first 12 ($pages.ByDate.Reverse) }}
+  {{ $heroImage := resources.Get "images/sang2.jpg" }}
+  {{ $hero360 := $heroImage.Resize "360x webp q82" }}
+  {{ $hero480 := $heroImage.Resize "480x webp q82" }}
+  {{ $hero600 := $heroImage.Resize "600x webp q82" }}
 
   <div class="rs-home">
     <section class="rs-hero" aria-labelledby="home-heading">
@@ -25,21 +29,27 @@
             </a>
           </div>
           <ul class="rs-hero-topics" aria-label="Guide topics">
-            <li>Materials</li>
-            <li>Customization</li>
-            <li>Packaging</li>
-            <li>Wholesale sourcing</li>
+            <li><a href="{{ "categories/rosary-beads/" | relURL }}">Rosary beads &amp; materials</a></li>
+            <li><a href="{{ "categories/catholic-gifts/" | relURL }}">Catholic gifts</a></li>
+            <li><a href="{{ "categories/rosary/" | relURL }}">Rosary guides</a></li>
+            <li><a href="{{ "posts/" | relURL }}">All sourcing guides</a></li>
           </ul>
         </div>
 
         <figure class="rs-hero-media">
-          <img
-            src="{{ "images/sang2.jpg" | relURL }}"
-            width="600"
-            height="676"
-            alt="Artisan carefully assembling a beaded rosary in a workshop"
-            fetchpriority="high"
-            decoding="async">
+          <picture>
+            <source
+              type="image/webp"
+              srcset="{{ $hero360.RelPermalink }} 360w, {{ $hero480.RelPermalink }} 480w, {{ $hero600.RelPermalink }} 600w"
+              sizes="(min-width: 920px) 480px, (min-width: 640px) 544px, calc(100vw - 40px)">
+            <img
+              src="{{ "images/sang2.jpg" | relURL }}"
+              width="600"
+              height="676"
+              alt="Artisan carefully assembling a beaded rosary in a workshop"
+              fetchpriority="high"
+              decoding="async">
+          </picture>
           <figcaption>Handcrafted supply &middot; Custom production</figcaption>
         </figure>
       </div>

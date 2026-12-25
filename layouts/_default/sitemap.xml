@@ -15,6 +15,24 @@
     <priority>0.8</priority>
   </url>
   {{ end }}
+{{/* Core topic hubs */}}
+  {{ with site.GetPage "/categories" }}
+  <url>
+    <loc>{{ .Permalink }}</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  {{ end }}
+  {{ range slice "catholic-gifts" "rosary-beads" "rosary" }}
+    {{ with site.GetPage (printf "/categories/%s" .) }}
+  <url>
+    <loc>{{ .Permalink }}</loc>
+    {{ if not .Lastmod.IsZero }}<lastmod>{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}</lastmod>{{ end }}
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+    {{ end }}
+  {{ end }}
 {{/* 所有文章页面 */}}
   {{ range .Site.RegularPages }}
   <url>

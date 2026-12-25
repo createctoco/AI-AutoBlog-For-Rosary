@@ -1,7 +1,12 @@
 {{ define "main" }}
   {{- $toc := .TableOfContents -}}
   {{- $image := .Params.featureimage | default .Params.thumbnail -}}
-  {{- $more := first 3 ((where (where site.RegularPages "Section" "posts") "Permalink" "ne" .Permalink).ByDate.Reverse) -}}
+  {{- $posts := where site.RegularPages "Section" "posts" -}}
+  {{- $otherPosts := where $posts "Permalink" "ne" .Permalink -}}
+  {{- $semantic := first 3 (where $otherPosts "Params.categories" "intersect" .Params.categories) -}}
+  {{- $recent := first 3 ($otherPosts.ByDate.Reverse) -}}
+  {{- $more := cond (ge (len $semantic) 3) $semantic $recent -}}
+  <!-- SEO-RELATED-DEBUG semantic={{ len $semantic }} recent={{ len $recent }} more={{ len $more }} -->
   {{- $content := .Content -}}
   {{- if .Params.product_url -}}
     {{- if $image -}}
@@ -36,7 +41,7 @@
         <p class="rs-article-dek">{{ partial "seo/description.html" (dict "page" . "max" 220) }}</p>
 
         <div class="rs-article-meta">
-          <span>By RosarySupply</span>
+          <span>By RosarySupply Editorial Team</span>
           <span aria-hidden="true">&middot;</span>
           <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
           <span aria-hidden="true">&middot;</span>

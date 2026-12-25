@@ -4,15 +4,29 @@
   <meta http-equiv="content-language" content="en-us">
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
   <meta name="theme-color" content="#0f3b2f">
+  {{- if .IsHome -}}
+    {{- with resources.Get "images/sang2.jpg" -}}
+      {{- $hero360 := .Resize "360x webp q82" -}}
+      {{- $hero480 := .Resize "480x webp q82" -}}
+      {{- $hero600 := .Resize "600x webp q82" -}}
+      <link
+        rel="preload"
+        as="image"
+        type="image/webp"
+        imagesrcset="{{ $hero360.RelPermalink }} 360w, {{ $hero480.RelPermalink }} 480w, {{ $hero600.RelPermalink }} 600w"
+        imagesizes="(min-width: 920px) 480px, (min-width: 640px) 544px, calc(100vw - 40px)"
+        fetchpriority="high">
+    {{- end -}}
+  {{- end -}}
 
   {{- $pageTitle := "" -}}
   {{- if .IsHome -}}
     {{- $pageTitle = site.Params.homeTitle | default site.Title -}}
+  {{- else if .Params.seoTitle -}}
+    {{- $pageTitle = .Params.seoTitle | plainify | strings.TrimSpace -}}
   {{- else -}}
-    {{- $baseTitle := .Title | plainify | emojify -}}
-    {{- if isset .Params "seotitle" -}}
-      {{- $pageTitle = .Params.seoTitle | plainify -}}
-    {{- else if gt (add (len $baseTitle) 15) 65 -}}
+    {{- $baseTitle := partial "seo/title.html" . -}}
+    {{- if gt (add (len $baseTitle) 15) 65 -}}
       {{- $pageTitle = $baseTitle -}}
     {{- else -}}
       {{- $pageTitle = printf "%s | RosarySupply" $baseTitle -}}

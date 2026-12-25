@@ -1,8 +1,8 @@
-name: Daily Product Recommendation
+name: Weekly Product Recommendation
 
 on:
   schedule:
-    - cron: '0 1 * * *'    # Once daily: UTC 1:00 = Beijing 9:00
+    - cron: '0 1 * * 3'    # Weekly: UTC 1:00 Wednesday = Beijing 9:00 Wednesday
   workflow_dispatch:
 
 permissions:

@@ -126,9 +126,9 @@ def extract_title(text):
     for line in text.split("\n"):
         line = line.strip()
         if line.startswith("# "):
-            return line.lstrip("# ").strip()[:80]
+            return line.lstrip("# ").strip()[:65]
         if line and not line.startswith("#") and not line.startswith("---"):
-            return re.sub(r"[*_`#]", "", line).strip()[:80]
+            return re.sub(r"[*_`#]", "", line).strip()[:65]
     return "Untitled"
 
 
@@ -138,7 +138,7 @@ def validate_title(text):
     title = re.sub(r"\s+", " ", title).strip()
     if not title or title == "Untitled" or not slugify(title):
         raise ValueError("AI returned an unusable title")
-    return title[:80]
+    return title[:65]
 
 
 # ============================================
@@ -441,7 +441,8 @@ def build_title_prompt(product):
 Product name: {product['title']}
 
 The title should:
-- Be under 80 characters
+- Aim for 45-60 characters and never exceed 65 characters
+- Avoid generic "Guide to" prefixes
 - Appeal to wholesale buyers, importers, and church procurement officers
 - Sound like a product buying guide, not a retail listing
 - Use plain English without clickbait

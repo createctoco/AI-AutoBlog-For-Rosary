@@ -316,7 +316,8 @@ def call_api(prompt, api_key, model, api_url, temperature=0.85, attempts=5):
 # ============================================
 def build_title_prompt(keyword):
     return f"""Write one clear, specific blog post title about: {keyword}
-Use plain English, avoid clickbait and exaggerated claims, and keep it under 80 characters.
+Aim for 45-60 characters so the title remains readable in search results. Never exceed 65 characters.
+Use plain English, avoid clickbait and exaggerated claims, and do not add a generic "Guide to" prefix.
 Output ONLY the title."""
 
 def format_business_facts(facts):
@@ -422,10 +423,10 @@ def extract_title(text):
         line = line.strip()
         if line.startswith('# '):
             title = line.lstrip('# ').strip()
-            return title[:80]
+            return title[:65]
         if line and not line.startswith('#') and not line.startswith('---'):
             title = re.sub(r'[*_`#]', '', line)
-            return title.strip()[:80]
+            return title.strip()[:65]
     return "Untitled"
 
 def slugify(text):
@@ -440,7 +441,7 @@ def validate_title(text):
     title = re.sub(r"\s+", " ", title).strip()
     if not title or title == "Untitled" or not slugify(title):
         raise ValueError("AI returned an unusable title")
-    return title[:80]
+    return title[:65]
 
 def validate_commercial_claims(text, facts):
     allowed_moq = {int(facts["stock_moq"]), int(facts["oem_moq"])}
