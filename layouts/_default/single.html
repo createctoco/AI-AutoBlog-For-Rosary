@@ -1,7 +1,24 @@
 {{ define "main" }}
-  {{- $hasToc := in .TableOfContents "<li" -}}
+  {{- $toc := .TableOfContents -}}
   {{- $image := .Params.featureimage | default .Params.thumbnail -}}
   {{- $more := first 3 ((where (where site.RegularPages "Section" "posts") "Permalink" "ne" .Permalink).ByDate.Reverse) -}}
+  {{- $content := .Content -}}
+  {{- if .Params.product_url -}}
+    {{- if $image -}}
+      {{- $content = replaceRE `(?is)^\s*<p>\s*(?:<figure[^>]*>\s*)?<img\b[^>]*>(?:\s*</figure>)?\s*</p>\s*` "" $content -}}
+      {{- $duplicateImages := findRE `(?is)<p>\s*(?:<figure[^>]*>\s*)?<img\b[^>]*>(?:\s*</figure>)?\s*</p>` $content 1 -}}
+      {{- $duplicateImage := "" -}}
+      {{- if gt (len $duplicateImages) 0 -}}
+        {{- $duplicateImage = index $duplicateImages 0 -}}
+      {{- end -}}
+      {{- with $duplicateImage -}}
+        {{- $content = replace $content . "" 1 -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $content = replaceRE `(?is)<h2[^>]*>\s*Request a Wholesale Quote.*?</h2>\s*<p>\s*Interested in sourcing\b.*?View this product on mecrt\.com.*?</p>` "" $content -}}
+    {{- $toc = replaceRE `(?is)<li[^>]*>\s*<a[^>]*href=["']?#request-a-wholesale-quote["']?[^>]*>.*?</a>\s*</li>` "" $toc -}}
+  {{- end -}}
+  {{- $hasToc := in $toc "<li" -}}
 
   <article class="rs-article">
     <header class="rs-article-hero">
@@ -52,7 +69,7 @@
           {{ end }}
 
           <div class="article-content rs-prose">
-            {{ .Content }}
+            {{ $content | safeHTML }}
 
             {{ if and .Params.faqVerified .Params.faqJson }}
               {{ $faq := transform.Unmarshal .Params.faqJson }}
@@ -72,19 +89,40 @@
         </div>
 
         <aside class="rs-article-aside" aria-label="Guide tools">
+          {{ with .Params.product_url }}
+            <a
+              class="rs-product-cta"
+              href="{{ . }}"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View {{ $.Title | plainify }} on Mecrt">
+              <span class="rs-product-cta-content">
+                <span class="rs-product-cta-kicker">Featured wholesale product</span>
+                <span class="rs-product-cta-title">{{ $.Params.keyword | default $.Title | plainify | truncate 78 }}</span>
+                <span class="rs-product-cta-copy">Review specifications and send your product inquiry directly on Mecrt.</span>
+                <span class="rs-product-cta-button">
+                  View this product on mecrt.com
+                  <span class="rs-product-cta-arrow" aria-hidden="true">→</span>
+                </span>
+              </span>
+            </a>
+          {{ end }}
+
           {{ if and $hasToc (not (.Params.hideTableOfContents | default false)) }}
             <nav class="rs-toc" aria-label="Table of contents">
               <p>In this guide</p>
-              {{ .TableOfContents }}
+              {{ $toc | safeHTML }}
             </nav>
           {{ end }}
-          <div class="rs-aside-card">
-            <p class="rs-eyebrow">Wholesale sourcing</p>
-            <h2>Explore Catholic gifts and custom production.</h2>
-            <a href="https://mecrt.com/" target="_blank" rel="noopener noreferrer">
-              Visit the catalog <span aria-hidden="true">↗</span>
-            </a>
-          </div>
+          {{ if not .Params.product_url }}
+            <div class="rs-aside-card">
+              <p class="rs-eyebrow">Wholesale sourcing</p>
+              <h2>Explore Catholic gifts and custom production.</h2>
+              <a href="https://mecrt.com/" target="_blank" rel="noopener noreferrer">
+                Visit the catalog <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          {{ end }}
         </aside>
       </div>
     </div>

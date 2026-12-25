@@ -689,19 +689,11 @@ def build_markdown(title, product, article_md, faq_json):
     front_matter_lines.append("---")
     front_matter = "\n".join(front_matter_lines)
 
-    # CTA block — inquiry focused, mecrt.com product link at the very end
-    cta = "## Request a Wholesale Quote\n\n"
-    cta += f"Interested in sourcing **{title}** for your store, parish, or distribution network? "
-    cta += f"**[View this product on mecrt.com]({product['url']})** to review specifications and send an inquiry. "
-    cta += "Our team responds within 24 hours with pricing, MOQ, and customization options.\n"
-
+    # The product CTA is rendered in the article sidebar from product_url.
+    # Keep the body focused on editorial content and avoid a duplicate link block.
     content = f"""{front_matter}
 
 {article_md}
-
----
-
-{cta}
 """
     return filepath, content
 
