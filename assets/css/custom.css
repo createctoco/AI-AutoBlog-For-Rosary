@@ -908,7 +908,7 @@ body {
 }
 
 .rs-article-featured {
-  max-width: 50rem;
+  max-width: 100%;
   margin: 0 0 2.7rem;
   border: 1px solid var(--rs-border);
   border-radius: 1.25rem;
@@ -926,7 +926,7 @@ body {
 }
 
 .rs-prose {
-  max-width: 50rem;
+  max-width: 100%;
   color: #30352f;
   font-size: 1.07rem;
   line-height: 1.86;
@@ -1388,8 +1388,9 @@ body {
   }
 
   .rs-article-layout {
-    grid-template-columns: minmax(0, 1fr) 18rem;
-    gap: 3.5rem;
+    grid-template-columns: minmax(0, 68rem) minmax(16rem, 18rem);
+    justify-content: center;
+    gap: clamp(2rem, 2.5vw, 3rem);
   }
 
   .rs-article-aside {
