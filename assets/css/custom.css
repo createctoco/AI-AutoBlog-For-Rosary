@@ -1369,10 +1369,6 @@ body {
     max-width: 30rem;
   }
 
-  .rs-card-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
   .rs-method-grid {
     grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
     align-items: start;
@@ -1394,6 +1390,33 @@ body {
 
   .rs-term-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .rs-card-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: 1.35rem;
+  }
+
+  .rs-card-body {
+    padding: 1.15rem 1.15rem 1.3rem;
+  }
+
+  .rs-card-title {
+    font-size: clamp(1.02rem, 1.35vw, 1.14rem);
+    line-height: 1.36;
+  }
+
+  .rs-card-excerpt {
+    font-size: 0.88rem;
+    line-height: 1.62;
+  }
+
+  .rs-card-meta {
+    font-size: 0.72rem;
+  }
+
+  .rs-card-cta {
+    font-size: 0.82rem;
   }
 }
 
