@@ -3,9 +3,9 @@
   {{- $image := .Params.featureimage | default .Params.thumbnail -}}
   {{- $posts := where site.RegularPages "Section" "posts" -}}
   {{- $otherPosts := where $posts "Permalink" "ne" .Permalink -}}
-  {{- $semantic := first 3 (where $otherPosts "Params.categories" "intersect" .Params.categories) -}}
-  {{- $recent := first 3 ($otherPosts.ByDate.Reverse) -}}
-  {{- $more := cond (ge (len $semantic) 3) $semantic $recent -}}
+  {{- $semantic := first 4 (where $otherPosts "Params.categories" "intersect" .Params.categories) -}}
+  {{- $recent := first 4 ($otherPosts.ByDate.Reverse) -}}
+  {{- $more := cond (ge (len $semantic) 4) $semantic $recent -}}
   <!-- SEO-RELATED-DEBUG semantic={{ len $semantic }} recent={{ len $recent }} more={{ len $more }} -->
   {{- $content := .Content -}}
   {{- if .Params.product_url -}}
