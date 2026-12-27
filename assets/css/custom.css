@@ -1338,7 +1338,7 @@ body {
   }
 
   .rs-footer-grid {
-    grid-template-columns: 1.5fr 0.8fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .rs-footer-bottom {
@@ -1377,6 +1377,10 @@ body {
 }
 
 @media (min-width: 1024px) {
+  .rs-footer-grid {
+    grid-template-columns: 1.45fr 0.72fr 0.9fr 1.05fr;
+  }
+
   .rs-article-layout {
     grid-template-columns: minmax(0, 1fr) 18rem;
     gap: 3.5rem;
