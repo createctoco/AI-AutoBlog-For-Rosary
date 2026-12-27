@@ -7,7 +7,7 @@ enableGitInfo = false
 
 # 分页：每页显示文章数
 [pagination]
-  pagerSize = 9
+  pagerSize = 12
 
 # 开启 Sitemap 输出（Hugo 原生生成 sitemap.xml）
 [outputs]

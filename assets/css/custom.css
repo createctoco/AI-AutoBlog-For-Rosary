@@ -146,7 +146,7 @@ body {
 
 .rs-container {
   width: 100%;
-  max-width: 80rem;
+  max-width: 1540px;
   margin-inline: auto;
   padding-inline: 1.25rem;
 }
@@ -438,7 +438,7 @@ body {
 
 .rs-card-media {
   position: relative;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 1 / 1;
   background: var(--rs-sand);
   overflow: hidden;
 }
