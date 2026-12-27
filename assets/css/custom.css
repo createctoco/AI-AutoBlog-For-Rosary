@@ -1012,7 +1012,7 @@ body {
 .rs-prose img {
   display: block;
   width: 100%;
-  max-width: 36rem;
+  max-width: 18rem;
   aspect-ratio: 1 / 1;
   height: auto;
   margin: 1.5rem auto;
