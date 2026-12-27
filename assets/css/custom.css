@@ -920,7 +920,7 @@ body {
 .rs-article-featured img {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 1 / 1;
   margin: 0;
   object-fit: cover;
 }
@@ -1010,8 +1010,14 @@ body {
 }
 
 .rs-prose img {
+  display: block;
+  width: 100%;
+  max-width: 36rem;
+  aspect-ratio: 1 / 1;
   height: auto;
+  margin: 1.5rem auto;
   border-radius: 0.9rem;
+  object-fit: cover;
 }
 
 .rs-prose table {
