@@ -60,7 +60,7 @@ Our wooden rosaries use real solid wood — not the plastic imitation stuff you 
 
 The 8mm size? That's our best seller for favor packs. 10mm comes close second. For younger children receiving First Communion, sometimes the 6mm works better — smaller hands and all. But honestly, 8mm outsells everything else by a mile.
 
-Check out our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) listing if you want to see what I mean. That's the core product we build most favor packs around.
+That's the core product we build most favor packs around.
 
 ### Customization That Actually Matters
 
@@ -81,7 +81,7 @@ Not every pack is the same, but here's what most of our wholesale buyers go with
 - A small crucifix or cross pendant
 - Packaging — either a velveteen pouch or a card sleeve
 
-Sometimes buyers add a scapular. We make those too — check our [Catholic Scapulars Worship Embroidery Liturgical Stole](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) listing. They're popular for Confirmation favors especially.
+Sometimes buyers add a scapular. They're popular for Confirmation favors especially.
 
 For Baptism gifts, some parishes prefer a smaller setup. Maybe just the rosary and a card. For First Communion, people go bigger — nicer packaging, sometimes a chain rosary instead of rope. Confirmation? That's when the 10mm beads start selling better. Older recipients, after all.
 
@@ -105,7 +105,7 @@ Plastic rosaries break. The beads crack. The chain snaps. The crucifix falls off
 
 Plus, it's natural. People appreciate that more and more. Synthetic materials feel wrong for something sacred. Wood comes from the earth. It's honest.
 
-Our [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) listing shows a scented option that's been surprisingly popular. The rose fragrance comes from natural essential oils, not synthetic perfume. Smells like an old garden. Customers love it.
+The rose fragrance comes from natural essential oils, not synthetic perfume. Smells like an old garden. Customers love it.
 
 ### Timing and Logistics for Bulk Orders
 
@@ -121,9 +121,9 @@ Order 8 to 10 weeks ahead if you can.
 
 Some buyers want a simple cross. Others want a full crucifix with the corpus. We have both.
 
-Our [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) line covers the crucifix options. Metal, wood, pewter — depends on your budget and preference.
+Metal, wood, pewter — depends on your budget and preference.
 
-For pendant-style rosaries that hang around the neck (popular with older recipients), we've got the [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html). These work great as standalone favors or in a pack.
+These work great as standalone favors or in a pack.
 
 ### One More Thing About Quality
 
@@ -135,20 +135,8 @@ That's not something you get from a generic factory that cranks out plastic good
 
 ### Final Thoughts
 
-If you're looking for bulk sacrament favor packs — Baptism, First Communion, Confirmation — we can help. Visit our [Alibaba store](https://mecrt.en.alibaba.com/) to browse our full catalog. Or message us directly for a custom quote.
+If you're looking for bulk sacrament favor packs — Baptism, First Communion, Confirmation — we can help. Or message us directly for a custom quote.
 
 Tell us what event you're preparing for, how many packs you need, and whether you want custom branding. We'll put together a proposal within 48 hours.
 
 And if you're still deciding on bead size? Go with 8mm. You won't regret it.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-

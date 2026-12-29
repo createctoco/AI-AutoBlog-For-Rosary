@@ -56,4 +56,3 @@ Treat this as a low-risk line to test rather than a flagship item — cheap enou
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Luminous Catholic Rosary Beads: A Buyer's Guide** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/cheap-catholic-59-rosary-necklaces-plastic-soft-glue-color-luminous-fluorescent-prayer-beads-jewelry-necklace-jewelry-wholesale)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

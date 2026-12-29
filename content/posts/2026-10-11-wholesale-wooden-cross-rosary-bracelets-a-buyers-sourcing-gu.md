@@ -68,4 +68,3 @@ Send Mecrt your target quantity, bead finish, packaging plan and delivery window
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Wooden Cross Rosary Bracelets: A Buyer's Sourcing Guide** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/wholesale-natural-wooden-cross-rosary-bracelet-8mm-pine-wood-beads-mary-rope-woven-easterewelry-type-bangles)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

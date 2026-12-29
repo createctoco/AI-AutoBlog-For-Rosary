@@ -66,4 +66,3 @@ Send Mecrt your target quantity, rosary size, preferred color, and whether you n
 ## Request a Wholesale Quote
 
 Interested in sourcing **Square Velvet Snap Rosary Pouches: A Guide for Wholesale and Church Buyers** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/square-velvet-metal-snap-jewelry-container-small-gift-bag-jewelry-packaging-accessories-storage-catholic-rosary-pouch)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

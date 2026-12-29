@@ -95,6 +95,35 @@ class GeneratorSafetyTests(unittest.TestCase):
         parsed = yaml.safe_load(front)
         self.assertEqual(parsed["title"], 'A "quoted" title with \\ slash')
 
+    def test_build_markdown_does_not_append_legacy_alibaba_promos(self):
+        _, content = generate_post.build_markdown(
+            "Safe title",
+            "safe keyword",
+            "## One\n\nEditorial body.",
+            {
+                "store": "https://mecrt.en.alibaba.com/",
+                "products": [
+                    "https://www.alibaba.com/product-detail/test_1601629510892.html"
+                ],
+            },
+            None,
+            "",
+        )
+        self.assertNotIn("Shop Wholesale Rosary Beads", content)
+        self.assertNotIn("Featured Products", content)
+        self.assertNotIn("View Product on Alibaba", content)
+        self.assertTrue(content.endswith("## One\n\nEditorial body.\n"))
+
+    def test_rejects_alibaba_mentions_or_links_in_article_body(self):
+        words = " ".join("detail" for _ in range(850))
+        article = (
+            f"## One\n\n{words}\n\n"
+            "## Two\n\nVisit our [Alibaba store](https://mecrt.en.alibaba.com/).\n\n"
+            "## Three\n\nConfirm each specification before ordering."
+        )
+        with self.assertRaisesRegex(ValueError, "must not mention Alibaba"):
+            generate_post.validate_article(article, FACTS)
+
     def test_invalid_draft_is_rewritten(self):
         store = "https://store.example.com/"
         product = "https://store.example.com/product"

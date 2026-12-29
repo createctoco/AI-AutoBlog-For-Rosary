@@ -60,7 +60,7 @@ Our confirmation medals use solid brass or sterling silver — not plated zinc a
 
 The St. Joseph worker medal specifically — the one with him holding a carpenter's square and sometimes a lily — we engrave that with a laser, not a stamp. The detail holds up better. The lines stay sharp even after years of wear.
 
-And here's a detail most people miss: we can pair that medal with our [wooden rosary beads](/posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/). The [8mm and 10mm solid wood rosaries](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) match the earthy feel of a St. Joseph medal perfectly. No plastic. No resin. Just real wood, hand-carved and polished.
+And here's a detail most people miss: we can pair that medal with our [wooden rosary beads](/posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/). Joseph medal perfectly. No plastic. No resin. Just real wood, hand-carved and polished.
 
 ---
 
@@ -76,7 +76,7 @@ A cheap medal from a catalog? Done that. Everyone's done that.
 
 St. Joseph gives you something better. He's the patron saint of workers — not just carpenters, but anyone who works with their hands, their mind, or their heart. That covers pretty much every confirmed kid who's about to enter high school, college, or a trade.
 
-We've seen parishes order our [St. Joseph rosary and medal sets](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) for confirmation classes of 80 kids. They give them out at the retreat, and the kids actually keep them. We hear that from the DREs who call us back.
+We've seen parishes order our [St. They give them out at the retreat, and the kids actually keep them. We hear that from the DREs who call us back.
 
 ---
 
@@ -90,7 +90,7 @@ Let's get into the nuts and bolts. Because you're probably ordering for a group,
 
 **Custom logo:** Want your parish name or church name on the packaging? We can do that. Custom logo on the medal itself? That's a bigger order, but yes. We've done it for dioceses, retreat centers, and even a few cathedral gift shops.
 
-**MOQ:** For OEM with your custom logo, we need 1200 pieces minimum. For our in-stock items like the [St. Joseph necklace rosary](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html), you can start at just 12 pieces. Buy more, pay less — that's how it works.
+**MOQ:** For OEM with your custom logo, we need 1200 pieces minimum. For our in-stock items like the [St. Buy more, pay less — that's how it works.
 
 ---
 
@@ -118,9 +118,7 @@ That's a powerful message for a 14-year-old getting confirmed. Or a 30-year-old 
 
 If you're reading this, you're probably thinking about a bulk order. Here's the short version:
 
-- Visit our [Alibaba store](https://mecrt.en.alibaba.com/) — everything's listed there with prices and specs
-- For St. Joseph confirmation sets, we recommend the [8mm wood bead rosary with matching medal](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html) — it's simple, durable, and affordable in bulk
-- Need a different size or custom engraving? Send us a message on Alibaba. We reply within 24 hours
+- For St. Joseph confirmation sets, we recommend the 8mm wood bead rosary with matching medal — it's simple, durable, and affordable in bulk
 - Samples? We can send one. Just ask
 
 One more thing — if you're ordering for a large confirmation class, order early. Our lead time for custom orders is 3-4 weeks. We can rush it if needed, but why stress?
@@ -134,15 +132,3 @@ The best confirmation gifts aren't the most expensive ones. They're the ones tha
 We've been making these rosaries and medals for years. We're not trying to sell you something you don't need. We're trying to give you something that works — for your parish, for your budget, and most importantly, for the people receiving them.
 
 Check out our store. Ask questions. We're here.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-

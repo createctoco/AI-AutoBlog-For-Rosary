@@ -64,4 +64,3 @@ Pull together your target quantity, intended channel and any customization requi
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Buying Guide: Vintage Rhinestone Oval Pendant Charm Sets** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/wholesale-stainless-steel-gold-plated-colorful-rhinestone-oval-pendant-charm-set-vintage-diy-jewelry-accessories)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

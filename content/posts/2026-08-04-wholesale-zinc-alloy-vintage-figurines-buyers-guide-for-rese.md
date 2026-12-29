@@ -68,4 +68,3 @@ If this figurine fills a category gap in your current assortment, the next step 
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Zinc Alloy Vintage Figurines: Buyer's Guide for Resellers** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/wholesale-zinc-alloy-metal-craft-vintage-decorative-figurine-car-desk-home-decor-ornament)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

@@ -56,7 +56,7 @@ Each bead goes through our hands. Hand-carved, hand-sanded, hand-polished. No CN
 
 The most popular sizes? 8mm and 10mm. Honestly, the 8mm size outsells everything else by a mile for kids — fits their hands better. 10mm is more for adults or older children. We also do 6mm, but that’s a bit small for most kids, and 12mm feels too bulky for a First Communion.
 
-Here’s one of our best-selling options for church gift shops: [8mm and 10mm wooden rosaries with crucifix](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html). Comes with a pouch already included in the package.
+Comes with a pouch already included in the package.
 
 ### The Pouch Makes the Gift
 
@@ -66,7 +66,7 @@ We’ve had parish buyers tell us their parents specifically ask for “the one 
 
 We offer pouches in different colors — white for First Communion, black for more formal occasions, purple for Lent or Advent. Custom logo printing is available too. Church name, parish name, patron saint — whatever you need. We can put it on the pouch or the hang tag.
 
-Check out this [rosary necklace with cross pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) — also comes pouch-ready. We’ve sold these to dozens of churches for their First Communion coordinators.
+We’ve sold these to dozens of churches for their First Communion coordinators.
 
 ### Knots Matter More Than You Think
 
@@ -78,9 +78,9 @@ No extra charge for either. Just tell us what you want.
 
 ### What About the Crucifix and Centerpiece?
 
-First Communion rosaries need to look the part. We pair our wooden beads with metal crucifixes — usually silver or gold tone, depending on the order. The [Catholic rosary with crucifix and saint medal](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) is one of our more popular combos for this occasion.
+First Communion rosaries need to look the part. We pair our wooden beads with metal crucifixes — usually silver or gold tone, depending on the order.
 
-We’ve got a separate line with [rose fragrance wooden beads](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) that some parishes order specifically for First Communion. The scent is subtle — not overpowering — and kids love it.
+The scent is subtle — not overpowering — and kids love it.
 
 ### Pricing and MOQ (Real Numbers)
 
@@ -96,11 +96,11 @@ We’ve been getting a lot of orders from parish gift shops lately — they buy 
 
 ### Why Wholesalers Choose Us
 
-We’ve been on Alibaba for years. You can check out our store here: [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/)
+You can check out our store here:
 
 We ship worldwide. We’ve sent orders to the US, Canada, UK, Ireland, Philippines, Australia, and even small island parishes in the Caribbean. If you’re a wholesaler or church buyer, we can handle your volume.
 
-Also — we do scapulars too. If you’re putting together a First Communion package (rosary + scapular), we’ve got you covered: [Catholic scapulars with embroidery](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html). Many churches bundle them together.
+Also — we do scapulars too. Many churches bundle them together.
 
 ### A Quick Word on Quality Control
 
@@ -114,18 +114,6 @@ If you’re sourcing First Communion rosaries with pouches, you want something t
 
 We’re not a huge factory with automated everything. We’re a workshop that actually handles the wood, ties the knots, and packs the pouches. You can talk to us directly — not a sales bot, not a middleman.
 
-Check out our Alibaba store, browse the rosaries, and if you see something you like, send us a message. We’ll quote you a price based on your quantity and any custom requests.
+We’ll quote you a price based on your quantity and any custom requests.
 
 That’s it. No fluff. Just real rosaries for real faith.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-

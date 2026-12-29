@@ -69,4 +69,3 @@ Send Mecrt an inquiry through mecrt.com with your target quantity, bead and cros
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Wooden Rosaries: A Buyer's Guide for Churches and Importers** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/catholic-rosary-natural-wooden-beads-cross-holding-prayer-beads-oval-patterned-beads-cheap-selling-rosaries-wholesale)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

@@ -16,7 +16,7 @@ faqJson: |
 
 For buyers sourcing a small pocket rosary keychain devotional gift, the first decision is not bead size or attachment; it is how the item will be used. A baptism, First Communion, or Confirmation token, a wedding favor, a memorial keepsake, a daily-prayer aid, and a rosary-group handout create different expectations. A keychain format encourages carrying, but it can also change how the rosary sits in the hand. Decide whether the recipient should primarily pray with it or keep it as a reminder; that choice guides attachment, tag, and packaging.
 
-This category is also where minimum order quantities shape planning. Our in-stock MOQ is 12 pieces, which allows a buyer to order a small quantity for a parish event or a pilot gift program. OEM/custom-logo MOQ is 1,200 pieces, so custom church or parish names on eligible tags or packaging belong to a larger planned order. If you need both a small trial and a customized later run, separate those decisions early. You can review our Alibaba store (https://mecrt.en.alibaba.com/) for available rosary styles, then confirm item-level details before committing.
+This category is also where minimum order quantities shape planning. Our in-stock MOQ is 12 pieces, which allows a buyer to order a small quantity for a parish event or a pilot gift program. OEM/custom-logo MOQ is 1,200 pieces, so custom church or parish names on eligible tags or packaging belong to a larger planned order. If you need both a small trial and a customized later run, separate those decisions early.
 
 ## Match Bead Size and Material to the Recipient
 
@@ -24,7 +24,7 @@ Common rosary bead sizes are 6 mm, 8 mm, 10 mm, and 12 mm; availability varies b
 
 Material is the next check. Relevant wooden rosaries use natural solid wood rather than plastic or resin imitation wood. That distinction matters for a devotional gift because the material shapes both appearance and perceived value. Relevant [wooden rosary beads](/posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/) are hand polished. Buyers who want a warm, traditional look should ask whether the selected rosary is wooden and confirm the wood type, since wood species and finish vary by item. Do not treat “wooden” as a complete specification without confirming the actual item.
 
-Cord construction deserves equal attention. Peruvian knots and flat knots are available for relevant cord rosaries; confirm the selected item before ordering. The knot style affects the look of the joins and the overall character of the rosary, but it is not universal across every cord rosary. If the pocket version will be handled frequently, ask to see the specific knot and attachment configuration. For a comparison of bead and crucifix styles, review the Catholic Rosary Prayer Beads 8–10 mm listing (https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) and the Catholic Rosary Crucifix Religious Jewelry Saint listing (https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html). Use those listings to discuss proportions and crucifix style, then confirm the pocket/keychain configuration separately.
+Cord construction deserves equal attention. Peruvian knots and flat knots are available for relevant cord rosaries; confirm the selected item before ordering. The knot style affects the look of the joins and the overall character of the rosary, but it is not universal across every cord rosary. If the pocket version will be handled frequently, ask to see the specific knot and attachment configuration. Use those listings to discuss proportions and crucifix style, then confirm the pocket/keychain configuration separately.
 
 ## Check the Keychain Interface, Tag, and Presentation
 
@@ -40,16 +40,4 @@ A practical sourcing sequence reduces risk. Start with the event or program: qua
 
 If your program is still being approved, use the 12-piece in-stock minimum to order a small quantity and settle internal questions about size, presentation, and recipient fit. Do not assume that a sample configuration will automatically carry into an OEM order. Custom tags or packaging, logo placement, and parish text are separate OEM considerations. If your quantity is below 1,200 pieces and you need customization, discuss the limitation before your committee sets a date.
 
-A useful next step is to send a short requirements note through our Alibaba store (https://mecrt.en.alibaba.com/). Include the intended use, target quantity, preferred bead size, whether you need a keychain attachment, and any tag or packaging text. Ask us to confirm the exact item-level specifications, because bead size availability, wood type, knot style, attachment, and customization eligibility vary by item. That confirmation turns a broad pocket rosary keychain request into a purchase order your parish or reseller can review with confidence.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-
+Include the intended use, target quantity, preferred bead size, whether you need a keychain attachment, and any tag or packaging text. Ask us to confirm the exact item-level specifications, because bead size availability, wood type, knot style, attachment, and customization eligibility vary by item. That confirmation turns a broad pocket rosary keychain request into a purchase order your parish or reseller can review with confidence.

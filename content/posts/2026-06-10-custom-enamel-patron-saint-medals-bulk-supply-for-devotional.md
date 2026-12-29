@@ -62,7 +62,6 @@ But here's a trick some buyers use: order 1200 pieces with a generic saint on fr
 
 For in-stock designs — we keep about 30 different saint medals ready to ship — you can start at just 12 pieces. Need 50 St. Anthony medals for a feast day giveaway? Done. 200 Our Lady of Guadalupe medals for a parish mission? We can ship within a week.
 
-[Check out our Catholic Rosary Crucifix Religious Jewelry Saint Medal collection](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) — that's where we keep most of our standard saint medals.
 
 ### Yes, We Can Match Your Rosaries
 
@@ -72,7 +71,7 @@ Our wooden rosaries use real solid wood. Not plastic. Not resin pretending to be
 
 The 8mm size? That's our best seller for rosaries. 10mm comes close second. 6mm is too small for most adults. 12mm is big — some people like it for chunky rosaries, but it's not for everyone.
 
-[Here's our most popular rosary listing](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) — the 8mm and 10mm options. You'll see why churches order these by the case.
+You'll see why churches order these by the case.
 
 ### Custom LOGO and Packaging
 
@@ -114,13 +113,13 @@ Here's the honest pricing breakdown:
 
 These are rough numbers. Actual pricing depends on enamel colors (more colors = more kiln firings = higher cost), medal size, and whether you want front-and-back detail or just one side.
 
-[Our Rose Fragrance Wooden Bead 6mm Holy Rosary](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) is a different product line, but same factory. Same quality control. Same attention to detail.
+Same quality control. Same attention to detail.
 
 ### What About Rush Orders?
 
-We get it — sometimes the feast day snuck up on you. We've done rush orders in 3 weeks for 2000 medals. Is it stressful? Yes. Can we do it? Also yes. Just call or message us on Alibaba and tell us the deadline. We'll tell you if it's possible.
+We get it — sometimes the feast day snuck up on you. We've done rush orders in 3 weeks for 2000 medals. Is it stressful? Yes. Can we do it? Also yes. We'll tell you if it's possible.
 
-[Our Alibaba store](https://mecrt.en.alibaba.com/) has a contact form. We check it every day. Sometimes twice a day.
+We check it every day. Sometimes twice a day.
 
 ### One Last Thing
 
@@ -131,15 +130,3 @@ We take that seriously. That's why we hand-check every batch before shipping. Th
 If you're sourcing for a parish, diocese, or Catholic organization, reach out. We'll send you samples first — pay shipping only. See the quality yourself before placing a bulk order.
 
 That's how we've been doing business for the last 15 years. No gimmicks. Just good Catholic goods.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-

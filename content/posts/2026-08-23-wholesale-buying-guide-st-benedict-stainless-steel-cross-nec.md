@@ -66,4 +66,3 @@ Send an inquiry through mecrt.com with your target quantity, desired customizati
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Buying Guide: St. Benedict Stainless Steel Cross Necklaces** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/stainless-steel-cross-medal-versatile-double-sides-pattern-mens-st-benedict-necklace)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

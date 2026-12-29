@@ -68,4 +68,3 @@ Bring a specific brief to the first conversation: motif mix, target quantity, pa
 ## Request a Wholesale Quote
 
 Interested in sourcing **B2B Buying Guide: Wholesale Catholic Pendant Rosary Beads & Medals** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/catholic-pendant-rosary-beads-cross-miracle-medal-st-benedict-mary-pendant-easter-jewelry-wholesale)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

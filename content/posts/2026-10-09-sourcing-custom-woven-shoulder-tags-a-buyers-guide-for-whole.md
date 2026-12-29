@@ -63,4 +63,3 @@ A shoulder tag is a cheap way to make a garment program look considered instead 
 ## Request a Wholesale Quote
 
 Interested in sourcing **Sourcing Custom Woven Shoulder Tags: A Buyer's Guide for Wholesale and Bulk Orde** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/specialized-export-high-quality-new-polyester-woven-custom-shoulder-tags-washable-labels-stock-support-custom-designs)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

@@ -70,4 +70,3 @@ Send Mecrt an inquiry with three things: your target quantity, your intended sal
 ## Request a Wholesale Quote
 
 Interested in sourcing **A Wholesale Guide to Large Zinc Alloy Catholic St. Benedict Keychain Pendants** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/religious-jewelry-catholic-st-benedicts-keychain-pendant-zinc-alloy-large-st-benedicts-jewelry-wholesale)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

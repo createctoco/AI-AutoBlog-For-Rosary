@@ -40,7 +40,7 @@ The Sacred Heart of Jesus is a widely recognized Catholic devotion, often associ
 - **Rosary centerpieces**: Some rosaries incorporate a Sacred Heart medal as the centerpiece. If you plan to pair this medal with a rosary, note that our relevant wooden rosaries use natural solid wood beads (not plastic or resin imitation wood) and are hand polished. Bead sizes available are 6 mm, 8 mm, 10 mm, and 12 mm, but availability varies by item. Confirm with us whether the medal’s loop accommodates the cord or chain gauge of your chosen rosary.
 - **Memorial or daily prayer**: For parishioners who prefer a tactile, aged look, the tarnish finish can serve as a meaningful reminder of enduring faith. Bulk orders for prayer groups or memorial distributions may benefit from the lower MOQ of 12 pieces to test reception before committing to larger quantities.
 
-For rosary-related orders, you may also consider our Catholic [Rosary Prayer Beads](/categories/rosary/) in 8-10mm (available at https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) or the Catholic Rosary Crucifix Religious Jewelry Saint medal (https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html). These items can be combined with the Sacred Heart medal for a coordinated devotional set.
+These items can be combined with the Sacred Heart medal for a coordinated devotional set.
 
 ### Finish Consistency and Quality Checks for Bulk Orders
 
@@ -57,16 +57,4 @@ If you plan to use the medal in a rosary, note that our cord rosaries offer Peru
 
 ### Practical Next Step for Buyers
 
-Before committing to a large OEM order, begin with a small in-stock trial of 12 pieces to evaluate the finish and size in person. This allows your team to assess whether the vintage tarnish aesthetic aligns with your parish’s devotional needs. If you proceed to a custom run, contact us at our Alibaba store (https://mecrt.en.alibaba.com/) with your desired quantity, customization details, and preferred medal dimensions. We will confirm availability and provide a timeline for sample approval. For rosary-related combinations, review the Catholic Rosary Necklace Jesus Cross Pendant (https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) or the Rose Fragrance Wooden Bead 6mm Holy Rosary (https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) to see if a coordinated set fits your procurement plan.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-
+Before committing to a large OEM order, begin with a small in-stock trial of 12 pieces to evaluate the finish and size in person. This allows your team to assess whether the vintage tarnish aesthetic aligns with your parish’s devotional needs. We will confirm availability and provide a timeline for sample approval.

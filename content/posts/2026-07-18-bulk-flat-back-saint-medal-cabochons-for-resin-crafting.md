@@ -48,24 +48,8 @@ For larger parish orders, you might explore our Catholic rosary products that us
 
 To move forward with sourcing flat back saint medal cabochons for resin craft, take these actions:
 
-- Review the cabochon listings on our Alibaba store at [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/). Look for items marked as suitable for resin embedding or with flat back specifications.
 - For rosary components that might accompany cabochons, consider the following product pages:
-  - [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) – natural wood beads, hand polished
-  - [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) – suitable for pendant or rosary centerpiece
-  - [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) – small beads for delicate craft projects
 - Contact us through the store to confirm cabochon dimensions, back flatness tolerance, and resin compatibility for your specific project. Mention your intended use (parish craft group, resale, memorial kits) so we can recommend the appropriate finish and MOQ.
 - If you need a custom saint image or parish logo, request OEM pricing and lead time. Prepare your artwork in vector format for best results.
 
 We do not provide pricing, shipping terms, or lead times in this article because those vary by order size and destination. Please inquire directly for a quote tailored to your quantity and location.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-

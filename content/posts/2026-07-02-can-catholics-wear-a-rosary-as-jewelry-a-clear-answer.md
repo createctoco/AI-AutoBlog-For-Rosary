@@ -67,27 +67,13 @@ This is a practical concern. Wooden rosaries, especially those with thin cord, c
 
 ### Sourcing from a Trusted Supplier
 
-When you source rosaries for wholesale, you need a supplier who understands both the doctrinal context and the practical demands of devotional use. Our Alibaba store ([https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/)) offers a range of Catholic rosaries designed for prayer and respectful wearing. Two product lines that address the “rosary as jewelry” question well are:
+When you source rosaries for wholesale, you need a supplier who understands both the doctrinal context and the practical demands of devotional use. Two product lines that address the “rosary as jewelry” question well are:
 
-- **Catholic Rosary Prayer Beads 8-10mm** ([link](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)): This model uses 8–10 mm beads, a common size for both prayer and discreet wearing. The natural wood finish and hand-polished beads make it suitable for daily use.
-- **Catholic Rosary Necklace Jesus Cross Pendant** ([link](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)): Designed specifically as a necklace, this rosary combines a crucifix pendant with a full decade set. It is ideal for customers who want a wearable rosary that remains clearly a devotional object.
 
-For customers interested in smaller, more delicate designs, the **Rose Fragrance Wooden Bead 6mm Holy Rosary** ([link](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)) offers a 6 mm bead size that is less obtrusive when worn under clothing. The rose fragrance is a traditional devotional element, not a perfume additive, and it reinforces the rosary’s prayerful character.
+The rose fragrance is a traditional devotional element, not a perfume additive, and it reinforces the rosary’s prayerful character.
 
 ### Practical Next Step for Buyers
 
 Evaluate your current product mix against the devotional needs of your customers. Do you offer a range of bead sizes (6 mm, 8 mm, 10 mm, 12 mm) to accommodate different wearing preferences? Are your product descriptions clear that the rosary is a sacramental, not a fashion accessory? If you are considering custom branding for a parish or diocese, confirm the OEM minimum order quantity of 1200 pieces and discuss tag or packaging customization with us.
 
-For standard inventory, the in-stock minimum is 12 pieces, allowing you to test a design before committing to larger quantities. Visit our Alibaba store at [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/) to review current availability and confirm bead sizes and knot styles for the items you are interested in. We can help you select rosaries that respect Catholic teaching while meeting the practical needs of your clients.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-
+For standard inventory, the in-stock minimum is 12 pieces, allowing you to test a design before committing to larger quantities. We can help you select rosaries that respect Catholic teaching while meeting the practical needs of your clients.

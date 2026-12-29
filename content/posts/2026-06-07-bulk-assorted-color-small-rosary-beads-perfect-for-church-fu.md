@@ -58,9 +58,8 @@ We've been getting a lot of orders from parish gift shops lately. They buy in bu
 
 Let me be straight with you. We see a lot of fundraising committees overthink this. They want fancy packaging, custom boxes, silk cords. But here's the truth: people buy rosaries because they want to pray, not because the packaging is pretty.
 
-Our [8mm wooden rosary](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) is our best seller for a reason. It's simple. It's durable. It comes in assorted colors. We can do the knots either way – Peruvian knot or flat knot. Most churches pick flat knot because it lays flatter in a pocket or purse.
+It's simple. It's durable. It comes in assorted colors. We can do the knots either way – Peruvian knot or flat knot. Most churches pick flat knot because it lays flatter in a pocket or purse.
 
-The [10mm version](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) is popular too, especially for men's groups and older parishioners who want something they can feel.
 
 Small tip: if you're ordering for a school fundraiser, the smaller beads work better for kids' hands. But for general parish fundraising, stick with 8mm. Trust us on this.
 
@@ -74,7 +73,7 @@ We've done custom runs for:
 - Funeral memorials (dark beads, black cord)
 - Wedding favors (white or cream beads, pearl finish)
 
-The [rose fragrance wooden beads](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) are interesting too. They smell like roses when you handle them. Some parishes love these for Marian feasts. Others pass because the scent fades after a few months. Fair warning.
+They smell like roses when you handle them. Some parishes love these for Marian feasts. Others pass because the scent fades after a few months. Fair warning.
 
 ### The Numbers That Matter
 
@@ -84,7 +83,7 @@ MOQ for custom with your logo: 1200 pieces. If you're a small parish, that might
 
 We've seen churches clear 1200 units in three weekends. Especially around Easter and Christmas.
 
-Our [crucifix necklace rosaries](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) are popular for youth groups. The kids wear them as necklaces during the day, then use them to pray at night. It works.
+The kids wear them as necklaces during the day, then use them to pray at night. It works.
 
 ### Why Wood Beats Plastic Every Time
 
@@ -94,7 +93,7 @@ We use real solid wood – not the imitation stuff. Each bead is carved, sanded,
 
 For a fundraiser, that matters. People are more likely to buy something they'll actually use. And they're more likely to keep it, remember where they got it, maybe come back next year.
 
-The [Jesus cross pendant rosary](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.jpg) has been a dark horse seller for us. We thought it would be niche. Turns out, lots of Catholics want a rosary they can wear as a necklace without it looking like a rosary. Smart.
+We thought it would be niche. Turns out, lots of Catholics want a rosary they can wear as a necklace without it looking like a rosary. Smart.
 
 ### One More Thing About Color Assortments
 
@@ -108,7 +107,7 @@ Women: rose, pink, light blue, cream.
 
 We offer assorted packs where you get 10 colors in one order. That's usually the best approach. Let people pick what they like.
 
-If you're ordering from our [Alibaba store](https://mecrt.en.alibaba.com/), mention you're doing a fundraiser. We sometimes have extra samples or display pieces we can throw in.
+We sometimes have extra samples or display pieces we can throw in.
 
 ### The Bottom Line (But Not "In Conclusion")
 
@@ -119,15 +118,3 @@ We've been doing this long enough to know what sells and what collects dust. Sti
 And if you're not sure where to start? Grab a dozen from our stock line. See what moves. Then come back for the bulk order.
 
 We'll be here. Making rosaries one bead at a time.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-

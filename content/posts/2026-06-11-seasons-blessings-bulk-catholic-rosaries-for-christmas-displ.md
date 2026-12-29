@@ -50,7 +50,7 @@ Let me explain why — and what we're actually making this season.
 
 ## The Real Deal: Solid Wood, Not Plastic
 
-A lot of so-called "wooden rosaries" floating around on Alibaba? They're not real wood. They're resin with a wood grain printed on. Looks fine from two feet away. Up close? You can tell.
+They're not real wood. They're resin with a wood grain printed on. Looks fine from two feet away. Up close? You can tell.
 
 Our Christmas rosaries use real solid wood — olive wood, rosewood, sometimes oak. Each bead is hand-carved and hand-polished. Not machine-pressed. Not stamped out in a mold. You can feel the difference in your hand. So can your parishioners.
 
@@ -58,7 +58,7 @@ We've been getting a lot of repeat orders from Catholic bookstores that carried 
 
 Honestly? The 8mm size outsells everything else by a mile. 10mm comes close second, especially for older folks who want larger beads to hold during long rosary sessions. 6mm is too small for most people — looks delicate but hard to grip. 12mm feels like a statement piece, but not everyone wants that.
 
-For Christmas, we're recommending 8mm red olive wood with a gold-toned crucifix. Check this one out — [8mm and 10mm Catholic Rosary Prayer Beads](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html). It's our top seller for December.
+For Christmas, we're recommending 8mm red olive wood with a gold-toned crucifix. It's our top seller for December.
 
 ## Knots Matter More Than You Think
 
@@ -76,7 +76,7 @@ Let me share some real numbers from last year's Q4.
 
 About 60% of our Christmas orders went to **baptism gifts**. Catholics love giving rosaries at Christmas baptisms. Another 20% went to **parish gift shops** stocking up for December. The rest was split between **confirmation gifts**, **wedding favors** (yes, people do Christmas weddings), and **memorial rosaries** for families who lost someone during the holiday season.
 
-One thing we noticed: a lot of churches ordered our [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) as Christmas stocking stuffers. Small, affordable, meaningful. Parishioners love them.
+Small, affordable, meaningful. Parishioners love them.
 
 And here's something unexpected — we got a bulk order from a Catholic school in Texas. They wanted 500 rosaries for their Christmas pageant. Kids held them during the nativity play. The nuns said it added "a sense of reverence." I'm not making this up.
 
@@ -94,7 +94,7 @@ We've had churches order 12 pieces as testers, then come back two weeks later fo
 
 One more thing while I'm on the topic of Christmas orders.
 
-We've seen a rise in orders pairing rosaries with scapulars — especially [Catholic Scapulars Worship Embroidery Liturgical Stole](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html). People buy them together as a set. Makes sense. Both are tangible faith items that fit in a pocket or a drawer.
+People buy them together as a set. Makes sense. Both are tangible faith items that fit in a pocket or a drawer.
 
 If you're planning a Christmas bundle — rosary plus scapular — let us know. We can package them together. Saves you shipping costs and makes for a nicer gift presentation.
 
@@ -110,11 +110,11 @@ We're already running our Christmas production line. Red olive wood beads are be
 
 If you're still deciding, here's what I'd suggest:
 
-For **parish gift shops**: stock the 8mm red olive wood rosaries with gold crucifix. They sell themselves. Also grab a few dozen of the [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) for people who want something they can wear.
+For **parish gift shops**: stock the 8mm red olive wood rosaries with gold crucifix. They sell themselves.
 
 For **churches giving away gifts at Christmas mass**: go with our stock 6mm or 8mm wooden rosaries. Lower cost, still beautiful, and the congregation will appreciate the gesture.
 
-For **schools and youth groups**: the [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) is surprisingly popular with teenagers. Something about the scent makes them actually want to pray with it. Who knew?
+Something about the scent makes them actually want to pray with it. Who knew?
 
 For **funeral homes and memorial services**: plain dark wood rosaries. No red, no gold. Simple and dignified. We can do those too.
 
@@ -122,20 +122,8 @@ For **funeral homes and memorial services**: plain dark wood rosaries. No red, n
 
 Christmas is the busiest season for [Catholic rosaries](/categories/rosary/) — not Easter, not Lent, not even Pentecost. People are buying gifts, preparing baptisms, decorating churches, and looking for meaningful ways to share their faith.
 
-We've been making rosaries for over a decade. We know what works and what doesn't. If you have questions about sizes, materials, knot styles, or shipping timelines — just reach out through our [Alibaba store](https://mecrt.en.alibaba.com/). We answer fast.
+We've been making rosaries for over a decade. We know what works and what doesn't. We answer fast.
 
-Or if you want to see what we're currently running for Christmas, take a look at [this listing](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html). It's the one most churches are ordering right now.
+Or if you want to see what we're currently running for Christmas, take a look at this listing. It's the one most churches are ordering right now.
 
 We'll get your order out. You'll get it in time. And your parishioners will have something real to hold this Christmas.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-

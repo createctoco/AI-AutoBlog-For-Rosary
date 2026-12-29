@@ -66,4 +66,3 @@ Send Mecrt an inquiry through mecrt.com with the product name from this article,
 ## Request a Wholesale Quote
 
 Interested in sourcing **A Buyer's Guide to Wholesale Zinc Alloy Ornaments and Decor** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/wholesale-zinc-alloy-metal-craft-ornament-car-desktop-decoration-enamel-craft-home-decor-gift)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

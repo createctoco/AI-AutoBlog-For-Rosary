@@ -54,13 +54,13 @@ Babies are small. That sounds obvious, but you'd be surprised how many suppliers
 
 The cross itself should be no bigger than 1.5 inches. Chain length? 14 to 16 inches is standard. Anything longer and it gets tangled. Anything shorter and it's a choker — not appropriate for an infant.
 
-We use **[solid brass or sterling silver](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)** for most of our tiny crosses. Gold plating or silver plating over brass keeps the cost down without looking cheap. The chain should be thin — 1mm to 1.5mm thickness. Think delicate, not flimsy.
+Gold plating or silver plating over brass keeps the cost down without looking cheap. The chain should be thin — 1mm to 1.5mm thickness. Think delicate, not flimsy.
 
-Some buyers ask for wooden crosses. We can do that too. Our **[wooden rosary beads](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)** use real solid wood, not plastic imitation. But for infant christening, metal tends to sell better. Parents like the shine. They like that it won't absorb moisture or crack.
+Some buyers ask for wooden crosses. We can do that too. But for infant christening, metal tends to sell better. Parents like the shine. They like that it won't absorb moisture or crack.
 
 ### Why Wholesale Buyers Keep Coming Back to Us
 
-We're not a drop-shipper. We're a factory. You can browse our **[Alibaba store](https://mecrt.en.alibaba.com/)** and see the full catalog.
+We're not a drop-shipper. We're a factory.
 
 Here's something our competitors don't tell you: most "dainty cross necklaces" on Amazon are machine-stamped, mass-produced, and have sharp edges. We hand-finish every cross. Each one gets filed, polished, inspected. No burrs. No sharp corners that could scratch a baby's skin.
 
@@ -76,7 +76,7 @@ A thin chain with a tiny cross hits that sweet spot.
 
 We've seen these necklaces given at baptism, sure. But also at first communion. And confirmation. And even as wedding favors. The cross pendant is small enough that the recipient can wear it daily without feeling like they're broadcasting their religion. It's subtle. It's personal.
 
-One of our best-selling items is this **[Catholic rosary necklace with a Jesus cross pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)**. It's not exactly a dainty cross — it's a bit more substantial — but the concept is similar. People want something they can wear every day.
+It's not exactly a dainty cross — it's a bit more substantial — but the concept is similar. People want something they can wear every day.
 
 ### What About the Chain? Flat Knot vs. Peruvian Knot
 
@@ -104,9 +104,8 @@ If you're a church buyer, you can order 12 pieces to test the market. See what s
 
 We've seen beautiful crosses get returned because the packaging looked cheap. It's a real problem.
 
-Parents want to give a gift, not a trinket. So we offer velvet pouches, gift boxes, even custom cards with the child's name and baptism date. You can order the cross necklace alone, or as part of a **[holy gift set](https://www.alibaba.com/product-detail/Catholic-Rosary-8-10mm-Wooden-Beads_1601629510892.html)**.
+Parents want to give a gift, not a trinket. So we offer velvet pouches, gift boxes, even custom cards with the child's name and baptism date.
 
-We also do **[fragrant wooden beads](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)** for those who want something more sensory — rose-scented beads that smell natural, not chemical. And if you need **[scapulars or liturgical items](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)** for the church itself, we handle that too.
 
 ### A Few Practical Tips from Someone Who's Been Doing This for Years
 
@@ -124,18 +123,6 @@ Thin chain dainty tiny cross necklaces for infant christening gifts are a staple
 
 We make them well. We ship them fast. We customize them to your needs.
 
-Check out our **[Alibaba store](https://mecrt.en.alibaba.com/)** and see for yourself. Or message us directly — we're happy to send samples, answer questions, or talk about volume pricing.
+Or message us directly — we're happy to send samples, answer questions, or talk about volume pricing.
 
 Honestly, we've been doing this long enough to know what works. And this little cross necklace? It works.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-

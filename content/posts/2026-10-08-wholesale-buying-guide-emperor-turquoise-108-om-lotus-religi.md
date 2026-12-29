@@ -87,4 +87,3 @@ Treat the standard build and the custom build as two separate conversations — 
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Buying Guide: Emperor Turquoise 108 Om Lotus Religious Bracelets** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/natural-stone-emperor-turquoise-bracelet-108-om-lotus-symbol-yoga-bracelet-emperor-pine-religious-buddhism-luxury-jewelry-gifts)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

@@ -52,7 +52,7 @@ We’ve been making rosaries for Catholic churches for over a decade now. Our fa
 
 Honestly, the 8mm size outsells everything else by a mile. For [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/), it hits the sweet spot — not too chunky for a teenager, not too dainty for an adult.
 
-Our [8mm and 10mm Catholic Rosary Prayer Beads](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) use real solid wood. Not plastic. Not resin pretending to be wood. Each bead gets hand-carved and polished by our craftsmen. You can feel the difference when you hold it.
+Not plastic. Not resin pretending to be wood. Each bead gets hand-carved and polished by our craftsmen. You can feel the difference when you hold it.
 
 Why do parishes choose this for confirmation? Three reasons:
 
@@ -81,7 +81,7 @@ We offer two options:
 
 Which one for confirmation? We recommend Peruvian knot. It holds up better over time. These rosaries get used — sometimes for decades. A good knot makes the difference between a rosary that lasts and one that falls apart.
 
-Check out our [Catholic Rosary Crucifix Religious Jewelry](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) — we use Peruvian knots as standard on that line. Customers keep coming back for the durability.
+Customers keep coming back for the durability.
 
 ### Custom Logo and Parish Branding
 
@@ -99,7 +99,7 @@ What we *can* do:
 
 For confirmation, most parishes go with a custom card that includes the recipient’s name, confirmation date, and a short blessing. Simple but meaningful.
 
-We’ve done orders for St. Mary’s, St. Joseph’s, Our Lady of Guadalupe — you name it. The [Catholic Scapulars Worship Embroidery](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) line also works well paired with a confirmation rosary as a set.
+We’ve done orders for St. Mary’s, St. Joseph’s, Our Lady of Guadalupe — you name it.
 
 ### Pricing and MOQ — Let’s Be Straight
 
@@ -117,13 +117,12 @@ One parish buyer last year ordered 1500 rosaries for their confirmation class an
 
 Not all confirmation rosaries need a fancy crucifix. But some parishes want something specific — a St. Benedict medal, a Miraculous Medal, or a particular crucifix style.
 
-We offer several options in our [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) line. These work well for confirmation because the pendant style is easy to wear.
+These work well for confirmation because the pendant style is easy to wear.
 
 For younger recipients (ages 7-12), a smaller crucifix works better. For teens and adults, a standard size is fine.
 
 ### A Quick Note on Fragrance
 
-We’ve got a [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) rosary that some people ask about for confirmation.
 
 Honestly? We don’t push it for confirmation gifts. The scent fades over time, and some recipients don’t like perfumed religious items. Stick with natural wood. It ages better.
 
@@ -146,18 +145,6 @@ Here’s the truth: most confirmation recipients care about the rosary’s feel,
 
 We’ve been doing this long enough to know that a simple, well-made wooden rosary beats a fancy but fragile one every time.
 
-Visit our [Alibaba store](https://mecrt.en.alibaba.com/) to see our full confirmation collection. We ship worldwide, and we’re happy to work with you on custom orders.
+We ship worldwide, and we’re happy to work with you on custom orders.
 
 Got questions about MOQ, knot styles, or packaging? Drop us a message. We answer fast — because we know confirmation season doesn’t wait.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-

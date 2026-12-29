@@ -66,4 +66,3 @@ Send Mecrt your target quantities, preferred color split, and packaging format i
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Acrylic Cross Beads: A Buyer's Guide for Jewelry Makers** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/wholesale-acrylic-cross-beads-charms-diy-bracelet-jewelry-making-accessories-mixed-color)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

@@ -54,4 +54,3 @@ If you're sourcing a gold plated saint medal charm with a vintage finish, the fa
 ## Request a Wholesale Quote
 
 Interested in sourcing **Buyer’s Guide to Wholesale Gold-Plated Zinc Alloy Saint Medal Pendants** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/wholesale-gold-plated-zinc-alloy-religious-saint-medal-oval-angel-relief-pendant-charm-vintage-necklace-accessories)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

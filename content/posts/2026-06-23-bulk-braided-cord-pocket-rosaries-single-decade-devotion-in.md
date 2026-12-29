@@ -84,17 +84,16 @@ Here’s how our pricing works:
 
 The more you order, the less you pay per unit. That’s just math.
 
-Want to see our current stock? Check our [Alibaba store](https://mecrt.en.alibaba.com/) — we keep it updated with available designs and pricing.
+Want to see our current stock?
 
 ### Matching Your Rosaries with Other Items
 
 A single decade rosary works great on its own. But we’ve noticed smart buyers bundle them with other products.  
 
-For example, our [8mm and 10mm Catholic rosary prayer beads](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) are a popular add-on for customers who want a full-size rosary for home use. The pocket version complements it perfectly — one for the car, one for the pocket, one for the nightstand.
+The pocket version complements it perfectly — one for the car, one for the pocket, one for the nightstand.
 
-Some parishes order the [crucifix and saint medals](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) separately and attach them to the braided cord rosaries themselves. That way they control exactly which saint is featured.
+That way they control exactly which saint is featured.
 
-If you’re doing a full church supply order, our [rosary necklaces with cross pendants](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) also move well alongside the pocket versions.
 
 ### A Note on Quality Control — Because Not All Factories Are the Same
 
@@ -117,7 +116,6 @@ If you’re handling orders for a parish or diocese, here’s what we’ve learn
 1. **Order early for major feasts** — Easter and Christmas orders need to be placed 6-8 weeks ahead. Chinese New Year also affects production schedules.
 2. **Mix sizes** — Get some 8mm and some 10mm. Different demographics prefer different feels.
 3. **Consider packaging** — We can do simple poly bags, display boxes, or custom printed pouches. The packaging affects perceived value.
-4. **Don’t forget the extras** — Many buyers add our [fragrant rosewood beads](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) for variety. The scent is subtle but people love it.
 
 ### Why B2B Buyers Come Back to Us
 
@@ -127,7 +125,7 @@ But we’re reliable. Our lead times are consistent. Our quality doesn’t vary 
 
 That matters when you’re ordering thousands of pieces for a church conference or a nationwide ministry program. One bad batch can ruin a relationship with your customers. We get that.
 
-You can browse our full catalog on [Alibaba](https://mecrt.en.alibaba.com/). We regularly post new designs and seasonal items there.
+We regularly post new designs and seasonal items there.
 
 ### What’s the Best Way to Start?
 
@@ -141,18 +139,6 @@ We’ve shipped to parishes in the US, Canada, UK, Australia, Philippines, and b
 
 **So here’s the bottom line:** If you need durable, handcrafted single decade rosaries that people will actually use — not just put in a drawer — we’ve got you covered. Real wood. Real craftsmanship. Real value for your money.
 
-Visit [our Alibaba store](https://mecrt.en.alibaba.com/) or contact us directly through the platform. We’ll send you samples if you’re serious about a bulk order.
+We’ll send you samples if you’re serious about a bulk order.
 
 No pressure. Just good rosaries that work.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-

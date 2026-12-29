@@ -5,7 +5,6 @@ import json
 import re
 import sys
 from pathlib import Path
-from urllib.parse import urlparse
 
 import yaml
 
@@ -17,6 +16,13 @@ DANGEROUS_HTML = re.compile(
 )
 LEGACY_FAQ = re.compile(
     r'(?is)<script\s+type=["\']application/ld\+json["\']\s*>(.*?)</script>'
+)
+FORBIDDEN_ALIBABA_PROMO = re.compile(
+    r"(?im)^##\s+Shop Wholesale Rosary Beads\s*$"
+    r"|^###\s+Featured Products\s*$"
+    r"|View Product on Alibaba"
+    r"|Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892\.html"
+    r"|alibaba"
 )
 
 
@@ -74,14 +80,6 @@ def main():
         for field in ("stock_moq", "oem_moq", "approved_claims"):
             if not facts.get(field):
                 raise ValueError(f"blog-config.yaml: missing business_facts.{field}")
-        for field in ("alibaba_store_url",):
-            parsed = urlparse(str(config.get(field, "")))
-            if parsed.scheme != "https" or not parsed.hostname or not parsed.hostname.endswith("alibaba.com"):
-                raise ValueError(f"blog-config.yaml: {field} must be an HTTPS Alibaba URL")
-        for product_url in config.get("alibaba_products", []):
-            parsed = urlparse(str(product_url))
-            if parsed.scheme != "https" or not parsed.hostname or not parsed.hostname.endswith("alibaba.com"):
-                raise ValueError("blog-config.yaml: every product URL must be an HTTPS Alibaba URL")
     except Exception as exc:
         errors.append(str(exc))
 
@@ -132,6 +130,8 @@ def main():
             sanitized_body = remove_valid_legacy_faq(body, path.name)
             if DANGEROUS_HTML.search(sanitized_body):
                 raise ValueError(f"{path.name}: dangerous raw HTML element detected")
+            if FORBIDDEN_ALIBABA_PROMO.search(sanitized_body):
+                raise ValueError(f"{path.name}: legacy Alibaba promotion block detected")
         except Exception as exc:
             errors.append(str(exc))
 

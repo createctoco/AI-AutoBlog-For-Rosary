@@ -53,13 +53,12 @@ If you intend to use the Saint Benedict enamel cross charm as a rosary centerpie
 
 - **Bead size and cord thickness**: Rosary beads commonly come in 6 mm, 8 mm, 10 mm, and 12 mm sizes, though availability varies by item. A charm intended for a 6 mm bead rosary may look disproportionate on a 12 mm bead rosary. Conversely, a large charm may overwhelm a delicate bracelet. We recommend matching the charm’s visual weight to the bead size.
 - **Cord type**: For cord rosaries, you have the option of Peruvian knots or flat knots. The charm’s loop must accommodate the knot style. Peruvian knots create a rounded, textured appearance; flat knots lie flush against the bead. Confirm which knot style you prefer before ordering, as the charm’s attachment point may need to be adjusted.
-- **Existing product listings**: If you are sourcing charms to complement rosaries we already offer, you can review our Catholic [Rosary Prayer Beads](/categories/rosary/) (8-10mm) at https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html or the Rose Fragrance Wooden Bead 6mm Holy Rosary at https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html. These examples show bead sizes and styles that may pair well with a Saint Benedict centerpiece.
 
-For a complete devotional set, you might also consider our Catholic Rosary Necklace Jesus Cross Pendant at https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html, which demonstrates how a pendant charm integrates into a finished necklace. Examining these products can help you visualize how your charm order will look in a final assembly.
+Examining these products can help you visualize how your charm order will look in a final assembly.
 
 ### Practical Next Step: Request a Quotation with Specifications
 
-To move forward with sourcing Saint Benedict enamel cross charms, please visit our Alibaba store at https://mecrt.en.alibaba.com/ and browse the charm category. When you send an inquiry, include the following details to ensure an accurate quote:
+When you send an inquiry, include the following details to ensure an accurate quote:
 
 - Desired quantity (in-stock vs. OEM)
 - Whether you need a sample first (12 pieces minimum)
@@ -69,15 +68,3 @@ To move forward with sourcing Saint Benedict enamel cross charms, please visit o
 - Any custom text or logo requirements (for orders of 1,200+ pieces)
 
 We will confirm the specific dimensions, materials, and lead time for the charm you select. Once you receive a sample and verify fit, you can place your production order with confidence.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-

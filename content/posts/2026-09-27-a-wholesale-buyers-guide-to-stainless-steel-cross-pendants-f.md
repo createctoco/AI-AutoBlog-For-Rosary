@@ -62,4 +62,3 @@ Pull your spec together before you write: quantity, target size, hole gauge, pac
 ## Request a Wholesale Quote
 
 Interested in sourcing **A Wholesale Buyer’s Guide to Stainless Steel Cross Pendants for Jewelry Making** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/stainless-steel-round-crosses-jesus-pendants-diy-necklace-bracelet-earring-keychain-jewelry-making-accessories)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

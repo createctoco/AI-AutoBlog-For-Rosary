@@ -43,7 +43,7 @@ For OEM orders (minimum 1,200 pieces), a logo, church name, or parish name can b
 If your event requires fewer than 1,200 pieces, consider purchasing in-stock pastel glass rosaries and adding a separate printed prayer card or ribbon with the event details. This avoids the higher MOQ while still offering a personalized touch.
 
 **Crucifix and Centerpiece Options:**  
-Pastel glass rosaries often come with a matching crucifix and center medal. Verify that the crucifix is appropriate for a christening—typically a simple, traditional cross without excessive ornamentation. We offer several styles; for example, the [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) line includes options that pair well with pastel beads. Confirm the metal finish (e.g., silver, gold, or antique) to match your pastel palette.
+Pastel glass rosaries often come with a matching crucifix and center medal. Verify that the crucifix is appropriate for a christening—typically a simple, traditional cross without excessive ornamentation. Confirm the metal finish (e.g., silver, gold, or antique) to match your pastel palette.
 
 ### Practical Checks Before Placing a Wholesale Order
 
@@ -56,7 +56,7 @@ If the rosary uses a cord rather than a chain, confirm the knot type. For releva
 Souvenir rosaries are often presented in small pouches, boxes, or on display cards. Ask your supplier about standard packaging and whether custom packaging is available under the OEM MOQ. Clear, simple packaging that shows the pastel colors is ideal for retail or gift tables.
 
 **Lead Time and Sample Approval:**  
-While we cannot state specific lead times here, always request a physical sample before placing a large order. Colors on screen can differ from actual glass, and the weight and feel of the beads matter for customer satisfaction. Order one sample of the [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) or a similar pastel glass item to inspect quality.
+While we cannot state specific lead times here, always request a physical sample before placing a large order. Colors on screen can differ from actual glass, and the weight and feel of the beads matter for customer satisfaction.
 
 ### Devotional and Occasion Suitability
 
@@ -70,20 +70,6 @@ If your church or organization plans to bless the rosaries during the baptism ce
 
 ### Next Steps for Buyers
 
-1. **Review product listings** for pastel glass rosaries on our Alibaba store at [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/). Filter by bead material (glass) and size (6 mm or 8 mm) to narrow options.  
-2. **Request a sample** of your preferred item—such as the [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) or the [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)—to confirm color, size, and finish.  
 3. **Contact us** with your desired quantity (12+ for stock items, 1,200+ for custom logo) and any questions about knot types, packaging, or customization eligibility. We will confirm availability and lead time for your specific order.
 
 By focusing on material quality, appropriate sizing, and thoughtful customization, you can select pastel glass rosaries that honor the sacrament and delight recipients for years to come.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-

@@ -76,4 +76,3 @@ If this rosary fits the aisles you serve, the next step is straightforward. Send
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Buyer's Guide: Scented Wooden Rosaries with Engraved Cross** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/mecrt-catholic-rosary-beads-pope-red-rose-scented-wooden-cross-rosary-necklace-hand-engraved-plated-metal)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

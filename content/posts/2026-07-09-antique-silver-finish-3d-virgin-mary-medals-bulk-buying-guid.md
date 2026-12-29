@@ -51,7 +51,6 @@ A three-dimensional Virgin Mary medal is often combined with a rosary or scapula
 
 - **Wooden rosaries:** Our relevant wooden rosaries use natural solid wood (not plastic or resin imitation wood) and are hand polished. Bead sizes available are 6 mm, 8 mm, 10 mm, and 12 mm, though availability varies by item. A smaller medal (e.g., 16–18 mm) pairs well with 6 mm or 8 mm beads; a larger medal (20–25 mm) suits 10 mm or 12 mm beads.
 - **Cord rosaries:** These can use Peruvian knots or flat knots. Confirm the selected item before ordering, as knot style affects the rosary’s flexibility and durability.
-- **Scapulars and liturgical items:** For example, our Catholic Scapulars Worship Embroidery Liturgical Stole (https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) can be paired with a matching medal for a coordinated gift set.
 
 **Checklist before ordering:**
 1. Decide the primary use (rosary, necklace, standalone gift).
@@ -71,23 +70,11 @@ The antique silver finish is a surface treatment, and its durability depends on 
 
 ### Practical Next Step for Bulk Buyers
 
-To move forward, identify the specific antique silver finish three-dimensional Virgin Mary medal you are interested in. Then, contact us through our Alibaba store (https://mecrt.en.alibaba.com/) with the following information:
+To move forward, identify the specific antique silver finish three-dimensional Virgin Mary medal you are interested in.
 
 - Quantity needed (12 for trial, or 1200+ for custom).
 - Preferred use (rosary, necklace, gift set).
 - Desired attachment style (jump ring, bail, or loop).
 - Whether you need custom packaging or logo branding.
 
-We will confirm availability, dimensions, and finish details for that specific item. For related rosary components, see our Catholic [Rosary Prayer Beads](/categories/rosary/) 8-10mm (https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) and Catholic Rosary Crucifix Religious Jewelry Saint (https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) for pairing options.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-
+We will confirm availability, dimensions, and finish details for that specific item.

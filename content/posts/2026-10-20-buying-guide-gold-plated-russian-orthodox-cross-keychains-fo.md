@@ -54,4 +54,3 @@ For a practical addition to your religious goods inventory, this dual-purpose Or
 ## Request a Wholesale Quote
 
 Interested in sourcing **Buying Guide: Gold-Plated Russian Orthodox Cross Keychains for Bulk Buyers** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/russian-orthodox-cross-pendant-keychain-gold-plated-alloy-jesus-jewelry-for-religious-weddings-parties-and-gifts)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

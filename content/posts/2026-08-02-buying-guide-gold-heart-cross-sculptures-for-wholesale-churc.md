@@ -60,4 +60,3 @@ Send Mecrt an inquiry through mecrt.com with your target quantity, destination m
 ## Request a Wholesale Quote
 
 Interested in sourcing **Buying Guide: Gold Heart Cross Sculptures for Wholesale & Church** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/mecrt-gold-metal-heart-cross-hands-holding-love-cross-sculpture-carved-wooden-cross-intertwined-hearts)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

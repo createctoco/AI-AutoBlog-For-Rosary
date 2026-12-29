@@ -56,4 +56,3 @@ The TT5-B0 earns its place in a wholesale portfolio because it doesn't force you
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Buying Guide: Mecrt Colorful Acrylic Cross Beaded Bracelet** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/mecrt-colorful-acrylic-cross-cream-handmade-beaded-diy-bracelet-with-braids-for-necklace-making-model-tt5-b0)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

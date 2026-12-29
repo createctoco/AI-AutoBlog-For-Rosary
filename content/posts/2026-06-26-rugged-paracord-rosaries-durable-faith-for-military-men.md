@@ -100,16 +100,15 @@ And yes — **funeral rosaries** for veterans are a big category. A rugged rosar
 
 ### Three Products Worth Looking At
 
-Take a minute to browse our Alibaba store: [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/). We keep it updated with current inventory and pricing.
+We keep it updated with current inventory and pricing.
 
 For paracord specifically, start here:  
-[**8mm Wooden Bead Paracord Rosary**](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) — This is our workhorse. Olive wood, handmade, 550 cord. We do both Peruvian and flat knot versions.  
+Olive wood, handmade, 550 cord. We do both Peruvian and flat knot versions.
 
 Need a crucifix that matches the rugged look? Check this:  
-[**Wooden Crucifix with Saint Benedict Medal**](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) — Solid wood, not stamped metal. Pairs well with paracord.
+Pairs well with paracord.
 
 And for something a little different — a **rosary necklace** that doubles as daily wear:  
-[**Jesus Cross Pendant Rosary Necklace**](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) — Same wood beads, longer cord, can be worn under a uniform shirt.
 
 ### A Note on Quality Control
 
@@ -142,15 +141,3 @@ Our paracord rosaries use real wood, real hand-carving, real 550 cord. They’re
 Check out the store for current stock. Or reach out directly for a custom quote. We’re happy to talk knots, bead sizes, or logo placement.  
 
 Just don’t ask us to make it with plastic beads. We’ll politely say no.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-

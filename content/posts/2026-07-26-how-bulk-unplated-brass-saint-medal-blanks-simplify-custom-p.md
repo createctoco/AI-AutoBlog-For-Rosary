@@ -40,7 +40,6 @@ The raw brass blank is your canvas. The plating you choose should align with bot
 
 - **Gold or yellow gold plate** – Traditional for high-grade rosary accessories and altar medals. It resists tarnish well but requires a proper base layer (often nickel or copper) to avoid discoloration. Confirm with your plater whether the blank’s brass composition is compatible with your intended gold plating process.
 - **Silver plate** – Common for saint medals given at First Communion or Confirmation. Silver plate can be bright or oxidized (antique silver). Note that silver tarnishes more quickly, especially in humid climates. A protective lacquer coating is recommended if the medals will be worn daily.
-- **Antique bronze or copper** – Favored for memorial or serendipity-style jewelry, often paired with [wooden rosary beads](/posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/). If you are matching these medals to a line of wooden rosaries, our relevant wooden rosaries use natural solid wood (not plastic or imitation wood) and hand-polished beads. You can view our selection of [Catholic rosaries](/categories/rosary/) with 8 mm or 10 mm beads on our Alibaba store: [8-10mm Wooded Rosary](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html). Pairing silver or bronze medals with natural wood beads creates a cohesive, reverent aesthetic for catechists and gift shops.
 
 Before committing to a plating finish, ask your plater for a small test run on one blank. Check adhesion, color consistency, and resistance to handling. We do not offer in-house plating services; you will need to coordinate with a third-party plater. We can supply the unplated blanks directly to them or ship to your facility.
 
@@ -48,11 +47,8 @@ Before committing to a plating finish, ask your plater for a small test run on o
 
 Many buyers of saint medal blanks also source rosaries, scapulars, and crucifixes for a complete line of devotional products. While this article focuses on medal blanks, it is worth noting that we carry related items that pair naturally with custom-plated medals.
 
-- **Custom crucifix pendants** – For rosaries or necklaces, we offer a [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) that can be ordered in bulk with matching finishes.
-- **Scapulars and liturgical items** – For [church supply orders](/posts/2026-06-05-bulk-church-supply-orders-save-on-religious-items-for-your-c/) that include both medals and scapulars, see our [Catholic Scapulars Worship Embroidery Liturgical Stole](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html). These are often given together with a saint medal during a parish mission or retreat.
-- **Rose-fragrance wooden rosaries** – A unique alt-country style, our [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) rosaries can be paired with a coordinating saint medal for personal devotion or gifts.
 
-If you plan to include a saint medal with a rosary, consider the cord attachment. Many cord rosaries use Peruvian knots or flat knots; verify the selected item’s construction before ordering. Our [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) and [8-10mm Prayer Beads](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html) are compatible with standard medal connectors. Ordering the medal blanks and the rosaries together from one source can simplify logistics and ensure finish harmony.
+If you plan to include a saint medal with a rosary, consider the cord attachment. Many cord rosaries use Peruvian knots or flat knots; verify the selected item’s construction before ordering. Ordering the medal blanks and the rosaries together from one source can simplify logistics and ensure finish harmony.
 
 ### Practical Next Step: Define Your Specs and Request a Quote
 
@@ -64,16 +60,4 @@ To proceed with a bulk order of unplated raw brass saint medal blanks for custom
 - Intended plating finish and whether you have a preferred plater
 - Any parish name or logo artwork (if ordering OEM)
 
-You can browse our existing saint medal offerings on our Alibaba store at [MECRT Alibaba Store](https://mecrt.en.alibaba.com/). Click on any medal product page to see packaging options, or contact us directly to discuss unplated blanks. We will confirm availability, bead sizes (6 mm, 8 mm, 10 mm, 12 mm as applicable), and MOQs specific to the item you choose. Your custom plating project begins with the right blank—start by confirming the details that matter for your liturgy, your budget, and your devotion.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-
+Click on any medal product page to see packaging options, or contact us directly to discuss unplated blanks. We will confirm availability, bead sizes (6 mm, 8 mm, 10 mm, 12 mm as applicable), and MOQs specific to the item you choose. Your custom plating project begins with the right blank—start by confirming the details that matter for your liturgy, your budget, and your devotion.

@@ -74,4 +74,3 @@ Decide first whether you're placing a stock order to test demand or a custom run
 ## Request a Wholesale Quote
 
 Interested in sourcing **Acrylic LED Catholic Candles: A Wholesale and Church Buying Guide** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/mecrt-catholic-candles-home-religious-acrylic-simulation-led-light-electronic-wax-hand-carved-plastic-for-christmas)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

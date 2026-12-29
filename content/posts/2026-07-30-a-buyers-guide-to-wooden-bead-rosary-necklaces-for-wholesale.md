@@ -54,4 +54,3 @@ Start with a 12-piece test order to judge the hand-knotting and wood finish in p
 ## Request a Wholesale Quote
 
 Interested in sourcing **A Buyer’s Guide to Wooden Bead Rosary Necklaces for Wholesale** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/mecrt-wooden-beaded-necklaces-religious-catholic-wood-bead-rosary-crucifix-cross-pendant-necklace-for-men-easter-baptism-gift)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

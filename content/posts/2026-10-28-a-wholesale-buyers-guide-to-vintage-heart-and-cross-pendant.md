@@ -66,4 +66,3 @@ Two numbers to remember: 12 pieces to test in stock, 1,200 for a custom run. If 
 ## Request a Wholesale Quote
 
 Interested in sourcing **A Wholesale Buyer’s Guide to Vintage Heart and Cross Pendant Earrings** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/wholesale-vintage-red-heart-zircon-pendant-earrings-gothic-cross-flame-thorn-copper-plated-zinc-alloy-jewelry)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

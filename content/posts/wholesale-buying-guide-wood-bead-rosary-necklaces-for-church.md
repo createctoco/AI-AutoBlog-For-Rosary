@@ -62,4 +62,3 @@ This rosary's value to a buyer isn't complexity — it's a natural wood construc
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Buying Guide: Wood Bead Rosary Necklaces for Church Supply** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/exquisite-catholic-rosary-necklace-jesus-cross-pendant-natural-wood-beads-for-easter-christian-prayer-religious-fashion-beaded)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

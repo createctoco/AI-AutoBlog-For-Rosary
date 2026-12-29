@@ -60,4 +60,3 @@ If you're sourcing holy water bottles for a church supply chain, this is a pract
 ## Request a Wholesale Quote
 
 Interested in sourcing **Buying Guide: Plastic Cross Holy Water Bottles for Baptism & Easter** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/religious-supplies-plastic-cross-easter-inner-plug-pe-holy-water-bottle-60ml-baptism-ceremony-supplies-polypropylene-crafts)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

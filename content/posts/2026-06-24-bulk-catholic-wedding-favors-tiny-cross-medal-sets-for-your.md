@@ -72,7 +72,7 @@ Let me be direct. A lot of "Catholic wedding favors" sold online are zinc alloy 
 
 Our crosses and medals are made from brass or stainless steel. Then we plate them properly. Gold tone, silver tone, antique brass — the finish lasts. We've had church buyers tell us they still see their wedding favors at family homes ten years later.
 
-Same goes for our wooden items. Our [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) rosaries use real solid wood — not the plastic imitation stuff you see on cheap imports. Each bead is hand-carved and polished. If you want something natural and fragrant for your favor table, that's a solid option.
+Same goes for our wooden items. Each bead is hand-carved and polished. If you want something natural and fragrant for your favor table, that's a solid option.
 
 ---
 
@@ -86,7 +86,7 @@ Here's how we keep it reasonable:
 - **For our in-stock items**, you can start at just 12 pieces. Buy more, pay less.
 - **Custom packaging** — We can print your church name, parish name, or the couple's names on the card. We can even do a small box.
 
-The [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) line works great for this. You get a cross and a saint medal in one piece. Simple. Elegant. Done.
+You get a cross and a saint medal in one piece. Simple. Elegant. Done.
 
 ---
 
@@ -111,7 +111,7 @@ Because a Catholic wedding isn't just a party. It's a sacrament. People want som
 
 We've seen couples order 200 favors and then come back for their kids' baptisms and first communions. That's the kind of relationship we build.
 
-If you're looking for a [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) to go with your favors, we can bundle them too. Many parishes do that — give out a rosary at the wedding, then a cross at the baptism.
+Many parishes do that — give out a rosary at the wedding, then a cross at the baptism.
 
 ---
 
@@ -138,7 +138,7 @@ If you're ordering wedding favors for the first time, here's what we've seen wor
 3. **Don't forget the prayer card.** Some parishes include a small prayer card with the favor. We can print those too.
 4. **Check the metal.** If you're going with gold tone, make sure it matches your other decorations. Silver tone is more neutral.
 
-Our [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) line has a nice range of finishes. You can match the cross to the rosary if you're doing a set.
+You can match the cross to the rosary if you're doing a set.
 
 ---
 
@@ -155,7 +155,7 @@ Parish gift shops buy them for:
 
 We've seen churches buy 500 tiny crosses and hand them out at Easter. Or give medals to everyone who joins the Rosary group.
 
-The [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html) we mentioned earlier? That's another popular choice for bulk orders. Same quality, different product.
+The Catholic Rosary Prayer Beads 8-10mm we mentioned earlier? That's another popular choice for bulk orders. Same quality, different product.
 
 ---
 
@@ -163,20 +163,8 @@ The [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail
 
 We're not a giant corporation. We're a factory that makes Catholic goods — rosaries, crosses, medals, scapulars. We've been doing it for years, and we're not going anywhere.
 
-If you need wedding favors that actually mean something, give us a look. Check out our [Alibaba store](https://mecrt.en.alibaba.com/). Send us a message. Tell us what you need.
+If you need wedding favors that actually mean something, give us a look. Send us a message. Tell us what you need.
 
 We'll get you a quote, a sample, and an honest answer about what works.
 
 Because at the end of the day, a wedding favor should be something people keep. Not throw away. And we make stuff people keep.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-

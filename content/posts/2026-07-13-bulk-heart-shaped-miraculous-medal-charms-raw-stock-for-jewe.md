@@ -42,7 +42,6 @@ Heart-shaped Miraculous Medal charms are often metal (brass, zinc alloy, or ster
 - **Finish durability:** If the charms will be handled frequently (daily prayer, rosary groups), a plated finish may wear over time. For higher durability, ask about solid metal options or protective coatings.
 - **Compatibility with wooden beads:** If you plan to pair the charm with wooden rosaries, note that relevant wooden rosaries use natural solid wood (not plastic or resin imitation wood) and are hand polished. The contrast between polished wood and a metal charm can be visually appealing for baptism or confirmation gifts.
 
-For a complete rosary set that includes a heart-shaped Miraculous Medal, you might consider this 8-10mm Catholic rosary option, which pairs well with a matching charm: [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html). Alternatively, for a crucifix-centric design, see this religious jewelry piece: [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601125578905.html).
 
 ### Practical Checks Before Placing a Bulk Order
 
@@ -53,7 +52,7 @@ To avoid costly mismatches, verify these details with your supplier:
 3. **Image quality:** Request a high-resolution photo or sample to check that the Virgin Mary image is centered, not distorted, and that the reverse “M” and heart symbols are clear.
 4. **Packaging:** For retail sales, consider whether the charms come in bulk bags or individual display cards. OEM orders allow custom packaging with your parish or store name.
 
-For a different devotional item that might complement a heart-shaped medal line, see this rose-fragrance wooden bead rosary: [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html). It uses natural wood and hand-polished beads, suitable for sacramental gifts.
+It uses natural wood and hand-polished beads, suitable for sacramental gifts.
 
 ### Matching the Charm to Sacramental Occasions
 
@@ -64,26 +63,12 @@ For a different devotional item that might complement a heart-shaped medal line,
 - **Memorials:** A silver heart medal can be added to a rosary for a funeral or remembrance event.
 - **Rosary groups:** Bulk orders of heart medals allow group leaders to distribute matching pieces for communal prayer.
 
-If you need a necklace-style rosary for daily wear, consider this design: [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html). It can be adapted with a heart-shaped medal as a centerpiece.
+It can be adapted with a heart-shaped medal as a centerpiece.
 
 ### Next Steps for Wholesale Buyers
 
 To proceed with sourcing bulk heart-shaped Miraculous Medal charms:
 
-- Visit the Alibaba store at [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/) to browse available styles and finishes.
-- For a complete rosary that incorporates a heart-shaped medal, review this option: [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html).
-- For liturgical items that may pair with your medal order, see this scapular design: [Catholic Scapulars Worship Embroidery Liturgical Stole](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html).
+- For a complete rosary that incorporates a heart-shaped medal, review this option: Catholic Rosary Prayer Beads 8-10mm.
 
 Contact the supplier directly to confirm charm dimensions, metal composition, and lead time for your desired quantity. Request a sample of the heart-shaped medal before placing a full OEM order to ensure it meets your parish or store’s devotional standards.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-

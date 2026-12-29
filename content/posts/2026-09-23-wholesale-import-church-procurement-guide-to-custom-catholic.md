@@ -78,4 +78,3 @@ Start with your configuration, not a price list. Send Mecrt your intended quanti
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale, Import & Church Procurement Guide to Custom Catholic Wooden Rosaries** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/catholic-rosary-necklace-wooden-beads-cross-jesus-crucifix-decade-paternoster-beads-custom-personalized-rosaries)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

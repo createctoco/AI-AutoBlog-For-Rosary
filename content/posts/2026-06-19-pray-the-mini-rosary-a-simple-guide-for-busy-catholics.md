@@ -52,9 +52,9 @@ It’s the bead size. Not the number of decades.
 
 A standard rosary has five decades. A mini rosary still has five decades — but the beads are smaller. Typically 6mm or 8mm. Some buyers ask for 4mm, but that’s rare. Too fiddly to handle, especially for older folks.
 
-Our [8mm wooden rosaries](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) are the sweet spot. Small enough to fit in a pocket or purse. Big enough to feel the beads between your fingers during prayer.
+Small enough to fit in a pocket or purse. Big enough to feel the beads between your fingers during prayer.
 
-The 10mm size? That’s for home use, or for people with bigger hands. 6mm is for the truly compact — we make those too, but they’re more for show than daily use. The [rose fragrance wooden bead rosary](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) is a 6mm option that sells well for gifts, but it’s not our workhorse.
+The 10mm size? That’s for home use, or for people with bigger hands. 6mm is for the truly compact — we make those too, but they’re more for show than daily use.
 
 Our workhorse is the 8mm. That’s what church gift shops order by the hundreds.
 
@@ -66,7 +66,7 @@ They should. We use natural solid wood — olive wood, rosewood, sometimes sanda
 
 Each bead is hand-carved and hand-polished. Not machine-pressed. Not stamped out in a mold. Our workers shape every bead by hand, one at a time. That’s why no two rosaries are exactly identical. Some buyers love that. Others want uniformity — and we can do that too, with careful sorting. But the handmade quality always shows.
 
-You can see it in the [Catholic rosary crucifix jewelry](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) we offer. The crucifix itself is hand-finished. The beads on that piece are our standard 8mm — perfect for everyday wear.
+The crucifix itself is hand-finished. The beads on that piece are our standard 8mm — perfect for everyday wear.
 
 ### Why Church Buyers Love Mini Rosaries
 
@@ -76,7 +76,7 @@ Parish gift shops. Religious goods stores. Diocesan supply centers. They all wan
 
 Mini rosaries check every box.
 
-They’re affordable. They’re portable. They make great gifts for baptisms, first communions, confirmations — even funerals. We get a lot of orders for funeral rosaries. Small enough to put in a casket or give to mourners. The [rosary necklace with cross pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) is a popular choice for that. It’s compact, elegant, and works as both a necklace and a prayer tool.
+They’re affordable. They’re portable. They make great gifts for baptisms, first communions, confirmations — even funerals. We get a lot of orders for funeral rosaries. Small enough to put in a casket or give to mourners. It’s compact, elegant, and works as both a necklace and a prayer tool.
 
 And here’s the thing: people lose them. They drop them in church parking lots. They leave them in pews. They wear them out. So repeat orders are common. Once a church shop starts carrying your mini rosaries, they keep coming back.
 
@@ -88,7 +88,7 @@ Logo customization? Yes. We can put your church name, parish name, or any text o
 
 We’ve done custom tags for churches in the Philippines, Ireland, the US, Italy. Each one asks for something slightly different. Some want the saint name on the tag. Others want the church logo. We handle it.
 
-The [Catholic scapulars](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) we produce also sell well alongside the mini rosaries. Same customer base. Same need for quality religious goods.
+Same customer base. Same need for quality religious goods.
 
 ### A Word on Pricing
 
@@ -96,13 +96,13 @@ Mini rosaries are cheaper than full-size ones. That’s obvious. But the profit 
 
 We’ve seen importers buy 5000 pieces at a time. They sell them for $5-$8 retail. The margins are solid. Especially with the handmade quality — customers can tell the difference.
 
-And yes, we ship worldwide. Our [Alibaba store](https://mecrt.en.alibaba.com/) has all the details. You can browse our catalog, check prices, and message us directly. We respond fast.
+And yes, we ship worldwide. You can browse our catalog, check prices, and message us directly. We respond fast.
 
 ### One More Thing
 
 Mini rosaries aren’t just for Catholics. We’ve had Anglican churches order them. Lutheran. Even some Orthodox buyers. The cross style might differ, but the format works across traditions.
 
-We keep a few different crucifix styles in stock. The [Catholic rosary crucifix jewelry](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) line has a classic corpus. Other options have a simple cross. Depends on what your customers want.
+We keep a few different crucifix styles in stock. Other options have a simple cross. Depends on what your customers want.
 
 ### So Here’s the Bottom Line
 
@@ -110,18 +110,6 @@ Mini rosaries are a steady seller. They’re practical, affordable, and deeply m
 
 We’ve been making them for years. We know the wood, the knots, the sizes. We know what sells and what doesn’t. And we’re happy to help you figure out what works for your market.
 
-Check out our [8mm and 10mm rosary options](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html) on Alibaba. Or just reach out. We’ll walk you through the process.
+Or just reach out. We’ll walk you through the process.
 
 Small beads, big demand. That’s the mini rosary business.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-

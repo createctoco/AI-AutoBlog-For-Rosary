@@ -44,7 +44,7 @@ We’ve been making rosaries for a long time. I mean, a really long time — our
 
 You know the scenario. A family loses a loved one. The funeral director or the church coordinator calls you up, asking for something simple, respectful, and affordable. They want a small rosary that fits in a pocket, maybe in a little pouch or a card. They need 200, 500, sometimes 2000 pieces. And they need it fast — because funerals don’t wait for production schedules.
 
-Let me tell you about a shipment we did last year for a Catholic parish in Chicago. The pastor emailed me on a Tuesday. He needed 1200 mini rosaries for a funeral Mass happening in 10 days. We don’t normally rush that fast, but we made it work. We used our [8-10mm wood bead rosary](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) as the base, added a custom card with the deceased’s name and a Bible verse, and wrapped each one in a small organza bag. The shipping took 4 days via DHL. They arrived on Friday. The pastor sent me a photo of the pews filled with little white pouches. That’s the kind of thing that makes this job worth it.
+Let me tell you about a shipment we did last year for a Catholic parish in Chicago. The pastor emailed me on a Tuesday. He needed 1200 mini rosaries for a funeral Mass happening in 10 days. We don’t normally rush that fast, but we made it work. The shipping took 4 days via DHL. They arrived on Friday. The pastor sent me a photo of the pews filled with little white pouches. That’s the kind of thing that makes this job worth it.
 
 ## Why Mini Rosaries for Funerals?
 
@@ -52,7 +52,7 @@ Look, full-size rosaries are great. They’re beautiful, they have weight, they 
 
 Mini rosaries fit that bill perfectly. They’re usually 4 to 6 inches long, with beads around 6mm to 8mm. They don’t have the full 50 beads — sometimes just a decade, sometimes a smaller version of the full set. And the packaging? That’s where you can get creative. We’ve done everything from simple clear bags to custom-printed white cards with a cross and a prayer.
 
-One of our best-sellers for this category is the [Rose Fragrance Wooden Bead 6mm Holy Rosary](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html). It smells like rosewood, which sounds weird but actually works perfectly for a memorial. People remember the scent. They’ll keep it in their car or their drawer for years.
+It smells like rosewood, which sounds weird but actually works perfectly for a memorial. People remember the scent. They’ll keep it in their car or their drawer for years.
 
 ## The Packaging Matters More Than You Think
 
@@ -70,7 +70,6 @@ Here’s a list of what we can do — and I mean actually do, not just say we ca
 
 - **Bead material**: wood, glass, crystal, acrylic, olive wood from Jerusalem
 - **Size**: 6mm to 10mm beads, full rosary or mini decade
-- **Cross/crucifix**: metal, wood, or plastic. We have a [Saint Benedict crucifix](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) that’s popular for funeral sets.
 - **Packaging options**: organza bags, velvet pouches, cardstock with ribbon, clear plastic tubes, custom-printed boxes
 - **Color**: white is the standard for funerals, but we’ve done black, navy, silver, and even rose gold for special requests
 - **Printing**: we can print the name of the deceased, a Bible verse, a church logo, or a prayer on the card or the bag
@@ -83,17 +82,17 @@ I’m not going to pretend we’re the cheapest factory in China. We’re not. T
 
 We charge a bit more — usually between $0.30 and $1.50 per piece, depending on the material and packaging. For funeral favors, most clients spend around $0.50 to $0.80 per unit. That includes the rosary, a card, and a bag. If you order 1000 pieces, we can do $0.45.
 
-Is that worth it? I think so. We’ve been doing this for 20 years. Our [Alibaba store](https://mecrt.en.alibaba.com/) has over 500 reviews. Most of them are 5-star. We ship within 7 days for stock items, 15 days for custom orders.
+Is that worth it? I think so. We’ve been doing this for 20 years. Most of them are 5-star. We ship within 7 days for stock items, 15 days for custom orders.
 
 ## Don’t Forget the Scapulars
 
-This is a little off-topic, but I’m putting it here because it’s related. Sometimes churches order funeral favors that include a rosary *and* a scapular. We make [Catholic scapulars with embroidery](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) — brown wool, with a small image of the Sacred Heart. They’re not expensive. We can pack them together with the mini rosary in one bag.
+This is a little off-topic, but I’m putting it here because it’s related. Sometimes churches order funeral favors that include a rosary *and* a scapular. They’re not expensive. We can pack them together with the mini rosary in one bag.
 
 If that’s something you’re considering, just tell us. We’ll figure out the packaging and the pricing.
 
 ## How to Order
 
-It’s simple. Go to our Alibaba page. Browse the products. Find something you like. Click “Contact Supplier.” Tell us how many you need, what color, what packaging, and by when.
+It’s simple. Browse the products. Find something you like. Click “Contact Supplier.” Tell us how many you need, what color, what packaging, and by when.
 
 Or, if you want something completely custom, just send us a photo or a sketch. We can match any design within reason. We’ve done it for dioceses, monasteries, and even a Vatican-affiliated gift shop.
 
@@ -108,15 +107,3 @@ We take it seriously. And we’d love to help with your next order.
 If you’re a wholesale buyer, a church procurement officer, or a funeral home coordinator, reach out. We’ll make sure your order is right, on time, and respectful.
 
 Because that’s what matters. Not the beads. Not the packaging. The people.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-

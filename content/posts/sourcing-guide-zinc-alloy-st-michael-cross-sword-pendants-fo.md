@@ -64,4 +64,3 @@ Send Mecrt your target quantity, packaging preference, and destination market th
 ## Request a Wholesale Quote
 
 Interested in sourcing **Sourcing Guide: Zinc Alloy St. Michael Cross Sword Pendants for Wholesale** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/mecrt-catholic-jewelry-zinc-alloy-saint-michael-pendant-cross-sword-pendant-archangel-michael-christian-religious)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

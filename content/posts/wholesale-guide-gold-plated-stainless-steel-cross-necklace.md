@@ -64,4 +64,3 @@ Treat the first order as a test: request a sample, confirm the finish card and s
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Guide: Gold Plated Stainless Steel Cross Necklace** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/mecrt-gold-plated-religious-stainless-steel-cross-necklace-for-men-and-women-lords-prayer-pendant-4-colors-gift)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

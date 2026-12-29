@@ -72,4 +72,3 @@ Treat this rosary as a low-risk entry point rather than a program-defining order
 ## Request a Wholesale Quote
 
 Interested in sourcing **B2B Buying Guide: Blue Virgin Mary Silver Rosary, 8mm Crystal Beads** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/blue-virgin-mary-rosary-silver-8mm-crystal-beads-protection-necklace-miraculous-centerpiece-catholic-rosaries)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

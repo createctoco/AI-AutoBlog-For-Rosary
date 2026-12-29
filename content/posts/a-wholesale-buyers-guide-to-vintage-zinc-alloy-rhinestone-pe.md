@@ -61,4 +61,3 @@ Treat this necklace as a low-risk test SKU: a 12-piece in-stock order tells you 
 ## Request a Wholesale Quote
 
 Interested in sourcing **A Wholesale Buyer’s Guide to Vintage Zinc Alloy Rhinestone Pendant Charms** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/wholesale-zinc-alloy-rhinestone-pendant-charm-necklace-diy-jewelry-accessories-vintage)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

@@ -66,4 +66,3 @@ Before you decide, get the specs and a sample in hand — plating quality is the
 ## Request a Wholesale Quote
 
 Interested in sourcing **Cross Pendant Necklaces: A Buying Guide for Wholesale, Import and Church Buyers** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/wholesale-zinc-alloy-cross-pendant-necklace-punk-18k-plated-diy-jewelry-accessories-unisex)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

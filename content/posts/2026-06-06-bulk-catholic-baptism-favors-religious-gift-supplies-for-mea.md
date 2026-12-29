@@ -58,7 +58,7 @@ Our approach is different. We test every batch before it ships. Not just random 
 
 ### A Specific Example: The White Pearl Rosary We Sell Like Crazy
 
-Let me show you something. This [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) — it’s our bestseller for baptism favors. Why? Two reasons.
+Let me show you something. Why? Two reasons.
 
 First, the material. These are faux pearl beads with a silver-toned crucifix. They look elegant without being flashy. Perfect for a baptism ceremony where you want something holy but not gaudy. Second, the price. In bulk (say, 200+ units), we can get you under $2 per piece. That’s competitive for a quality rosary.
 
@@ -70,11 +70,11 @@ Here’s a mistake I see a lot of buyers make: they assume one-size-fits-all wor
 
 We’ve done orders where the church wanted a specific Bible verse printed on the packaging. We’ve done orders where they wanted the crucifix to have a matte finish instead of shiny. We even had a client ask for a tiny “2024 Baptism” engraving on the back of the cross. We made it happen.
 
-The point is — if you’re a wholesale buyer or importer, don’t settle for a catalog that only offers two options. You want a supplier who can adapt. We can. Check out this [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) — it’s a pendant-style rosary that’s super popular for baptism gifts. We can modify the chain length, change the medal, or add a custom engraving. Just tell us what you need.
+The point is — if you’re a wholesale buyer or importer, don’t settle for a catalog that only offers two options. You want a supplier who can adapt. We can. We can modify the chain length, change the medal, or add a custom engraving. Just tell us what you need.
 
 ### A Quick Story About a Last-Minute Order
 
-We had a client from a church in New York call us on a Tuesday. They needed 150 baptism favors by Friday. Their usual supplier fell through. We had the stock ready in our warehouse — these [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) rosaries. They’re wooden, scented, and lightweight. Perfect for kids. We packaged them, labeled them, and shipped them overnight. Client got them Thursday morning. Service like that isn’t common, but we do it when we can.
+We had a client from a church in New York call us on a Tuesday. They needed 150 baptism favors by Friday. Their usual supplier fell through. They’re wooden, scented, and lightweight. Perfect for kids. We packaged them, labeled them, and shipped them overnight. Client got them Thursday morning. Service like that isn’t common, but we do it when we can.
 
 ## The Pricing Reality for Bulk Baptism Favors
 
@@ -82,15 +82,15 @@ Let’s talk numbers. A lot of buyers come in expecting $0.50 per rosary. That�
 
 For example, if you order 500 rosaries and 500 scapulars together, we can give you a volume discount. We’ve done that for several parish groups. They get a consistent look across all their baptism supplies, and they save 10-15% compared to ordering separately.
 
-If you’re looking for something more premium, this [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) is a step up. It’s a necklace-style rosary with a detailed crucifix. Great for adult baptisms or [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/). We’ve sold these to churches in Canada and the UK. The feedback is always the same — “feels substantial, not cheap.”
+It’s a necklace-style rosary with a detailed crucifix. Great for adult baptisms or [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/). We’ve sold these to churches in Canada and the UK. The feedback is always the same — “feels substantial, not cheap.”
 
 ### One More Thing About Scapulars
 
-I know this post is about baptism favors, but I have to mention scapulars. They’re often part of the same order. We make [Catholic Scapulars Worship Embroidery Liturgical Stole](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) — these are embroidered, high-quality pieces. Some churches give them alongside the rosary during baptism. It’s a nice combo. We’ve done bulk orders where the scapulars and rosaries were packaged together in a single box. Saves on shipping, looks professional.
+I know this post is about baptism favors, but I have to mention scapulars. They’re often part of the same order. Some churches give them alongside the rosary during baptism. It’s a nice combo. We’ve done bulk orders where the scapulars and rosaries were packaged together in a single box. Saves on shipping, looks professional.
 
 ## How to Order Without the Headaches
 
-So how do you actually get started? Simple. Visit our [Alibaba store](https://mecrt.en.alibaba.com/). You’ll see our full catalog. Send us a message with your quantity, preferred material, and any custom requests. We’ll get back to you within 24 hours, usually sooner.
+So how do you actually get started? Simple. You’ll see our full catalog. Send us a message with your quantity, preferred material, and any custom requests. We’ll get back to you within 24 hours, usually sooner.
 
 Don’t worry if you’re not sure about the design. We’ll send you samples first. We’ve sent samples to buyers in 20+ countries. The shipping is on us for orders over $500. And if you’re a first-time buyer, we’ll walk you through the whole process — from payment terms to shipping options.
 
@@ -101,15 +101,3 @@ Look, I know there’s a lot of noise in the religious goods market. Everyone cl
 If you’re planning a baptism event for your church or parish, or if you’re an importer looking for a reliable supplier, give us a shot. We’ve been doing this long enough to know what works. And we’re not going anywhere.
 
 Now go ahead and browse our store. Or send us a message. We’ll take it from there.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-

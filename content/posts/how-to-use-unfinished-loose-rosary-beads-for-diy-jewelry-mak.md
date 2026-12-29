@@ -28,7 +28,7 @@ Common rosary bead sizes are 6 mm, 8 mm, 10 mm, and 12 mm, and availability vari
 
 Smaller beads generally suit compact rosaries, children’s gifts, and designs where the strand should sit close to the body. Larger beads give the finished piece more visual and physical presence, which can matter for memorial pieces, presentation gifts, and rosaries intended for group use where the beads are handled frequently. Between those poles, 8 mm and 10 mm cover a wide range of everyday devotional use. None of this is an absolute rule — the crucifix, centerpiece, and overall strand length all affect how the bead size reads in the finished piece, so evaluate the combination rather than the bead alone.
 
-Material deserves the same attention. Natural solid wood gives a warm, tactile surface and a weight that feels different from molded plastic, and hand polishing produces an even feel across the strand. For buyers assembling kits for baptism, First Communion, Confirmation, weddings, memorials, daily prayer, or rosary groups, that tactile quality is often the reason a wooden rosary is chosen over a synthetic alternative. You can review a representative wooden bead option here: [Catholic Rosary Prayer Beads 8–10 mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html).
+Material deserves the same attention. Natural solid wood gives a warm, tactile surface and a weight that feels different from molded plastic, and hand polishing produces an even feel across the strand. For buyers assembling kits for baptism, First Communion, Confirmation, weddings, memorials, daily prayer, or rosary groups, that tactile quality is often the reason a wooden rosary is chosen over a synthetic alternative.
 
 ## Decide how the beads will be strung, and buy fittings to match
 
@@ -36,7 +36,7 @@ Stringing method is the most common source of mismatch in DIY rosary projects, b
 
 For cord rosaries, Peruvian knots and flat knots are available for relevant cord rosaries. Confirm the selected item before ordering, since not every cord-style listing is set up for both. The knot style affects the spacing between beads and the visual character of the strand, so decide it before you finalize the bead order rather than after.
 
-If you are assembling with eye pins, chain, or jump rings instead of cord, the bead hole must accommodate your wire gauge without cracking the wood, and the centerpiece and crucifix need compatible attachment points. Treat crucifixes, centers, and connectors as separate line items and confirm their sizes against your bead selection. A representative crucifix and pendant listing is available here: [Catholic Rosary Crucifix and Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html). For buyers assembling complete kits, ordering beads and fittings from the same supplier reduces the risk of a dimensional mismatch that only shows up on the assembly bench.
+If you are assembling with eye pins, chain, or jump rings instead of cord, the bead hole must accommodate your wire gauge without cracking the wood, and the centerpiece and crucifix need compatible attachment points. Treat crucifixes, centers, and connectors as separate line items and confirm their sizes against your bead selection. For buyers assembling complete kits, ordering beads and fittings from the same supplier reduces the risk of a dimensional mismatch that only shows up on the assembly bench.
 
 ## Set quantity, branding, and the confirmation points that protect the order
 
@@ -48,16 +48,4 @@ Before confirming a bulk order, ask for the specification in writing: bead size,
 
 ## Your next step
 
-Build a short specification sheet — bead size, quantity, stringing method, fitting requirements, and whether you need logo or parish-name customization — and send it to us through our Alibaba store at [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/). Include the product links you are evaluating so we can confirm availability, current specifications, and the correct minimum order tier for each item. Reviewing a sample against your assembly method before committing to a larger run remains the most reliable way to catch a dimensional or finish mismatch.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-
+Include the product links you are evaluating so we can confirm availability, current specifications, and the correct minimum order tier for each item. Reviewing a sample against your assembly method before committing to a larger run remains the most reliable way to catch a dimensional or finish mismatch.

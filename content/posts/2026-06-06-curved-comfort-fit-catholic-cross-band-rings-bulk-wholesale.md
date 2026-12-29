@@ -59,7 +59,7 @@ I know, I know — you came here for rings, not a metallurgy lesson. But hear me
 
 We also do gold plating (18k or 24k) if your customers want something fancier. Just be aware: plated rings need more care. They’re not indestructible. If you’re selling to a church that buys in bulk for [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/), I’d recommend sticking with the steel. It’s more practical, and the cross band design still looks sharp.
 
-One more thing — we recently added a rose-gold PVD option. Don’t ask me why. It just sells. Maybe because it matches the rosary beads we produce. Speaking of which, check out our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) if you’re looking for matching sets. Some of our wholesale clients pair the rings with a [rosary necklace](/categories/rosary/) for a complete gift package. Works well for baptisms and confirmations.
+One more thing — we recently added a rose-gold PVD option. Don’t ask me why. It just sells. Maybe because it matches the rosary beads we produce. Some of our wholesale clients pair the rings with a [rosary necklace](/categories/rosary/) for a complete gift package. Works well for baptisms and confirmations.
 
 ---
 
@@ -71,9 +71,9 @@ First, we don’t do drop shipping. Sorry — that’s just not our business mod
 
 Second, we’re flexible on packaging. Some churches want simple poly bags with a card. Others want velvet pouches or gift boxes. We’ve done both. Just tell us your budget. And if you need a specific engraving on the inside — like a Bible verse or a saint’s name — we can do that too, as long as the text isn’t too long.
 
-Third, we ship worldwide. Our Alibaba store ([https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/)) has all our current catalog. You can browse the ring options there, but I’ll give you a direct link to one of our bestsellers: the [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html). It’s a pendant, not a ring, but it uses the same cross design. Customers love the consistency.
+Third, we ship worldwide. It’s a pendant, not a ring, but it uses the same cross design. Customers love the consistency.
 
-Oh, and one more thing — we offer samples. If you’re not sure about the comfort fit, order a single ring sample first. It’ll cost you shipping only. We’ll even throw in a couple of our [wooden rosary beads](/posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/) for free. Try the [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) — they smell amazing and are a hit with older parishioners.
+Oh, and one more thing — we offer samples. If you’re not sure about the comfort fit, order a single ring sample first. It’ll cost you shipping only. We’ll even throw in a couple of our [wooden rosary beads](/posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/) for free.
 
 ---
 
@@ -85,7 +85,7 @@ We had a client from a diocese in Texas order 2,000 rings for their annual men�
 
 Another client in Ireland ordered our rings for a group of altar servers. Kids are rough on jewelry, but the stainless steel held up. No scratches, no discoloration. The curved design meant the rings didn’t catch on their vestments during Mass. Small detail, big difference.
 
-If you’re considering adding rings to your product line, I’d say start with a small batch. 100 to 500 pieces is a safe test. We can do mixed sizes in one order — just tell us how many of each size you need. And if you want to match the rings with scapulars or stoles, we have those too. Check out our [Catholic Scapulars Worship Embroidery Liturgical Stole](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html). Some churches order the whole package: rings, scapulars, and rosaries. Makes for a neat bundle.
+If you’re considering adding rings to your product line, I’d say start with a small batch. 100 to 500 pieces is a safe test. We can do mixed sizes in one order — just tell us how many of each size you need. And if you want to match the rings with scapulars or stoles, we have those too. Some churches order the whole package: rings, scapulars, and rosaries. Makes for a neat bundle.
 
 ---
 
@@ -93,18 +93,6 @@ If you’re considering adding rings to your product line, I’d say start with 
 
 I’m not going to pretend our factory is perfect. We’ve had delays. We’ve messed up a few orders. But we always fix it. That’s the difference between a factory that cares and one that just churns out product.
 
-If you’re looking for a curved design comfort fit Catholic cross band ring in bulk wholesale, reach out to us through our Alibaba store. Send us a message. Tell us what you need. We’ll send you a quote within 24 hours, usually faster. And if you’re near a trade show where we’re exhibiting, stop by and try the rings yourself. You’ll feel the difference.
+Send us a message. Tell us what you need. We’ll send you a quote within 24 hours, usually faster. And if you’re near a trade show where we’re exhibiting, stop by and try the rings yourself. You’ll feel the difference.
 
 Because at the end of the day, a ring is more than just metal. It’s a reminder of faith. It deserves to be comfortable.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-

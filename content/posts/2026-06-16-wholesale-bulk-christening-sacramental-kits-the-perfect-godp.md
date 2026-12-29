@@ -52,7 +52,7 @@ Let’s talk about what goes into a good christening sacramental kit — and wha
 
 Here’s the thing: a lot of cheap rosaries on the market are made from resin or painted plastic. They look okay in a photo but feel cheap in the hand. For a baptism or a First Communion gift, that’s not what you want.
 
-Our [8mm and 10mm wooden rosaries](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) use natural solid wood. Each bead is hand-carved and polished — not machine-stamped. You can feel the grain, the weight, the texture. It’s something people notice.
+Each bead is hand-carved and polished — not machine-stamped. You can feel the grain, the weight, the texture. It’s something people notice.
 
 Honestly, the 8mm size is our best seller for christening kits. 10mm is a close second, especially for adults who want something more substantial. 6mm? Too small for little hands. 12mm? That’s more for a wall rosary or a very large set.
 
@@ -69,7 +69,7 @@ Usually, a baptism or First Communion kit includes:
 
 We can supply all of that. Or just the rosary — up to you.
 
-For example, this [Catholic rosary crucifix pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) is often paired with our wooden beads for a complete set. It’s not flashy — just a clean, traditional design. That’s what most churches prefer.
+It’s not flashy — just a clean, traditional design. That’s what most churches prefer.
 
 Some buyers want a matching white or cream-colored rosary for a baptism. Others want a simple brown wood with a silver-toned crucifix. We can do both.
 
@@ -97,17 +97,17 @@ If you’re ordering for a child’s baptism, consider the **6mm or 8mm beads**.
 
 For an adult godparent gift, 10mm is more common. It feels substantial. It doesn’t get lost in a pocket.
 
-We’ve also got a [rose fragrance wooden bead rosary](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) that some churches use for baptism gifts — the scent is subtle, not overpowering. It’s a nice touch for a special occasion.
+It’s a nice touch for a special occasion.
 
 ### What About Scapulars and Other Items?
 
-Some sacramental kits include a scapular or a prayer cloth. We make those too. Check out our [Catholic scapulars and liturgical stoles](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) — they’re hand-embroidered, not screen-printed. Parishes often order them for confirmation classes or retreats.
+Some sacramental kits include a scapular or a prayer cloth. We make those too. Parishes often order them for confirmation classes or retreats.
 
 You can mix and match. A rosary + a scapular + a prayer card = a complete kit. We’ll package it however you want.
 
 ### How to Order
 
-Our Alibaba store is [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/). You can browse the catalog, check pricing, and send us a message directly.
+You can browse the catalog, check pricing, and send us a message directly.
 
 For larger orders, we recommend contacting us first — we can adjust the pricing based on quantity and customization. For smaller orders, the listed prices are already competitive.
 
@@ -119,18 +119,5 @@ Look, we’re not here to sell you something you don’t need. If you’re buyin
 
 Real wood. Hand-carved. Catholic. That’s our promise.
 
-Check out our [8mm and 10mm rosary selection](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) or our [crucifix pendant line](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html). Or just send us a message on Alibaba with your requirements.
 
 We’ll get back to you — usually within the same day.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-

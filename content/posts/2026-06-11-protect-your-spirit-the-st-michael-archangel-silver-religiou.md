@@ -99,23 +99,23 @@ Just so you know we’re not making this up:
 - A Catholic military chaplain bought 600 pieces for deployment blessings.  
 - A parish gift shop in Texas reorders every quarter — the 8mm wood bead version with St. Michael pendant is their #1 seller.  
 
-We’re not a drop-shipper. We’re the factory. You can visit our Alibaba store at [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/) and see our full catalog.
+We’re not a drop-shipper. We’re the factory.
 
 ### How to Choose the Right St. Michael Necklace for Your Customers
 
 Not all buyers want the same thing. Here’s what we’ve learned:
 
 **For church gift shops:**  
-Go with the 8mm wood bead [rosary necklace](/categories/rosary/) with a St. Michael centerpiece. It’s unisex, affordable, and sells fast. Check this one: [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
+Go with the 8mm wood bead [rosary necklace](/categories/rosary/) with a St. Michael centerpiece. It’s unisex, affordable, and sells fast.
 
 **For confirmation or first communion:**  
-Parents usually want something that looks a little fancier. A St. Michael crucifix pendant on a cord or chain works well. This one gets ordered a lot: [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
+Parents usually want something that looks a little fancier. A St. Michael crucifix pendant on a cord or chain works well.
 
 **For everyday prayer:**  
-A full rosary necklace with St. Michael medal attached. Practical. People actually pray with these. Here’s a popular option: [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
+A full rosary necklace with St. Michael medal attached. Practical. People actually pray with these.
 
 **For women who prefer smaller beads:**  
-6mm wood bead rosaries exist. They’re dainty. Some women love them. But honestly? 8mm outsells 6mm by a mile. Still, we keep them in stock for those who ask: [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
+6mm wood bead rosaries exist. They’re dainty. Some women love them. But honestly? 8mm outsells 6mm by a mile.
 
 ### A Word on Pricing and Minimums
 
@@ -143,27 +143,10 @@ We’re not the cheapest. But we’re the ones churches come back to.
 
 If you’re sourcing for a Catholic institution, you don’t need a middleman. You need a factory that understands Catholic devotion and delivers consistent quality.
 
-Visit our store: [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/)
+Visit our store: 
 
 Or check out these specific products:
 
-- [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)  
-- [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)  
-- [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)  
-- [Catholic Rosary Prayer Beads 8-10mm (alternate style)](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)  
-- [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)  
-- [Catholic Scapulars Worship Embroidery Liturgical Stole](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
+- Catholic Rosary Prayer Beads 8-10mm (alternate style)  
 
 We ship worldwide. We answer emails within 24 hours. And we actually know what a St. Michael chaplet is — because we pray it too.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-

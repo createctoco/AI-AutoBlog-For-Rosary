@@ -74,4 +74,3 @@ Send an inquiry through mecrt.com with your target quantity, preferred color and
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Buying Guide: Luminous Plastic Cross Ornaments for Church Buyers** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/mecrt-plastic-fluorescent-cross-ornaments-household-handicraft-luminous-jesus-catholic-christianity-gift)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

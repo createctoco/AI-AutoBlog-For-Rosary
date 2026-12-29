@@ -64,4 +64,3 @@ The smartest way to approach this product is as a low-cost experiment with a cle
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Natural Stone Cross Pendants: A Retail and Church Buyer's Guide** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/wholesale-natural-stone-cross-pendant-no-hole-charm-diy-jewelry-accessories-unisex)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

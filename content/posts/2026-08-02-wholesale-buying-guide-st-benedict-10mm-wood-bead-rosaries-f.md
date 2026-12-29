@@ -62,4 +62,3 @@ The St Benedict Medal Religious Rosary is a dependable, well-constructed product
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Buying Guide: St. Benedict 10mm Wood Bead Rosaries for Churches** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/st-benedict-medal-religious-rosary-10mm-wood-beads-cross-necklace-catholic-rosaries)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

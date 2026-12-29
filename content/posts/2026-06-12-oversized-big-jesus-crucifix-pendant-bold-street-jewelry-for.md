@@ -70,7 +70,7 @@ Here's a setup we've been getting a lot of requests for. A large crucifix pendan
 
 Not a rosary for praying the decades. A rosary worn as a necklace — with the big Jesus piece as the center.
 
-We make a specific product for this. Our [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) is exactly that. It's a full rosary loop with a large crucifix attached. You can wear it long, or double it up.
+We make a specific product for this. It's a full rosary loop with a large crucifix attached. You can wear it long, or double it up.
 
 The beads on this piece? 8mm solid wood. Real wood. Not that plastic imitation stuff that feels like toys. Each bead is hand-polished. You can feel the grain when you hold it.
 
@@ -90,7 +90,7 @@ But here's the trick. When you pair an 8mm or 10mm rosary with an oversized cruc
 
 If you're buying wholesale for your store or ministry, consider offering a bundle. The crucifix on its own, and a rosary with the same-sized crucifix. Let customers decide.
 
-Check our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) listing. We have different wood options. Olive wood, rosewood, sandalwood. Each one carries a slightly different color and scent.
+We have different wood options. Olive wood, rosewood, sandalwood. Each one carries a slightly different color and scent.
 
 ### Customization: Your Name, Your Parish, Your Logo
 
@@ -117,13 +117,13 @@ Church supply stores are the obvious one. They buy for Easter, Christmas, confir
 - **Youth ministries** — they buy the wooden rosary with crucifix combos for retreats. Kids love the natural material.
 - **Funeral homes** — families ask for crucifixes to place on caskets. They want something dignified, not cheap.
 
-If you're in procurement for any of these groups, talk to us directly on our [Alibaba store](https://mecrt.en.alibaba.com/). We ship worldwide. Lead times are reasonable.
+We ship worldwide. Lead times are reasonable.
 
 ### What About the Crucifix on Its Own?
 
 We also sell crucifixes without the rosary. Just the pendant and a chain or cord.
 
-Our [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) line includes standalone pieces. These come with a stainless steel chain or a black cord. The crucifix itself is around 2.5 inches tall. That's the "big" look without being obnoxious.
+These come with a stainless steel chain or a black cord. The crucifix itself is around 2.5 inches tall. That's the "big" look without being obnoxious.
 
 Some men wear this as their daily cross. Simple. No beads. Just Christ.
 
@@ -145,18 +145,6 @@ The market for oversized religious jewelry isn't going anywhere. If anything, it
 
 We've been making these pieces for over a decade. We know what sells and what doesn't. The big Jesus crucifix pendant? It sells.
 
-Check out our [Alibaba page](https://mecrt.en.alibaba.com/) for the full catalog. The listings I linked above are our most popular starting points. If you need something specific — a different wood, a different knot, a custom engraving — just message us. We'll figure it out.
+The listings I linked above are our most popular starting points. If you need something specific — a different wood, a different knot, a custom engraving — just message us. We'll figure it out.
 
 We're a factory. We make things. That's what we do.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-

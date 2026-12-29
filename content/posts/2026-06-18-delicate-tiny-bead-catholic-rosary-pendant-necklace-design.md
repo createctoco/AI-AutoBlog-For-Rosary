@@ -50,7 +50,7 @@ Not the chunky, heavy kind you’d hang on a wall. We’re talking 6mm beads, so
 
 Why? Because people want a rosary that’s discreet. Something they can keep on them all day without it clanking around.  
 
-Our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) line covers the standard sizes. But the 6mm version? That’s a different animal entirely.  
+But the 6mm version? That’s a different animal entirely.
 
 ---
 
@@ -80,7 +80,7 @@ So for delicate pendant rosaries, we recommend flat knots. Tighter. Lower profil
 
 We can do either. It depends on what the client wants. Some prefer the look of Peruvian knots even on small beads. Others want maximum flexibility. We’ve done both for different church groups.  
 
-Our [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) line shows the variety we offer in pendant styles. The tiny bead version pairs especially well with smaller crucifixes — nothing gaudy, just a plain silver or wooden cross.  
+The tiny bead version pairs especially well with smaller crucifixes — nothing gaudy, just a plain silver or wooden cross.
 
 ---
 
@@ -102,7 +102,6 @@ For OEM orders with custom branding — church name, parish logo, whatever — o
 
 ### The “Rose Fragrance” Detail That Keeps Coming Up
 
-One of our more unusual sellers is the [Rose Fragrance Wooden Bead 6mm Holy Rosary](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html).  
 
 It’s a 6mm wooden rosary infused with rose scent. Not overpowering. Just a faint smell when you handle the beads.  
 
@@ -134,24 +133,11 @@ We don’t pretend to be the biggest rosary factory out there. But we’ve been 
 
 Tiny bead rosaries were a niche when we started making them. Now they’re a steady part of our catalog. Not the biggest seller, but a consistent one.  
 
-If you want to see what we’re talking about, check our [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) — that’s a good example of the pendant style that works with small beads.  
 
-Or browse our [Alibaba store](https://mecrt.en.alibaba.com/) directly. We list everything there, including the 6mm options.  
+We list everything there, including the 6mm options.
 
 We do Catholic and Christian items only. No Buddhist malas, no Islamic tasbih. That’s not our lane.  
 
 So if you’re a church buyer, a gift shop owner, or an importer looking for a reliable supply of delicate rosary pendants — reach out. We’ll quote you honestly and ship on time.  
 
 That’s the whole point, isn’t it?
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-

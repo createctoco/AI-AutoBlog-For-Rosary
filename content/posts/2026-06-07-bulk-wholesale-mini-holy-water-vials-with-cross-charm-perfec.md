@@ -56,7 +56,7 @@ We’ve supplied these to plenty of parishes. Some order 500 pieces for a single
 
 Here’s something we’ve learned. The cross charm on the vial is the first thing people notice. If it looks cheap, the whole gift feels cheap. If it has weight and detail, the vial feels like a treasure.
 
-We make our own rosaries — real solid wood, hand-carved and polished — so we know a thing or two about crucifixes and crosses. The cross charms we offer for these vials match the quality of our rosary crucifixes. You can see the craftsmanship in the [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) listing. Same attention to detail, just smaller.
+We make our own rosaries — real solid wood, hand-carved and polished — so we know a thing or two about crucifixes and crosses. The cross charms we offer for these vials match the quality of our rosary crucifixes. Same attention to detail, just smaller.
 
 Some buyers ask for a specific saint medal instead of a plain cross. We can do that too. St. Michael, St. Joseph, Our Lady of Guadalupe — you name it. Just tell us what you need.
 
@@ -76,11 +76,11 @@ We can also include a tiny funnel for filling. Some clients skip that. We recomm
 
 Here’s where we see smart buyers do something clever. They don’t just order the vials. They order a small rosary or a prayer card to go with it. The combination sells better.
 
-For example, a baptism guest gets a mini holy water vial and a [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) in a little pouch. That’s a gift set. People pay more for a set than for individual items.
+That’s a gift set. People pay more for a set than for individual items.
 
 Our 8mm rosary is the best seller for this. Small enough to fit in a box with the vial. Big enough to actually pray with. We use real solid wood — none of that plastic imitation stuff. Each bead is hand-carved and polished. You can feel the difference.
 
-Some clients pair it with a [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) rosary. The rose scent adds a nice touch for baptism. Mothers love it.
+The rose scent adds a nice touch for baptism. Mothers love it.
 
 ## Packaging Options for Bulk Orders
 
@@ -103,11 +103,11 @@ We’ve shipped a lot of these. Here’s what we’ve learned.
 - **Corks can dry out.** If you’re storing them for months, keep them in a cool place. Or go with the screw cap.
 - **Holy water evaporates.** Tell your customers to seal the vial tight and keep it out of direct sunlight. We learned this the hard way.
 
-We’ve also noticed that parishes who buy the vials in bulk often come back for the [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) for confirmation or first communion. Same audience, different sacrament. It’s worth stocking both.
+Same audience, different sacrament. It’s worth stocking both.
 
 ## How to Order
 
-You can browse our full range on our Alibaba store: [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/). Everything is there — vials, rosaries, scapulars, crucifixes.
+Everything is there — vials, rosaries, scapulars, crucifixes.
 
 For the vials, let us know:
 
@@ -124,15 +124,3 @@ For OEM with your logo, the MOQ is 1200 pieces. For our stock items, start at 12
 We’re a [Catholic rosary beads](/categories/rosary-beads/) factory. We’ve been doing this a long time. If you have questions about anything — vials, rosaries, baptism favors, whatever — just ask. We’ll tell you straight.
 
 No fluff. Just good stuff for the faithful.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-

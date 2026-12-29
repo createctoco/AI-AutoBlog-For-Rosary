@@ -68,4 +68,3 @@ Send Mecrt an inquiry through mecrt.com with your target quantity, customization
 ## Request a Wholesale Quote
 
 Interested in sourcing **Sourcing Hematite Rosary Bracelets: A Wholesale Buyer's Guide** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/hematite-rosary-bracelet-cross-catholic-holy-soil-baptism-communion-jewelry-wholesale)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

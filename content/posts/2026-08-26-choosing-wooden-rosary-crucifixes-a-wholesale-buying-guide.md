@@ -62,4 +62,3 @@ The wooden rosary crucifix is a practical, versatile product, but the details th
 ## Request a Wholesale Quote
 
 Interested in sourcing **Choosing Wooden Rosary Crucifixes: A Wholesale Buying Guide** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/wooden-rosary-crucifix-catholicism-gifts-religious-rosaries-prayer-beads-christian-catholic-cross-jesus-christ-jewelry)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

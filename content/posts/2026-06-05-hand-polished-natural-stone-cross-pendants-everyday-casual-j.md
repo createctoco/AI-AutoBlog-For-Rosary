@@ -67,9 +67,9 @@ Our factory specializes exclusively in Catholic and Christian religious goods. W
 
 ### Product Spotlight: Natural Stone and Rosary Combinations
 
-For buyers looking to expand their inventory, consider pairing natural stone cross pendants with matching rosaries. A popular B2B offering is our **[Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)**, which come in various natural stone options. These can be sold as a set with a matching pendant, increasing average order value.
+For buyers looking to expand their inventory, consider pairing natural stone cross pendants with matching rosaries. These can be sold as a set with a matching pendant, increasing average order value.
 
-Another excellent option for daily wear is our **[Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)**. This combines the functionality of a rosary with the style of a pendant necklace, making it a top seller for casual daily use. For buyers seeking a more traditional piece, our **[Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)** line offers high-quality metal and stone combinations that appeal to both men and women.
+This combines the functionality of a rosary with the style of a pendant necklace, making it a top seller for casual daily use.
 
 ## Marketing Natural Stone Cross Pendants to Your Customers
 
@@ -98,8 +98,6 @@ For larger importers, we offer exclusive designs and private labeling. You can h
 ### Complementary Products to Boost Your Order
 
 To maximize your shipping costs and offer a complete line of daily devotional jewelry, consider adding these items to your bulk order:
-- **Rose Fragrance Wooden Bead 6mm Holy Rosary:** A unique sensory item that pairs beautifully with stone pendants. [View product](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-- **Catholic Scapulars Worship Embroidery Liturgical Stole:** For customers interested in traditional devotional items alongside modern jewelry. [View product](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
 
 These complementary products allow you to offer a comprehensive “Everyday Faith” collection, increasing your average order size and customer retention.
 
@@ -107,16 +105,4 @@ These complementary products allow you to offer a comprehensive “Everyday Fait
 
 The hand polished natural stone cross pendant is more than a trend—it is a return to authentic, tactile expressions of Catholic faith. For wholesale buyers and church procurement officers, sourcing these items from a dedicated Catholic manufacturer ensures you receive products that are theologically sound, beautifully crafted, and designed for the modern daily wear market.
 
-By partnering with our factory, you gain access to a full range of [Catholic rosaries](/categories/rosary/), crucifixes, and devotional jewelry, all produced with the care and respect your customers deserve. Explore our Alibaba store at [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/) to view our complete catalog and place your bulk order today. Let us help you bring the beauty of natural stone and the power of the cross to believers everywhere.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-
+By partnering with our factory, you gain access to a full range of [Catholic rosaries](/categories/rosary/), crucifixes, and devotional jewelry, all produced with the care and respect your customers deserve. Let us help you bring the beauty of natural stone and the power of the cross to believers everywhere.

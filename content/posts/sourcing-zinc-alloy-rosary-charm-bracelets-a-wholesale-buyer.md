@@ -64,4 +64,3 @@ Send your inquiry with the configuration, quantity tier, and any engraving or pa
 ## Request a Wholesale Quote
 
 Interested in sourcing **Sourcing Zinc Alloy Rosary Charm Bracelets: A Wholesale Buyer’s Guide** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/mecrtcatholic-zinc-alloy-rosary-charm-bracelet-religious-bead-cross-eucharist-baptismal-ornament-crucifix-christian-gifts-unisex)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

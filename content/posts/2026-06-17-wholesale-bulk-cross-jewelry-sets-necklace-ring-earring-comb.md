@@ -68,7 +68,7 @@ We’ve been getting a lot of orders lately for matching sets from parish gift s
 
 ### The Difference Between Our Jewelry and Cheap Imports
 
-You’ve seen those bulk listings on Alibaba. $0.50 per set. Looks tempting, right?
+Looks tempting, right?
 
 Here’s the catch.
 
@@ -78,7 +78,7 @@ Our sets? Different story.
 
 We start with real materials. For rosary bead sets, we use natural solid wood — not plastic imitation or resin. For metal crosses, we use brass or stainless steel. We hand-polish each piece. No machine buffing that misses the crevices.
 
-You can see the difference in our [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) line. The detail on the corpus is hand-finished. That matters for churches and religious goods stores.
+The detail on the corpus is hand-finished. That matters for churches and religious goods stores.
 
 ### Customization Options That Actually Work for Wholesale Buyers
 
@@ -101,7 +101,7 @@ Our in-stock items? MOQ starts at 12 pieces. That’s for sample orders or small
 
 For OEM with your custom logo? MOQ is 1200 pieces. That covers the setup cost for tooling and packaging. Once you hit that, the per-unit price drops significantly. The more you order, the less you pay per set.
 
-Want to see our stock options? Check our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) — that’s our core line. Works as a standalone piece or part of a matching set.
+Want to see our stock options? Works as a standalone piece or part of a matching set.
 
 ### One More Thing About Matching Sets
 
@@ -116,7 +116,7 @@ For example, a baptism gift set might include:
 
 All in one box. All matching finish. That’s what sells in church gift shops.
 
-We also do [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) sets — these are popular for women’s prayer groups. The scent is subtle, not overpowering. It’s a nice touch that makes the set feel special.
+The scent is subtle, not overpowering. It’s a nice touch that makes the set feel special.
 
 ### Practical Advice for Importers
 
@@ -126,7 +126,7 @@ Order 12 to 24 pieces first. See how they sell. Check the quality yourself. We�
 
 Once you’re confident, scale up. Our factory can handle large orders. We’ve shipped to diocesan supply houses in the US, UK, Philippines, and Brazil. Lead time depends on customization — plain stock ships in days, custom orders take 3-4 weeks.
 
-You can browse our [Alibaba store](https://mecrt.en.alibaba.com/) to see our full catalog. We update it regularly with new designs.
+We update it regularly with new designs.
 
 ### Why Bother With Matching Sets?
 
@@ -152,22 +152,9 @@ You’re looking for wholesale cross jewelry sets that actually hold up. We make
 
 Real materials, hand-finished details, and options for custom logos. MOQ that works for small churches and big importers alike.
 
-Check out our [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) line — that’s a popular starting point for matching sets.
 
-Or contact us directly on Alibaba. We’ll help you figure out what works for your market.
+We’ll help you figure out what works for your market.
 
 One last thing: if you’re ordering for a funeral or memorial, let us know. We can do black beads, silver crosses, and subdued packaging. We’ve done those before. They require a different touch.
 
 That’s it. No fluff. Just honest talk about Catholic jewelry manufacturing.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-

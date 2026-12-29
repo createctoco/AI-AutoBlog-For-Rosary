@@ -73,4 +73,3 @@ Pull one sample set and one competing SKU from your current religious jewelry li
 ## Request a Wholesale Quote
 
 Interested in sourcing **Best Teal Blue Cross Necklace Set for Wholesale Buyers** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/trendy-teal-blue-glass-beaded-cross-necklace-earrings-set-stainless-steel-link-chain-gold-heart-shape-featuring-diamond-pearl)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

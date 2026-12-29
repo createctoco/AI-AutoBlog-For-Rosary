@@ -58,8 +58,6 @@ When selecting for a specific event, consider the user’s age and lifestyle. A 
 
 Because bead size, knot type, and customization options vary by item, the most important step is to confirm the details for the specific product you are interested in. Here is a practical checklist:
 
-1. **Select the item.** Browse our Alibaba store at [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/) and identify the one-decade rosary keychain that matches your preferred style and bead size.
-2. **Check the product page.** For example, the [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) listing shows available sizes and materials. Note whether it is a cord rosary or chain rosary, and whether the beads are natural wood.
 3. **Confirm knot type.** If the item uses cord, ask whether Peruvian knots or flat knots are available. Not all items offer both.
 4. **Discuss customization.** If you need a logo or church name, confirm the MOQ of 1200 pieces and whether the tag or packaging can accommodate your design.
 5. **Order a sample.** For any bulk purchase, request a sample first. This is the only reliable way to verify bead feel, knot tightness, and overall finish.
@@ -68,20 +66,5 @@ Because bead size, knot type, and customization options vary by item, the most i
 
 To begin, review the following product listings that match the one-decade keychain format:
 
-- [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) – a solid wood option with multiple bead sizes.
-- [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) – another style that may suit a keychain format; confirm dimensions.
-- [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) – while listed as a necklace, the one-decade version may be adaptable; verify with us.
 
-Once you have identified the item that fits your needs, contact us through the Alibaba store to confirm bead size, knot type, and current stock. We can then provide a quote for your desired quantity, whether in-stock or OEM.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-
+We can then provide a quote for your desired quantity, whether in-stock or OEM.

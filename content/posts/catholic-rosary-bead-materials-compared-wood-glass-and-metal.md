@@ -20,7 +20,7 @@ A Catholic rosary may be used for baptism, First Communion, Confirmation, weddin
 
 Before comparing quotes, define three things: the intended use, the quantity tier, and whether any tag or packaging needs a logo, church name, or parish name. Those answers determine whether an in-stock order is sufficient or whether an OEM order is required. Our in-stock MOQ is 12 pieces, while OEM/custom-logo MOQ is 1200 pieces. That difference matters because customization is not a small add-on to a low-volume order; it changes the order category.
 
-You can review current listings through our Alibaba store at [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/). Use the store as a starting point, then confirm the exact item specification before committing.
+Use the store as a starting point, then confirm the exact item specification before committing.
 
 ### Natural Solid Wood Versus Imitation Wood
 
@@ -28,7 +28,7 @@ The first material check is whether a “wooden” rosary is actually wood. For 
 
 A second check is bead finish. Hand polishing is a specified process for our relevant wooden rosary beads, and it belongs in the product conversation alongside bead size and cord type. Buyers comparing suppliers should ask whether the quoted item uses natural solid wood or an imitation material, and whether the bead surface is hand polished. Those questions are more useful than a broad material label.
 
-For a current example of an 8–10 mm Catholic rosary prayer bead listing, see [Catholic Rosary Prayer Beads 8–10 mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html). Confirm the selected item’s material and size before ordering, because availability varies by item.
+Confirm the selected item’s material and size before ordering, because availability varies by item.
 
 ## Use Bead Size and Cord Construction as Specification Checks
 
@@ -38,7 +38,7 @@ Bead size also affects how the buyer should describe the order internally. A chu
 
 For cord rosaries, construction adds another decision. Peruvian knots and flat knots are available for relevant cord rosaries; confirm the selected item before ordering. Knot style is visible in the finished rosary and should be named in the purchase specification if it matters to the program. Do not assume that every cord rosary in a category uses the same knot construction. The safe approach is to confirm the knot type against the item you intend to order.
 
-A 6 mm wooden option appears in [this wooden bead listing](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html). As with any listing, confirm the selected item’s bead size, material, and construction details before ordering.
+As with any listing, confirm the selected item’s bead size, material, and construction details before ordering.
 
 ### Customization Changes the MOQ Decision
 
@@ -54,16 +54,4 @@ A useful inquiry to a rosary supplier should read like a short specification she
 
 For wooden rosaries, ask directly whether the item uses natural solid wood rather than plastic or resin imitation wood, and whether the beads are hand polished. If a logo, church name, or parish name is required, state that it is for an OEM order and ask which tags or packaging are eligible for customization. Do not leave the customization requirement as a later add-on; it affects the MOQ category from the start.
 
-The practical next step is to send those details through our Alibaba store at [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/) with the specific product link or links you are considering. We can then confirm item-level availability, bead size, material, cord construction where relevant, and customization eligibility before you commit to an order.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-
+We can then confirm item-level availability, bead size, material, cord construction where relevant, and customization eligibility before you commit to an order.

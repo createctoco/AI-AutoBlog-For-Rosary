@@ -71,7 +71,6 @@ We can tie these rosaries with **Peruvian knots** or **flat knots**. Your call.
 Peruvian knots hold tighter over time — less slippage, better for daily use. Flat knots look cleaner, a bit more formal for a funeral setting. Most parish gift shops order the Peruvian knot for sympathy rosaries. They last longer. And when you're giving a gift to someone in mourning, "lasting longer" matters more than "looking prettier."
 
 Here's a link to one of our best-selling sympathy rosaries — the 8mm wood with Peruvian knot option:  
-[8-10mm Catholic Rosary Prayer Beads](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
 
 ### The Crucifix Matters
 
@@ -84,7 +83,6 @@ The crucifix is the centerpiece of hope. For a grieving Catholic, looking at Chr
 We offer different styles: plain wood crucifix, silver-toned metal, even a rose-gold option. But for sympathy gifts? Churches usually pick the simple wood-toned crucifix. It matches the beads. It doesn't try to be jewelry. It's just... honest.
 
 Take a look at this option with a detailed crucifix:  
-[Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
 
 ### Customization: More Than Just a Logo
 
@@ -103,7 +101,6 @@ Here's something we see a lot: families ask for a rosary and a scapular together
 We make embroidered scapulars too. Cotton, wool, with the Sacred Heart and Immaculate Heart designs. They pair naturally with a wooden rosary. If you're stocking sympathy gifts, consider offering a combo: rosary + scapular in a small pouch.
 
 Here's our scapular line:  
-[Catholic Scapulars Worship Embroidery Liturgical Stole](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
 
 ### A Note on Price and Quantity
 
@@ -113,8 +110,7 @@ A plastic rosary says "we needed something to hand out." A wooden rosary says "w
 
 Our pricing scales with volume. 12 pieces for a small parish order? You pay per piece. 500 pieces for a diocesan event? The price drops. 1200 pieces with your custom logo? Even better.
 
-Check our Alibaba store for current pricing:  
-[https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/)
+
 
 ### One Last Thing
 
@@ -127,15 +123,3 @@ If you're a church buyer, a funeral director, or a Catholic gift shop owner — 
 The 8mm wooden rosary. Peruvian knot. Simple crucifix. Your parish name on the card.
 
 That's a sympathy gift that works. Every time.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-

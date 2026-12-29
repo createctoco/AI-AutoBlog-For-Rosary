@@ -69,4 +69,3 @@ Send an inquiry with your target quantity, preferred bead colors, string length,
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Buying Guide for Catholic DIY Rosary Bead Bracelets** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/catholic-jewelry-diy-pvc-rosary-beads-splicing-elastic-bracelet-handmade-alloy-string-for-men-women-diamond)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

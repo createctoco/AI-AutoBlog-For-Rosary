@@ -16,7 +16,7 @@ faqJson: |
 
 For a religious gift shop, a church bookstore, or a parish buyer, the most practical way to evaluate a rosary supplier is to look at its minimum order quantity from the start. Large factories often require several thousand pieces per design. That structure may work for a national distributor, but it creates serious cash-flow risk for a small store that wants to rotate seasonal inventory around baptism, First Communion, Confirmation, weddings, and memorials.
 
-A more flexible sourcing model separates in-stock orders from OEM projects. On our Alibaba store, in-stock rosaries can be ordered starting at 12 pieces. That threshold allows a gift store to buy in quantities that fit one display case, compare a few distinct styles side by side, and reorder what actually moves. When the same supplier also supports OEM/custom-logo work, the scale for custom pieces is clearly defined: 1,200 pieces. Knowing both numbers before a conversation begins helps you decide which purchasing route matches your cash flow and your event calendar.
+A more flexible sourcing model separates in-stock orders from OEM projects. That threshold allows a gift store to buy in quantities that fit one display case, compare a few distinct styles side by side, and reorder what actually moves. When the same supplier also supports OEM/custom-logo work, the scale for custom pieces is clearly defined: 1,200 pieces. Knowing both numbers before a conversation begins helps you decide which purchasing route matches your cash flow and your event calendar.
 
 ## What to Confirm About a Rosary Before You Commit
 
@@ -28,7 +28,7 @@ For wooden rosaries, the material specification is not a minor detail. The relev
 
 Bead size is another variable that wholesale buyers need to verify. Common sizes across our rosary line are 6 mm, 8 mm, 10 mm, and 12 mm, but availability varies by item. A 6 mm bead in one rosary does not guarantee a 6 mm option in another style. When planning a retail assortment, ask which sizes are actually offered on a specific listing rather than assuming a whole collection shares the same diameter.
 
-Our product pages, such as the [Catholic Rosary Prayer Beads 8–10mm listing](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html) and the [Catholic Rosary Prayer Beads 8–10mm detail page](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html), are practical places to start this comparison. Then confirm the exact bead dimension with us before placing a bulk order, because availability can change from item to item.
+Then confirm the exact bead dimension with us before placing a bulk order, because availability can change from item to item.
 
 ### Cord Rosaries: Knot Construction Varies
 
@@ -54,16 +54,4 @@ When you review a supplier’s catalog, keep your occasion list in hand. For exa
 
 Before you place an order, define your buying situation clearly. If you are testing a new style for a small gift store, choose an in-stock rosary and use the 12-piece MOQ to evaluate it in your own setting. If you are planning a custom-logo or parish-name program, plan for the 1,200-piece OEM threshold and confirm that the tags or packaging for your chosen item can be customized.
 
-When you are ready to move forward, browse the complete range in our [Alibaba store](https://mecrt.en.alibaba.com/), identify the specific rosary listings you are considering, and send your preferred bead size, knot type, and packaging requirements with your inquiry. Confirming those details before ordering will save you from the most common mismatches in rosary procurement: the right devotional design in the wrong material, the right bead size in the wrong knot style, or a custom logo applied to packaging that was never designed for it.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-
+Confirming those details before ordering will save you from the most common mismatches in rosary procurement: the right devotional design in the wrong material, the right bead size in the wrong knot style, or a custom logo applied to packaging that was never designed for it.

@@ -70,4 +70,3 @@ If this pendant fills a gap in your current lineup, the next step is straightfor
 ## Request a Wholesale Quote
 
 Interested in sourcing **Stainless Steel Cross Pendant Necklaces: A Wholesale Buying Guide** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/european-american-44mm-fashion-retro-engraved-badge-cross-stainless-steel-pendant-necklace-bamboo-chain)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

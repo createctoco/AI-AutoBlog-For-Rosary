@@ -72,4 +72,3 @@ Send Mecrt your target quantity, packaging direction, and destination market in 
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Buying Guide: Gold-Plated Saint Benedict Rosary Bracelets** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/cross-border-gold-plated-alloy-saint-benedict-cross-pendant-rosary-baptism-gift-beaded-bracelet)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

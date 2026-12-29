@@ -75,7 +75,6 @@ Our best seller? **8mm**. Hands down. It’s not too small, not too big. Fits co
 For a grandparent gift, we usually recommend 8mm or 10mm. Depends on their hands. If you’re buying wholesale for a parish store, stocking both sizes covers you well. We’ve seen stores sell out of 8mm within two weeks of restocking.
 
 Check out our **8mm and 10mm wooden rosary** line here:  
-[https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
 
 ---
 
@@ -110,10 +109,8 @@ More pieces? Lower price. Standard math.
 We’ve done runs for church anniversary gifts, for confirmation classes, even for funeral rosaries where the family wanted a specific prayer card included. If you need something custom, just ask. We’ve seen a lot of requests.
 
 Our **custom logo rosary** line is here:  
-[https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
 
 And if you need something with a crucifix and pendant combination, this one’s popular:  
-[https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
 
 ---
 
@@ -136,7 +133,6 @@ Not every rosary is for daily prayer. Some are for specific moments.
 If you’re a buyer for a Catholic bookstore or a parish gift shop, stocking for these occasions means you’re covered year-round. Baptism season. First Communion season. Christmas. Easter. Grandparents Day (yes, that’s a thing in some countries). They all come around.
 
 We also have a **rose fragrance wooden bead rosary** — 6mm, smaller, but very popular with older women who remember the scent of roses from their own childhood prayers:  
-[https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
 
 ---
 
@@ -150,8 +146,8 @@ MOQ on stock items: **12 pieces**. That’s low. We kept it low so small shops a
 
 MOQ on custom orders with your logo: **1200 pieces**. That’s the number that lets us do proper packaging, print your artwork, and still keep the cost reasonable. We’ve done smaller custom runs for special projects, but 1200 is the standard.
 
-We’ve shipped to parishes in the US, Canada, UK, Ireland, Philippines, Australia, and more. Customs paperwork? We handle it. Shipping quotes? We provide them. Just contact us through our Alibaba store:  
-[https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/)
+We’ve shipped to parishes in the US, Canada, UK, Ireland, Philippines, Australia, and more. Customs paperwork? We handle it. Shipping quotes? We provide them.
+
 
 ---
 
@@ -164,15 +160,3 @@ It’s the thought. The fact that someone picked a rosary made of real wood, han
 A grandparent who receives a rosary like that? They know it wasn’t an afterthought. It was chosen with care.
 
 And that’s really what we’re trying to do here. Make rosaries that feel like they matter. Because they do.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-

@@ -81,4 +81,3 @@ Send your specification questions and target quantities to Mecrt through mecrt.c
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Titanium Steel Cross & Jesus Pendant Necklaces: A B2B Sourcing Guide** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/titanium-steel-necklace-hip-hop-necklace-trendy-mens-stainless-steel-necklace-catholic-cross-pendant-jesus-pendant)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

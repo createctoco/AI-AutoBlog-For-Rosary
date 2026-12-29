@@ -42,7 +42,7 @@ faqJson: |
 
 ## So Your Rosary Cord Snapped — Don’t Throw It Away, Fix It Yourself
 
-We see it all the time. A customer emails us, frustrated, because their favorite wooden rosary broke. The beads went everywhere. The crucifix is still intact, but the cord is a mess. First thing we tell them: relax. You can fix this at home in about 20 minutes. No special tools needed. No need to buy a new rosary unless you want to — and if you do, we’ve got plenty on our [Alibaba store](https://mecrt.en.alibaba.com/).
+We see it all the time. A customer emails us, frustrated, because their favorite wooden rosary broke. The beads went everywhere. The crucifix is still intact, but the cord is a mess. First thing we tell them: relax. You can fix this at home in about 20 minutes. No special tools needed.
 
 But let’s be honest. A broken rosary isn’t just a broken piece of jewelry. For many Catholics, that rosary has history. Maybe it was a baptism gift. Maybe it’s been through 20 years of daily prayers. Maybe it’s the one your grandmother held during her last days. So yeah, fixing it matters.
 
@@ -79,13 +79,13 @@ Now the tricky part. Your crucifix and center medal have holes in them. You need
 
 Here’s our tip: use a **double knot** and then **add a drop of clear nail polish** on the knot. Let it dry. That locks it in place. We don’t normally recommend glue because it can stain the wood, but a tiny drop on the knot itself is fine.
 
-If you’ve got a [rosary with a detailed crucifix](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) — like the ones we make with hand-painted corpus figures — be careful not to scratch the finish. Wrap the metal in a soft cloth while you work.
+Wrap the metal in a soft cloth while you work.
 
 ### When You Should Just Buy a New Rosary Instead
 
 Look, we’re a factory. We sell rosaries. So obviously we’d say that, right? But honestly, sometimes fixing it isn’t worth the headache. If the cord snapped because the beads are worn out — if the holes are too big, if the wood is cracked, if the finish is peeling — just get a new one.
 
-Our [8mm and 10mm wooden rosaries](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) start at low wholesale prices. For church gift shops or parish bulk orders, you can get 12 pieces minimum for our in-stock items. If you want custom engraving with your parish name or church logo on the packaging, the MOQ is 1200 pieces. That’s a lot, but the per-unit price drops significantly.
+For church gift shops or parish bulk orders, you can get 12 pieces minimum for our in-stock items. If you want custom engraving with your parish name or church logo on the packaging, the MOQ is 1200 pieces. That’s a lot, but the per-unit price drops significantly.
 
 One more thing: if the rosary has sentimental value — say, it belonged to a deceased family member — then yes, fix it. Even if it’s ugly. Even if the knots are uneven. That rosary carries meaning, not just beads.
 
@@ -97,7 +97,7 @@ We’ve seen people use fishing line. Don’t. It’s slippery and the knots com
 
 ### What About the Scapular?
 
-Some customers ask us if they can fix a scapular the same way. Different item. Scapulars have a separate construction — two cloth panels connected by cords. Those cords are usually wider and don’t go through beads. But if you’re interested, we do make [embroidered liturgical scapulars](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) for church use. Not something you’d fix at home, but worth a look if your parish needs a bulk order.
+Some customers ask us if they can fix a scapular the same way. Different item. Scapulars have a separate construction — two cloth panels connected by cords. Those cords are usually wider and don’t go through beads. Not something you’d fix at home, but worth a look if your parish needs a bulk order.
 
 ### Final Thoughts — No Pressure
 
@@ -105,16 +105,4 @@ Fixing a rosary cord is one of those small skills that feels good to learn. It�
 
 If you mess up the first time, try again. We’ve been making rosaries for years, and our workers still redo knots sometimes. It’s fine.
 
-And if you’d rather leave it to the pros, we’re always here. Check out our full range on [Alibaba](https://mecrt.en.alibaba.com/). We ship worldwide, small orders or big ones. No rosary should end up in the trash because of a broken cord.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-
+And if you’d rather leave it to the pros, we’re always here. We ship worldwide, small orders or big ones. No rosary should end up in the trash because of a broken cord.

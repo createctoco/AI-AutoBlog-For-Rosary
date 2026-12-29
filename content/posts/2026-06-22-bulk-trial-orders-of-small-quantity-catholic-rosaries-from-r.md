@@ -54,7 +54,7 @@ Most rosary factories push plastic beads. Cheap. Fast. Machine-made. But plastic
 
 Our wooden rosaries use real solid wood. Not resin. Not plastic imitation. Not some composite pretending to be wood. We source natural hardwoods — olive, rosewood, sandalwood — and each bead is individually cut, drilled, and hand-polished. 
 
-Look at our [8mm and 10mm Catholic Rosary Prayer Beads](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html). The 8mm size? That's our best seller by a wide margin. 10mm comes close second. 6mm we do make, but honestly they feel too small for most adult hands. 12mm is available but some people find them bulky for pocket carry.
+The 8mm size? That's our best seller by a wide margin. 10mm comes close second. 6mm we do make, but honestly they feel too small for most adult hands. 12mm is available but some people find them bulky for pocket carry.
 
 Each bead gets sanded three times. We're not rushing.
 
@@ -64,7 +64,7 @@ Pick up a machine-pressed rosary. Run your thumb across the beads. Feel that sea
 
 We use two knot styles — Peruvian knot and flat knot. Flat knot lies flatter against the beads, good for rosaries that get tucked into pockets. Peruvian knot is more traditional in Latin America and parts of Europe. We can do either. Just tell us.
 
-Here's a real example: [our Catholic Rosary Crucifix Religious Jewelry](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) uses hand-tied knots between each bead. No wire. No glue. Just cord and patience. That's why they last decades.
+No wire. No glue. Just cord and patience. That's why they last decades.
 
 One customer from a convent in Minnesota told us her nuns have been using our rosaries for 15 years. The cord frayed a bit but the beads are still solid. That's the wood.
 
@@ -76,7 +76,7 @@ Fine. We can do that. Custom LOGO on the hang tag, on the pouch, even on the cru
 
 But here's the thing — if you just want to test the waters, start with our stock items. 12 pieces minimum. No custom branding on that, but you get the exact same quality. Same hand-carved beads. Same real wood. Same crucifix.
 
-Take a look at [this Catholic Rosary Necklace with Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html). It's one of our most popular trial items. Retailers order 12, display them, and when they sell out in a week, they come back for 200.
+It's one of our most popular trial items. Retailers order 12, display them, and when they sell out in a week, they come back for 200.
 
 ## When to Order More, When to Order Less
 
@@ -89,17 +89,17 @@ Not every Catholic event needs the same quantity. Here's what we see from our cu
 - **Weddings**: Matching sets for bridal party. 20-100 pieces.
 - **Daily prayer groups**: 8mm, durable cord. Recurring orders every few months.
 
-We've got [Rose Fragrance Wooden Bead 6mm Holy Rosaries](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) that some convents order for their novices. The scent lasts about a year, then fades to a mild wood smell. Not everyone wants scented, but for certain devotions it's meaningful.
+The scent lasts about a year, then fades to a mild wood smell. Not everyone wants scented, but for certain devotions it's meaningful.
 
 ## Why Buy Direct From the Factory?
 
 You might find cheaper rosaries on Amazon. We know. But those are mass-produced in factories you'll never talk to. When you buy from us, you're buying from the people who make them.
 
-We're on Alibaba — [our store is here](https://mecrt.en.alibaba.com/). You can browse, message us directly, ask questions about wood types, knot styles, even request photos of specific batches. We respond within hours, not days.
+You can browse, message us directly, ask questions about wood types, knot styles, even request photos of specific batches. We respond within hours, not days.
 
 One thing we don't do: Islamic prayer beads, Buddhist malas, Hindu jewelry. Not our expertise. We focus on Catholic and Christian religious items. That's it. Crucifixes, scapulars, rosaries, and related sacramentals. 
 
-Check out [our Catholic Scapulars](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) if you're looking to expand your product line. Many of our rosary customers also stock scapulars for the same customers.
+Many of our rosary customers also stock scapulars for the same customers.
 
 ## The Pricing Reality
 
@@ -109,7 +109,7 @@ Let's be direct. Small quantities cost more per piece. That's the nature of hand
 - 120 pieces: you start seeing a small break
 - 1200+ pieces: that's where the real savings kick in
 
-We're not trying to hide this. Some suppliers quote one price for samples then triple it for bulk. We give you honest pricing upfront. Ask for a quote on our [8-10mm Catholic Rosary Prayer Beads page](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html) — we'll break down the cost at different quantities.
+We're not trying to hide this. Some suppliers quote one price for samples then triple it for bulk. We give you honest pricing upfront. Ask for a quote on our 8-10mm Catholic Rosary Prayer Beads page — we'll break down the cost at different quantities.
 
 ## A Real Story From Last Month
 
@@ -127,18 +127,6 @@ Real wood. Hand-carved. Hand-tied. Made by Catholics who understand what these b
 
 We're not the cheapest. But we're the supplier that answers the phone, sends real photos, and actually knows the difference between a Peruvian knot and a flat knot.
 
-Visit our Alibaba store at [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/) and let us know what you need. We'll help you find the right size, wood, and quantity — whether that's 12 pieces or 12,000.
+We'll help you find the right size, wood, and quantity — whether that's 12 pieces or 12,000.
 
 The first step is always a trial. We're ready when you are.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-

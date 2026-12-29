@@ -81,15 +81,14 @@ We can tie your rosaries with a Peruvian knot or a flat knot. The Peruvian knot 
 
 We also offer custom logo options. You can have your church name, parish name, or ministry logo printed on the pouch, the card, or even a small hang tag. No, we don’t engrave the beads — that would compromise the crystal. But the packaging? We can make it yours.
 
-Take a look at our [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) — that’s a popular style that pairs crystal beads with a detailed crucifix. Or check out the [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) for a more modern wear-and-pray design.
 
-We also carry [Rose Fragrance Wooden Bead 6mm Holy Rosaries](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) if you want to offer variety in your catalog. But the crystal? That’s the premium pick.
+But the crystal? That’s the premium pick.
 
 ## Why Importers Keep Coming Back to Us
 
 We’re not a middleman. We’re the factory. That means you talk directly to the people who make the product. No translation layers. No “we’ll check with production.” We *are* production.
 
-Our Alibaba store — [mecrt.en.alibaba.com](https://mecrt.en.alibaba.com/) — shows our full line. You’ll see everything from [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) to [Catholic Scapulars and Liturgical Stoles](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html). We do wood, we do crystal, we do metal. But clear quartz is our fastest-growing category.
+We do wood, we do crystal, we do metal. But clear quartz is our fastest-growing category.
 
 Why? Because it works for every occasion. It doesn’t clash with anything. It’s neutral but elegant. And when you buy in bulk from us, you get consistent quality. Same hand-polish. Same knot tension. Same packaging.
 
@@ -115,16 +114,4 @@ Clear quartz crystal rosaries are a strong, growing category for church gift sho
 
 We’ve been doing this long enough to know what works. And clear quartz? It works.
 
-Browse our selection on [Alibaba](https://mecrt.en.alibaba.com/). Or reach out directly. We’re happy to talk numbers, samples, and timelines. No pressure. Just good rosaries.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-
+Or reach out directly. We’re happy to talk numbers, samples, and timelines. No pressure. Just good rosaries.

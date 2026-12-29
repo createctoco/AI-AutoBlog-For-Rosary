@@ -98,7 +98,7 @@ Yes. We can send you a single piece to check quality. Just reach out.
 Typically 3-4 weeks, depending on the quantity and customization complexity.  
 
 **“Do you offer different crucifix styles?”**  
-We do. Check our [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) for options. You can mix and match.  
+We do. You can mix and match.
 
 **“What about the cord? Does it break easily?”**  
 We use braided cord that’s tested for daily handling. No cheap string. And because it’s hand-knotted, if a cord ever does break, it won’t scatter beads everywhere — each bead is held in place by its own knot.  
@@ -117,17 +117,16 @@ If you’re ordering 1200 pieces, we can work with you on pricing. If you need 5
 
 Some buyers start with chaplets and then add other items to their order.  
 
-We make full rosaries too — the 8mm and 10mm wooden ones sell especially well. See our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) for a staple product that moves fast.  
+We make full rosaries too — the 8mm and 10mm wooden ones sell especially well.
 
-For those who prefer a necklace-style rosary, we have a [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) that’s popular with younger buyers and gift shoppers.  
 
-And if you’re looking for something a bit different, try our [Rose Fragrance Wooden Bead 6mm Holy Rosary](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html). The subtle scent is a nice touch for personal rosaries.  
+The subtle scent is a nice touch for personal rosaries.
 
 ### Why Work With Us Directly?
 
 We’re not a middleman. We’re the factory.  
 
-When you order from our [Alibaba store](https://mecrt.en.alibaba.com/), you’re dealing with the people who actually make the rosaries. That means faster communication, better pricing, and fewer misunderstandings.  
+That means faster communication, better pricing, and fewer misunderstandings.
 
 We’ve shipped to Catholic churches in the Philippines, gift shops in the UK, and diocesan supply centers in the United States. We know the shipping requirements, the customs paperwork, and the quality standards expected.  
 
@@ -140,15 +139,3 @@ Look, we’ve been making rosaries for a long time. We don’t pretend to be the
 If you need a Small Chaplet of Divine Mercy in bulk — 12 pieces to test, 1200 for a parish event, or more — just reach out. We’ll help you figure out the right size, the right knot, the right logo placement.  
 
 That’s what we’re here for.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-

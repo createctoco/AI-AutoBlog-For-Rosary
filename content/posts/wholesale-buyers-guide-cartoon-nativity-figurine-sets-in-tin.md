@@ -66,4 +66,3 @@ Send a brief inquiry stating your target quantity, destination market, and wheth
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Buyer's Guide: Cartoon Nativity Figurine Sets in Tin Boxes** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/mini-christmas-nativity-set-in-tin-box)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

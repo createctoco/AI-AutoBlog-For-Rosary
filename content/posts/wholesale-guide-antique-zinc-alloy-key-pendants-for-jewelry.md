@@ -76,4 +76,3 @@ Treat this key pendant as a low-risk test SKU that can scale — start near the 
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Guide: Antique Zinc Alloy Key Pendants for Jewelry & Church Use** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/wholesale-vintage-zinc-alloy-key-pendant-necklace-charm-diy-jewelry-accessories-antique-silver-bronze)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

@@ -67,7 +67,7 @@ Oh, and packaging. We offer individual velvet pouches or a simple poly bag. For 
 
 Don’t confuse the two. Gold filled is a thicker layer bonded to the base metal. It’s more durable, but also more expensive. For a baby baptism pendant that’s worn maybe once a year, gold plating at 3 microns is more than enough. One importer from Brazil insisted on gold filled. We quoted him, but he went with plating after testing samples. He said the plating held up fine after a year of occasional use. So unless your customer expects heirloom quality, stick with plating. It keeps your cost down and still looks premium.
 
-We’ve got a listing for a similar item on our Alibaba store – you can see the specs there: https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html. That’s a rosary, but the medal quality is the same. We use the same casting and plating process.
+That’s a rosary, but the medal quality is the same. We use the same casting and plating process.
 
 ### How to Order in Bulk Without Headaches
 
@@ -79,32 +79,20 @@ We also stock these medals in our warehouse. So if you need a rush order – say
 
 ### Don’t Forget the Rosary – It’s a Natural Pair
 
-A lot of our customers buy the medal pendant and add a rosary. Makes sense – baptism gift sets. We’ve got a few rosaries that match the gold plating. Check out this one: https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html. It’s a 8mm bead rosary with a gold plated crucifix. Looks good next to the medal.
+A lot of our customers buy the medal pendant and add a rosary. Makes sense – baptism gift sets. We’ve got a few rosaries that match the gold plating. It’s a 8mm bead rosary with a gold plated crucifix. Looks good next to the medal.
 
-Or if you want something more compact, this 6mm rosary is a favorite: https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html. Small beads, but the cross is detailed. We sell a lot of these to church gift shops.
+Or if you want something more compact, this 6mm rosary is a favorite: . Small beads, but the cross is detailed. We sell a lot of these to church gift shops.
 
-And for the medal itself, we have a dedicated page for the pendant. Let me find the link – here: https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html. That’s a cross pendant, but the same factory process.
+And for the medal itself, we have a dedicated page for the pendant. That’s a cross pendant, but the same factory process.
 
 ### A Few More Thoughts
 
 I know some buyers worry about lead content in metal items. We test our brass. It’s lead-free. We have certificates for that. If your import regulations require documentation, we can provide it. We’ve shipped to the EU, USA, South America, and Africa. Each region has its own rules. We adapt.
 
-Also, if you’re buying for a church, consider the scapular. It’s a different product, but some customers add it to the gift set. We make those too: https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html. Just a thought.
+Also, if you’re buying for a church, consider the scapular. It’s a different product, but some customers add it to the gift set. Just a thought.
 
 ### Wrapping Up – But Not Really
 
-Look, we’re not a faceless factory. We’re a team that actually cares about what we make. I’ve been in this business for 18 years. I’ve seen trends come and go. But the gold plated small miraculous medal for baby baptism – that’s a staple. It’s not going anywhere. If you need a supplier who answers questions, sends samples fast, and doesn’t play games with quality, contact us through our Alibaba store: https://mecrt.en.alibaba.com/. We’ll treat you right.
+Look, we’re not a faceless factory. We’re a team that actually cares about what we make. I’ve been in this business for 18 years. I’ve seen trends come and go. But the gold plated small miraculous medal for baby baptism – that’s a staple. It’s not going anywhere. We’ll treat you right.
 
 And if you’re still reading this, thanks. I know it’s a long post. But I wanted you to know exactly what you’re getting. No fluff. Just medals that last.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-

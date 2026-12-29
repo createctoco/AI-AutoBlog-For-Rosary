@@ -74,9 +74,9 @@ We get a lot of inquiries from diocesan purchasing offices. They’re ordering f
 
 We can engrave the parish name, the diocese crest, or a specific saint’s image on the base. It’s a small detail, but parishes appreciate it. Especially when they’re dedicating the crucifix to a patron or using it as a memorial gift.
 
-The MOQ for custom engraving and logo work is 1200 pieces if you want full branding on the packaging or the cross itself. But for smaller batches — say, 12 to 50 units — we have in-stock options that ship fast. You can check our [Alibaba store](https://mecrt.en.alibaba.com/) for the ready-to-ship inventory.
+The MOQ for custom engraving and logo work is 1200 pieces if you want full branding on the packaging or the cross itself. But for smaller batches — say, 12 to 50 units — we have in-stock options that ship fast.
 
-We also carry matching [rosary beads](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) that complement the wooden crucifix sets. Some buyers pair them together for confirmation gifts or first communion packages. The 8mm beads are our most popular size — not too bulky, not too delicate. The [crucifix pendant necklaces](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.jpg) work well as a standalone item too, especially for youth groups.
+Some buyers pair them together for confirmation gifts or first communion packages. The 8mm beads are our most popular size — not too bulky, not too delicate.
 
 ---
 
@@ -94,7 +94,7 @@ And the carving on the corpus? That’s done with chisels, not CNC routers. You 
 
 We’re not the cheapest option out there. If someone wants a $3 crucifix made of molded plastic, they can find that on other platforms. We don’t compete there.
 
-Our pricing starts around $8-$12 per unit for standing wooden crucifixes in bulk, depending on wood type and carving detail. Custom designs run higher. For the [rose-fragrance wooden rosary beads](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) and matching crucifix sets, we can bundle them for a discount if you’re ordering for a church event.
+Our pricing starts around $8-$12 per unit for standing wooden crucifixes in bulk, depending on wood type and carving detail. Custom designs run higher.
 
 We ship worldwide. Most of our clients are in the US, Canada, the UK, and the Philippines. But we’ve sent orders to Kenya, Brazil, and Poland too. Lead time is usually 15-25 days for custom orders. Stock items ship within a week.
 
@@ -106,7 +106,7 @@ We ship worldwide. Most of our clients are in the US, Canada, the UK, and the Ph
 
 Another client — a monastery in Pennsylvania — wanted crucifixes for their guest rooms. They ordered 50 with a simple corpus and no extra decoration. They said the guests kept asking where they could buy their own.
 
-We hear that a lot. People see the crucifix in a retreat center or a church office and want one for their home prayer space. That’s why we keep the [religious jewelry collection](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) available for individual buyers too. Even though our main business is wholesale, we don’t turn away the single-order customer.
+We hear that a lot. People see the crucifix in a retreat center or a church office and want one for their home prayer space. Even though our main business is wholesale, we don’t turn away the single-order customer.
 
 ---
 
@@ -116,16 +116,4 @@ If you’re sourcing standing crucifixes for a parish, a diocese, or a religious
 
 We’ve been doing this for years. We know what churches actually use and what sits in storage because it doesn’t hold up. Our stuff gets used.
 
-Check out our [Alibaba store](https://mecrt.en.alibaba.com/) if you want to see the full range. Or reach out directly if you have a specific design in mind. We’re happy to talk through the options.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-
+Or reach out directly if you have a specific design in mind. We’re happy to talk through the options.

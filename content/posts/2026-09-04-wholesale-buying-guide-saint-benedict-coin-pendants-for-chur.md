@@ -72,4 +72,3 @@ If this pendant fills a gap in your current catalog, the practical move is to se
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Buying Guide: Saint Benedict Coin Pendants for Churches and Retailers** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/catholic-saint-benedict-coin-pendant-stainless-steel-round-saint-benedict-of-nursia-15mm15mm-jewelry-accessories-wholesale)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

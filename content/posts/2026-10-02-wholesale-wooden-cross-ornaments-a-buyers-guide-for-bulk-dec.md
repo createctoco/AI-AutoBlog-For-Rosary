@@ -66,4 +66,3 @@ Send Mecrt your target quantity, finish preference, and packaging requirements t
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Wooden Cross Ornaments: A Buyer's Guide for Bulk Decor** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/wholesale-wooden-cross-ornament-large-vintage-home-desktop-decor-easter-decoration-tabletop-craft-gift)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

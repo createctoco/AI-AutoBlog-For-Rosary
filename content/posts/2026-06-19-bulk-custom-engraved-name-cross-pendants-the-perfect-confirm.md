@@ -46,7 +46,7 @@ Let’s be honest. Confirmation gifts are a pain to get right.
 
 You want something meaningful. Something that lasts. But you also have a budget and a deadline. And if you’re ordering for a whole parish or a school group, you need consistency — not a mix of random styles from different suppliers.
 
-We’ve been making rosaries and [religious gifts](/categories/catholic-gifts/) for years. Our Alibaba store (https://mecrt.en.alibaba.com/) sees a lot of repeat orders for confirmation season. And one item keeps coming up again and again: the custom engraved name cross pendant.
+We’ve been making rosaries and [religious gifts](/categories/catholic-gifts/) for years. And one item keeps coming up again and again: the custom engraved name cross pendant.
 
 Not every supplier does this well. Some use cheap metal that tarnishes in months. Others can’t handle bulk orders with individual names. We do things differently.
 
@@ -72,7 +72,7 @@ We also offer different chain lengths. 18 inches for teens. 20 inches for adults
 
 Here’s something we noticed. A lot of [confirmation gift sets](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/) include both a cross pendant and a rosary. Makes sense. They complement each other.
 
-Our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) are a common pairing. These are real solid wood, not that plastic imitation stuff you see on cheap imports. Each bead is hand-carved and polished. The 8mm size? That’s our best seller. 10mm comes close second.
+These are real solid wood, not that plastic imitation stuff you see on cheap imports. Each bead is hand-carved and polished. The 8mm size? That’s our best seller. 10mm comes close second.
 
 We can do Peruvian knot or flat knot — up to you. Some customers want the rosary to match the pendant style. Others don’t care. But if you’re ordering a bulk confirmation package, we can bundle them together.
 
@@ -88,7 +88,7 @@ Honestly, the 12-piece minimum is great for small groups or individual churches 
 
 ### A Real Example from Last Year
 
-A diocese in Texas ordered 2,000 custom cross pendants for their confirmation retreat. Each one had a different saint name. They also ordered 2,000 of our [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) to go with them.
+A diocese in Texas ordered 2,000 custom cross pendants for their confirmation retreat. Each one had a different saint name.
 
 The challenge? They needed everything in 6 weeks. We delivered in 5.
 
@@ -100,7 +100,7 @@ That’s the kind of relationship we build. Not just a transaction. A partnershi
 
 We offer several cross styles. Latin cross. Celtic cross. Byzantine cross. For confirmation, the Latin cross is the most common. Simple. Recognizable. Works with any outfit.
 
-Some customers ask for a crucifix instead. We have those too. Check out our [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) — it’s a popular choice for confirmation gifts.
+Some customers ask for a crucifix instead. We have those too.
 
 The key is the engraving. A plain cross is fine. But a cross with a name? That’s personal. That’s memorable.
 
@@ -112,7 +112,7 @@ We don’t hide pricing. If you’re a wholesale buyer, you want numbers. Here�
 - **In-stock pendants:** MOQ 12 pieces. Cheaper per piece the more you buy.
 - **Bundles with rosaries:** We can quote you a package price. Usually saves 10-15% compared to buying separately.
 
-For rosaries, our [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) is a nice option for confirmation. Smaller beads, lighter weight. Good for younger recipients.
+Smaller beads, lighter weight. Good for younger recipients.
 
 ### A Note on Quality Control
 
@@ -126,7 +126,7 @@ We’ve been at this for years. Our factory knows what works. And we stand behin
 
 Cross pendants aren’t the only confirmation gift people order. Scapulars are making a comeback, especially in traditional parishes.  
 
-We make [Catholic Scapulars Worship Embroidery Liturgical Stole](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) — hand-embroidered, with custom colors and designs. Some churches order scapulars and cross pendants together as a set.
+Some churches order scapulars and cross pendants together as a set.
 
 Not every supplier offers both. We do.
 
@@ -136,18 +136,6 @@ If you’re sourcing bulk custom engraved name cross pendants for confirmation g
 
 We’ve done it. Thousands of times. And we’re happy to do it for you.
 
-Check out our Alibaba store (https://mecrt.en.alibaba.com/) or reach out directly. We’ll give you a quote, a timeline, and straight talk about what works.
+We’ll give you a quote, a timeline, and straight talk about what works.
 
 Because at the end of the day, these are gifts for young people starting their faith journey. They deserve something real.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-

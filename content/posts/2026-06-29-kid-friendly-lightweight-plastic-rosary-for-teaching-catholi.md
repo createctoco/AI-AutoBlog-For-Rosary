@@ -113,15 +113,12 @@ For teaching purposes, we recommend **8mm plastic**. It’s our best seller for 
 
 ## Where to Find Them
 
-We keep a range of kid-friendly rosaries on our [Alibaba store](https://mecrt.en.alibaba.com/). Stock items ship fast — MOQ as low as 12 pieces. If you need custom packaging or your parish logo, that’s 1200 pieces minimum. But the pricing gets better the more you order.
+Stock items ship fast — MOQ as low as 12 pieces. If you need custom packaging or your parish logo, that’s 1200 pieces minimum. But the pricing gets better the more you order.
 
 Here are a few links to get you started:
 
-- [8mm and 10mm Catholic Rosary Prayer Beads](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) — our core lineup
-- [Catholic Rosary Necklace with Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) — wearable style, good for older kids
-- [Rose Fragrance Wooden Bead 6mm Holy Rosary](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) — if you want something special, these are scented. Kids love them.
 
-We’re also happy to do custom samples. Just reach out through Alibaba and tell us what you need.
+We’re also happy to do custom samples.
 
 ## One Last Thought
 
@@ -132,15 +129,3 @@ We’ve seen it happen. A kid gets a plastic rosary in bright blue. Suddenly, th
 That’s why we make these. Not because they’re fancy. Because they work.
 
 And if you’re a buyer — whether for a school, a parish, or a religious goods store — we’d love to help you get the right product for your kids. Just tell us the size, the color, the quantity. We’ll handle the rest.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-

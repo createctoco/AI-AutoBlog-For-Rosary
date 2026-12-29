@@ -68,4 +68,3 @@ This ornament is the kind of inventory that moves quietly but steadily through g
 ## Request a Wholesale Quote
 
 Interested in sourcing **A Buyer's Guide to Vintage Metal Cross Table Ornaments for Wholesale** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/mecrt-cross-of-jesus-catholicism-christianity-vintage-gold-silver-metal-cross-table-ornaments-for-souvenirs-birthday-craft-gift)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

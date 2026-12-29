@@ -66,4 +66,3 @@ Request a quote with your target quantities and note which customization levers 
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Buying Guide: 18K Gold Stainless Steel Scripture Cross Necklace** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/igh-polished-stainless-steel-unisex-vintage-strand-statement-necklace-plated-with-18k-gold-bible-scripture-cross-pendant-jewelry)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

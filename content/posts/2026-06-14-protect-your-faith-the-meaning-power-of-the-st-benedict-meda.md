@@ -58,13 +58,13 @@ We’ve been producing Catholic religious goods long enough to know what irks bu
 
 Our St Benedict medals are die-struck, not cast. That means the details are sharp — the cross, the letters, the image of St Benedict holding the cross and the Rule. The finish is uniform. No rough edges.
 
-And here’s something we’re proud of: we can match the medal to a rosary. Say you’re ordering our [8mm or 10mm wooden rosary beads](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) — we’ll put a St Benedict centerpiece or crucifix on it. Same metal tone, same finish. Makes the set look intentional.
+And here’s something we’re proud of: we can match the medal to a rosary. Same metal tone, same finish. Makes the set look intentional.
 
 ### Real Wood, Real Craft — Not Plastic
 
 A lot of our rosaries use real solid wood. We’re talking natural beechwood, olive wood, sometimes rosewood. Not resin, not plastic imitation. Each bead is hand-carved and polished. You can feel the grain.
 
-We’ve got a [rose fragrance wooden bead rosary](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) that’s been very popular for [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/). The scent is subtle, not chemical. People like that.
+The scent is subtle, not chemical. People like that.
 
 If you’re pairing a St Benedict medal with a wooden rosary, the contrast works well — dark medal, light wood. Or silver medal, dark wood. We can do both.
 
@@ -107,7 +107,7 @@ Either way, we don’t use glue. The knots hold the beads. That’s how it shoul
 
 Practical use? People wear it around the neck. They attach it to a rosary. They put it in a car or on a doorframe.
 
-We sell a lot of [St Benedict crucifix pendants](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) — the cross itself has the medal embedded. That’s a two-in-one devotional. Very popular for baptism gifts and first communion.
+That’s a two-in-one devotional. Very popular for baptism gifts and first communion.
 
 For funerals, we see St Benedict medals pinned to the pall or placed in the casket. Some families request them as memorial keepsakes.
 
@@ -117,7 +117,7 @@ We’re a factory. We don’t add middleman margins.
 
 If you order 1200 pieces, you’re getting factory-direct pricing. If you order 5000, it’s even better. The more you buy, the less per piece. That’s just how it works.
 
-We also offer mixed containers — you can combine St Benedict pendants with rosaries, scapulars, crucifixes, whatever. We’ve got a [scapular line](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) that pairs nicely with the medal sets.
+We also offer mixed containers — you can combine St Benedict pendants with rosaries, scapulars, crucifixes, whatever.
 
 ### What We Don’t Do
 
@@ -127,20 +127,8 @@ We also don’t use cheap metal alloys that turn green. Our medals are brass or 
 
 ### Final Thoughts
 
-If you’re looking for St Benedict medal pendants — as a standalone item or paired with a rosary — check out our [Jesus cross pendant rosary](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html). It’s a good example of how we combine the medal with a full rosary set.
+It’s a good example of how we combine the medal with a full rosary set.
 
-We’re on Alibaba at [mecrt.en.alibaba.com](https://mecrt.en.alibaba.com/). Reach out anytime. We’ll send you samples, talk about your MOQ, and figure out what works for your parish or store.
+Reach out anytime. We’ll send you samples, talk about your MOQ, and figure out what works for your parish or store.
 
 No pressure. Just good Catholic goods.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-

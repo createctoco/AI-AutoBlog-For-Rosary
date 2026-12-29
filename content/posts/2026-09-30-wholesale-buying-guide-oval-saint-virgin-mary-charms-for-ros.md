@@ -78,4 +78,3 @@ Treat this as a component decision, not a catalog pick. If your rosary kits or b
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Buying Guide: Oval Saint & Virgin Mary Charms for Rosary Making** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/oval-mix-saint-charms-st-virgin-mary-charms-religion-metal-medal-pendant-for-rosary-bracelet-making)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

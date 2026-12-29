@@ -68,17 +68,17 @@ Our OEM minimum is 1200 pieces if you want a custom logo. For stock items with n
 
 We also offer two knot styles: Peruvian knot (tight, clean, traditional) and flat knot (softer, more flexible). Most Catholic buyers prefer Peruvian — it holds better over time. But we’ll do flat if you ask.
 
-Here’s one of our best-selling options for Mother’s Day: [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html). Solid wood, handmade, available in multiple finishes.
+Solid wood, handmade, available in multiple finishes.
 
 ---
 
 ### Matching Rosaries with Other Devotional Items
 
-Some wholesale buyers bundle rosaries with scapulars or saint medals. Makes sense — mom gets a complete prayer set. We’ve seen parishes order rosaries alongside [Catholic Scapulars Worship Embroidery Liturgical Stole](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) for Mother’s Day gift bags.
+Some wholesale buyers bundle rosaries with scapulars or saint medals. Makes sense — mom gets a complete prayer set.
 
-Or pair a rosary with a crucifix necklace. Something like [this Catholic Rosary Crucifix Religious Jewelry](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) works well. Mom gets a rosary for prayer and a crucifix to wear daily.
+Or pair a rosary with a crucifix necklace. Mom gets a rosary for prayer and a crucifix to wear daily.
 
-We’ve also had customers ask for scented wooden beads — rose fragrance, for example. That’s a niche product but it sells surprisingly well. Check out [our Rose Fragrance Wooden Bead 6mm Holy Rosary](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) if that interests you. The 6mm is smaller, but some women prefer dainty beads.
+We’ve also had customers ask for scented wooden beads — rose fragrance, for example. That’s a niche product but it sells surprisingly well. The 6mm is smaller, but some women prefer dainty beads.
 
 ---
 
@@ -97,13 +97,13 @@ One thing we hear a lot: “The rosary needs to feel good in the hand.” That�
 
 ### Why Buy Direct from Our Factory?
 
-We’re on Alibaba — you can browse our full catalog at [our store](https://mecrt.en.alibaba.com/). But here’s what you won’t see in the product description:
+But here’s what you won’t see in the product description:
 
 We’ve been making rosaries for Catholic clients for years. We understand the importance of authenticity. We don’t mix in non-Christian designs. No Buddhist malas. No Islamic tasbih. Just Catholic and Christian religious goods.
 
 Our factory is small enough to care about quality, big enough to handle volume. We’ve shipped to churches in the US, Canada, UK, Australia, Philippines, and beyond.
 
-For Mother’s Day specifically, we recommend [this Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) — it’s a two-in-one gift: rosary and pendant. Moms love that.
+Moms love that.
 
 ---
 
@@ -123,18 +123,6 @@ If we had to pick one product to recommend? The 8mm solid wood rosary with Peruv
 
 That’s what sells. That’s what keeps customers coming back.
 
-You can see more options — including a similar 8-10mm version — [here](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html). Different wood types, different crucifix styles. Take your pick.
+You can see more options — including a similar 8-10mm version — here. Different wood types, different crucifix styles. Take your pick.
 
 Mother’s Day is a big deal for Catholic gift buyers. Don’t wait until the last minute. We’re ready when you are.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-

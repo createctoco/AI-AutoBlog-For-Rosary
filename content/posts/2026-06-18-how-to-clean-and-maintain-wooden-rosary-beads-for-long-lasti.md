@@ -54,7 +54,6 @@ That matters for maintenance. Because real wood needs care. Plastic beads? Wipe 
 
 The 8mm beads? That's our bread and butter. We make a lot of those. The 10mm size comes second. Some people ask for 6mm, but that's small — hard to grip when praying. 12mm? Too chunky for most hands. But hey, you know your customers better than we do.
 
-If you're buying from us, check out our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) — that's the sweet spot.
 
 ### The Golden Rule: Keep Them Dry
 
@@ -102,7 +101,7 @@ Here's what we recommend to church gift shops and parish buyers:
 2. **Not in direct sunlight** — UV light fades wood color over time
 3. **Separate from metal rosaries** — if you store metal and wood together, the metal can scratch the beads
 
-We include a simple pouch with our [Rose Fragrance Wooden Bead 6mm Holy Rosary](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html). That one's popular for confirmations and first communions. The rose scent is natural — it fades over time, but that's normal.
+That one's popular for confirmations and first communions. The rose scent is natural — it fades over time, but that's normal.
 
 ### When to Replace a Wooden Rosary
 
@@ -118,7 +117,7 @@ If you're buying for a parish or ministry, consider ordering extras. Our OEM min
 
 ### One Last Thing About Custom Orders
 
-We often get asked about custom logos. Church names, parish crests, saint images — we can print on the pendant or the packaging. Our [Catholic Rosary Crucifix Religious Jewelry](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) line accepts that.
+We often get asked about custom logos. Church names, parish crests, saint images — we can print on the pendant or the packaging.
 
 A lot of churches order these for baptism gifts or funeral memorials. Makes sense — people want something personal. We've done runs for diocesan conferences too. The 1200-piece MOQ scares some people off, but honestly? Most parishes go through that in a year. Especially for confirmation classes.
 
@@ -128,18 +127,6 @@ Wooden rosaries aren't complicated to maintain. Keep them dry. Wipe them occasio
 
 That's it. Nothing fancy. Just common sense.
 
-If you've got questions about our production process — the hand-carving, the knotting, the wood sourcing — reach out. We're on Alibaba at [MECRT](https://mecrt.en.alibaba.com/). We answer messages ourselves, not some AI chatbot.
+If you've got questions about our production process — the hand-carving, the knotting, the wood sourcing — reach out. We answer messages ourselves, not some AI chatbot.
 
 Your rosaries will last. If they don't, that's on us. We stand by our work.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-

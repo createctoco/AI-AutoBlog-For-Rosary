@@ -72,4 +72,3 @@ If the numbers look right, order a sample set before the volume order. That sing
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Buying Guide: Natural Stone Woven Turquoise Bracelets** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/woven-adjustment-bracelet-fashionable-natural-stone-beaded-woven-turquoise-bracelet-wholesale)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

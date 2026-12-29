@@ -58,13 +58,13 @@ Rose resin is a composite material. We mix natural rose fragrance oil with resin
 
 We had an order last year from a diocese in Texas. They wanted 3,000 pieces for a confirmation retreat. We delivered in 18 days. The pastor called me personally to say the beads didn’t break during shipping. That’s a big deal because cheap resin cracks in cold weather. Our formula includes a plasticizer that keeps the beads flexible. Not many factories do that.
 
-Here’s one of our best-selling models for bulk buyers: the [8-10mm Catholic Rosary Prayer Beads with Rose Fragrance](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html). It comes with a silver-toned crucifix and centerpiece. The beads are 8mm, which is a good size — not too chunky for older hands, not too small for young fingers. We sell these in packs of 50 or 100. Price breaks at 200 units.
+It comes with a silver-toned crucifix and centerpiece. The beads are 8mm, which is a good size — not too chunky for older hands, not too small for young fingers. We sell these in packs of 50 or 100. Price breaks at 200 units.
 
 ### What About the Crucifix? Don’t Forget the Details
 
 A rosary is only as good as its crucifix, right? I’ve seen bulk orders where the beads look great but the crucifix feels cheap — like stamped tin that bends when you press on it. That’s not how we do things.
 
-We use die-cast alloy for our crucifixes, then electroplate with silver or gold. The [Catholic Rosary Crucifix Religious Jewelry Saint Benedict Medal](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) is a popular option for bulk orders. It includes a Saint Benedict medal on the chain, which is a nice touch for parishes that focus on spiritual protection. Some customers ask us to omit the medal and just keep the crucifix. We can do that. Just tell us.
+We use die-cast alloy for our crucifixes, then electroplate with silver or gold. It includes a Saint Benedict medal on the chain, which is a nice touch for parishes that focus on spiritual protection. Some customers ask us to omit the medal and just keep the crucifix. We can do that. Just tell us.
 
 I remember a client from the Philippines who ordered 2,000 of these for a diocesan festival. He wanted the crucifix to have a matte finish, not shiny. We did a sample run of 50 pieces first. He approved. The final order shipped in 21 days. He’s been ordering from us every quarter since 2021. That’s the kind of relationship we aim for.
 
@@ -80,17 +80,17 @@ For bulk orders, we offer two options: pre-strung rosaries or loose beads plus c
 
 Not all buyers want the same thing. That’s why we have a range.
 
-The [Rose Fragrance Wooden Bead 6mm Holy Rosary](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) is a smaller option — 6mm beads. It’s lighter and more portable. Some people wear it as a necklace. We’ve sold these to youth groups and campus ministries. They like the smaller size because it fits in a pocket.
+It’s lighter and more portable. Some people wear it as a necklace. We’ve sold these to youth groups and campus ministries. They like the smaller size because it fits in a pocket.
 
-Then there’s the [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html). This one is designed to be worn as a necklace with a cross pendant that doubles as a rosary center. It’s a bit more modern. We’ve seen demand from younger Catholics — people in their 20s and 30s who want something that doesn’t look like their grandmother’s rosary. Nothing wrong with grandmother’s rosary, but times change.
+This one is designed to be worn as a necklace with a cross pendant that doubles as a rosary center. It’s a bit more modern. We’ve seen demand from younger Catholics — people in their 20s and 30s who want something that doesn’t look like their grandmother’s rosary. Nothing wrong with grandmother’s rosary, but times change.
 
-For those who need something more traditional, the [Catholic Rosary Prayer Beads 8-10mm with Crucifix](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html) is our workhorse. It’s the one we recommend for church pews or gift shops. Simple, durable, affordable. We’ve shipped over 50,000 of these since 2020.
+For those who need something more traditional, the Catholic Rosary Prayer Beads 8-10mm with Crucifix is our workhorse. It’s the one we recommend for church pews or gift shops. Simple, durable, affordable. We’ve shipped over 50,000 of these since 2020.
 
 ### Don’t Forget the Accessories
 
-If you’re ordering rosaries in bulk, you might also want to look at scapulars. They’re often requested together. The [Catholic Scapulars Worship Embroidery Liturgical Stole](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) comes in several colors — brown, black, blue. We can embroider custom text if needed. One parish in Ireland ordered 500 scapulars with the words “Pray for Us Sinners” in gold thread. Took about two weeks extra for production, but they loved the result.
+If you’re ordering rosaries in bulk, you might also want to look at scapulars. They’re often requested together. We can embroider custom text if needed. One parish in Ireland ordered 500 scapulars with the words “Pray for Us Sinners” in gold thread. Took about two weeks extra for production, but they loved the result.
 
-We also stock cords and chains separately. Some buyers prefer to buy components and assemble locally. That’s fine. We support it. Just send us a message on our [Alibaba store](https://mecrt.en.alibaba.com/) with your requirements.
+We also stock cords and chains separately. Some buyers prefer to buy components and assemble locally. That’s fine. We support it.
 
 ### A Quick Word on Pricing and Minimum Orders
 
@@ -104,16 +104,4 @@ Rose resin beads are not a gimmick. They’re a legitimate option for parishes, 
 
 We’re not the biggest factory. We’re not the cheapest. But we’re consistent. We ship on time. We answer emails within 24 hours. If there’s a problem, we fix it. That’s how we’ve been doing it for years.
 
-Check out our [Alibaba store](https://mecrt.en.alibaba.com/) when you get a chance. Browse the rose resin collection. If you see something you like, send us a message. We’ll talk.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-
+Browse the rose resin collection. If you see something you like, send us a message. We’ll talk.

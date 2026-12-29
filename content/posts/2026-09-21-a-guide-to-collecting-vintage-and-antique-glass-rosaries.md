@@ -44,20 +44,8 @@ For wholesale buyers, the collection should be segmented by occasion rather than
 
 If the collection mixes glass with wood, note that our wooden rosaries use natural solid wood rather than plastic or resin imitation wood. The [wooden rosary beads](/posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/) are hand polished. That distinction can matter when a buyer wants a natural material story alongside glass components. It also affects care instructions: glass and wood have different cleaning and storage needs, and the buyer should confirm care guidance for each item.
 
-Our Alibaba store, https://mecrt.en.alibaba.com/, lists rosary and Catholic religious goods for buyers who want to review current formats. Two rosary references to start with are the [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) and the [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html). Use them to compare crucifix styles, bead presentation, and assembly details against your vintage brief.
+Use them to compare crucifix styles, bead presentation, and assembly details against your vintage brief.
 
 ## Next Step: Confirm Item-Level Specifications With Our Team
 
 Do not build a vintage glass rosary collection on assumptions about size, knot type, hardware, or customization. Send your target bead size, preferred crucifix style, cord or chain preference, and packaging needs. If you need custom tags or packaging with a logo, church name, or parish name, confirm OEM eligibility and the 1,200-piece MOQ. If you are testing a smaller quantity, confirm the selected in-stock item and the 12-piece MOQ. Confirm with us which rosary items match your brief and what must be verified item by item before you place an order.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-

@@ -68,4 +68,3 @@ Send Mecrt an inquiry through mecrt.com with your target quantity, packaging req
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Buying Guide: Wood Rosary Necklaces with Catholic Crosses** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/mecrt-perfume-wood-rosary-necklace-catholicism-gift-religious-rosaries-prayer-beads-catholic-cross-red-jewelry-wholesale)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

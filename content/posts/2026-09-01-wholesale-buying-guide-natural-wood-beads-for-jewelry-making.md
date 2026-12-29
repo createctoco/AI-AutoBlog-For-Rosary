@@ -80,4 +80,3 @@ You now have what you need to start a sourcing conversation with Mecrt. Send an 
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Buying Guide: Natural Wood Beads for Jewelry Making** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/natural-wood-beads-jewelry-accessories-pine-round-wooden-loose-beads-diy-handmade-chain-necklace-accessories)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

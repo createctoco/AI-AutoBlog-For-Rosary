@@ -48,4 +48,3 @@ Send your volume requirements, target market, and any customization ideas to Mec
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Buying Guide: Vintage Metal Guadalupe Bell Pendants** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/vintage-small-metal-bell-guadalupe-pendant-for-car-bag-decoration-jewelry-keychain-accessories)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

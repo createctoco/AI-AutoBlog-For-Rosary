@@ -64,4 +64,3 @@ Decide whether you're sampling one piece or pricing a full run, then send that n
 ## Request a Wholesale Quote
 
 Interested in sourcing **8mm Black Hematite Rosary Necklaces: A Church & Wholesale Buying Guide** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/catholic-rosary-necklace-cross-pendant-prayer-counting-prayers-as-they-say-them-black-hematite-rosaries-8mm-beads-jewelry-gift)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

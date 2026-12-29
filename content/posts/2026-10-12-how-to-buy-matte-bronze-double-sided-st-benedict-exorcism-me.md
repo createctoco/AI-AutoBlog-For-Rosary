@@ -50,11 +50,11 @@ A medal order often sits inside a larger religious goods purchase. Parishes and 
 
 Relevant wooden rosaries use natural solid wood rather than plastic or resin imitation wood. The beads are hand polished. Common [rosary bead sizes](/posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/) are 6 mm, 8 mm, 10 mm, and 12 mm, though availability varies by item. For cord rosaries, Peruvian knots and flat knots are available on relevant items; confirm the selected item before ordering. Catholic rosaries may be used for baptism, First Communion, Confirmation, weddings, memorials, daily prayer, and rosary groups, so the same order can serve multiple parish needs.
 
-You can review related items in our Alibaba store at https://mecrt.en.alibaba.com/. Two rosary listings you may review alongside medals are the Catholic Rosary Prayer Beads 8-10mm at https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html and the Catholic Rosary Crucifix Religious Jewelry Saint at https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html. Each listing may have its own size, finish, and packaging variables, so confirm the specification against your medal brief.
+Each listing may have its own size, finish, and packaging variables, so confirm the specification against your medal brief.
 
 ## Next Step: Prepare a Simple Medal Brief
 
-The most efficient next step is to prepare a short brief and send it through our Alibaba store. Include the following:
+Include the following:
 
 - Product type: double-sided St Benedict medal
 - Finish: matte bronze, if that is your requirement
@@ -65,16 +65,4 @@ The most efficient next step is to prepare a short brief and send it through our
 - Customization: if OEM, state the logo, church name, or parish name and the eligible tag or packaging you want to use
 - Sample: request a pre-production sample for approval before the bulk order
 
-Send these details to us through https://mecrt.en.alibaba.com/ and ask us to confirm the exact specification, available finish, and customization eligibility for the item you have selected. That confirmation step prevents mismatches between the product name and the physical piece you receive.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-
+That confirmation step prevents mismatches between the product name and the physical piece you receive.

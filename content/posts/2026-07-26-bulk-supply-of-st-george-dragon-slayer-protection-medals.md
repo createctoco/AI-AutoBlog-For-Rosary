@@ -42,7 +42,7 @@ For OEM orders of **1200 pieces or more**, we can apply a parish name, specific 
 - The outer packaging (velvet pouches, display cards, or boxes)
 
 **Smaller Custom Touches**  
-If your volume is below 1200 but above 12, consider whether a standard medal combined with custom packaging or a prayer card insert meets your needs. While the metal itself cannot be engraved without a die, packaging customization often has a lower effective MOQ. You can also pair the medals with a custom-printed rosary package from the same supplier, such as the [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) or the [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) – both are available from our Alibaba store ([https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/)) and demonstrate our capacity for clear, durable imprinting.
+If your volume is below 1200 but above 12, consider whether a standard medal combined with custom packaging or a prayer card insert meets your needs. While the metal itself cannot be engraved without a die, packaging customization often has a lower effective MOQ.
 
 **Design Considerations for St. George Medals**  
 St. George is most often depicted slaying the dragon, a symbol of good overcoming evil. When choosing a design, consider whether the medal will be worn as a pendant (typically 18–24 mm for adults, but we can confirm dimensions per item), used on a keychain, or included in a prayer kit. We offer Peruvian knots and flat knots for cord-based rosaries that share similar presentation; for medal chains, we can advise which cord or chain is available after you select the item.
@@ -52,7 +52,7 @@ St. George is most often depicted slaying the dragon, a symbol of good overcomin
 A bulk order of St. George medals will involve tradeoffs between cost per unit, delivery speed, and the level of detail you desire. Understanding these tradeoffs helps you avoid surprises.
 
 **Order Size vs. Cost Efficiency**  
-Standard in-stock medals (if available) allow you to order as few as 12 pieces, but you receive the stock design without customization. As the quantity increases toward the OEM MOQ of 1200, the per-unit cost typically drops, and you gain the ability to add your parish identifier. If your need is somewhere in the middle (e.g., 500 pieces), consider whether you can combine multiple items to reach the custom threshold. For example, you could order St. George medals plus a matching wooden rosary like the [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) – the combined quantity might qualify for a single custom run.
+Standard in-stock medals (if available) allow you to order as few as 12 pieces, but you receive the stock design without customization. As the quantity increases toward the OEM MOQ of 1200, the per-unit cost typically drops, and you gain the ability to add your parish identifier. If your need is somewhere in the middle (e.g., 500 pieces), consider whether you can combine multiple items to reach the custom threshold. For example, you could order St.
 
 **Lead Time Variables**  
 We cannot state a universal lead time here because it depends on stock availability, die creation (if custom), and polishing requirements. However, you can expect that:
@@ -67,21 +67,8 @@ Before placing a large order, request a sample of the exact St. George medal you
 
 A bulk purchase of Saint George protection medals is a decision best made with concrete information in hand. Here is how to proceed:
 
-1. **Browse the store** – Visit our Alibaba storefront at [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/) to see current St. George medal listings. If the exact model you need is not displayed, message us with your design reference.
 2. **Request a quotation and sample** – Specify the quantity (even if approximate), whether you need custom branding, and your preferred cord or chain type. We can provide a sample of the stock medal for you to evaluate.
 3. **Confirm production details** – For custom orders, we will share a die-stamping proof or packaging mockup for your approval. Confirm that the **logo or church name** placement matches your expectation, and that the **cord knot style** (Peruvian or flat) is as needed.
 4. **Place your order** – After approval, we will confirm the final lead time and payment terms. In-stock orders of 12+ pieces can move quickly; OEM orders of 1200+ pieces will follow the agreed production schedule.
 
-Contact us directly through the Alibaba store to begin the process. We are ready to help you supply your community with a meaningful reminder of
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-
+We are ready to help you supply your community with a meaningful reminder of

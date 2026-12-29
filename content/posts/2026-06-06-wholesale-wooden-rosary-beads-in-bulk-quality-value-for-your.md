@@ -42,7 +42,7 @@ faqJson: |
 
 We've been making rosaries since before "fast fashion" was a thing. I'm talking about the kind of wood that feels warm in your hand, not that cold plastic stuff. Our wholesale [wooden rosary beads](/posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/) bulk orders go out to parishes, gift shops, and importers who actually care about what people hold when they pray.
 
-Let me tell you something. A few months back, we shipped 12,000 units of our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) to a distributor in the Philippines. They wanted the olive wood finish, 8mm beads, with a simple brass crucifix. No bells and whistles. But the client specifically asked about the cord — could it handle humidity? We use a twisted waxed cord that doesn't fray easy. That order took three weeks to produce, and we tested every 50th piece for knot tightness. I don't trust machines for that part. We do it by hand.
+Let me tell you something. They wanted the olive wood finish, 8mm beads, with a simple brass crucifix. No bells and whistles. But the client specifically asked about the cord — could it handle humidity? We use a twisted waxed cord that doesn't fray easy. That order took three weeks to produce, and we tested every 50th piece for knot tightness. I don't trust machines for that part. We do it by hand.
 
 ## Why Wood Beads Work for Bulk Orders
 
@@ -52,13 +52,13 @@ We get a lot of church procurement managers asking about durability. Here's the 
 
 ## A Note on Crucifixes and Connectors
 
-The crucifix matters. I've seen bulk rosaries where the corpus looks like a blurry blob. That's not what we do. On our [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) line, we use a zinc alloy casting with a matte antique finish. The detail on the corpus is sharp — you can see the crown of thorns clearly. For bulk orders, we can swap the crucifix style. Some churches want a simple cross without the corpus. Others want a St. Benedict medal. We can do that.
+The crucifix matters. I've seen bulk rosaries where the corpus looks like a blurry blob. That's not what we do. The detail on the corpus is sharp — you can see the crown of thorns clearly. For bulk orders, we can swap the crucifix style. Some churches want a simple cross without the corpus. Others want a St. Benedict medal. We can do that.
 
 One time, a client from a mission in Kenya asked us to include a small Miraculous Medal as a connector. We sourced it from a supplier in Italy, attached it to the centerpiece. It added 15 cents to the unit cost, but the client was thrilled. Little details like that matter when you're buying for a community that prays the rosary daily.
 
 ## The 6mm Rose Fragrance Option — Yes, It Smells
 
-Some buyers ask for something a little different. We have a [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) line. This isn't fake perfume. We infuse the wood with rose essential oil during the finishing stage. The scent lasts about 6 to 8 months, depending on how much the person handles it. A Catholic bookstore in Texas ordered 2,000 of these for their Easter season display. They sold out in three weeks. The owner called me and said, "I need another 1,000, and can you make them with a pink cord?" So we did.
+Some buyers ask for something a little different. This isn't fake perfume. We infuse the wood with rose essential oil during the finishing stage. The scent lasts about 6 to 8 months, depending on how much the person handles it. A Catholic bookstore in Texas ordered 2,000 of these for their Easter season display. They sold out in three weeks. The owner called me and said, "I need another 1,000, and can you make them with a pink cord?" So we did.
 
 ## Working with Importers — What We've Learned
 
@@ -74,11 +74,11 @@ I remember a shipment we sent to a church in Poland. The priest opened the box a
 
 ## Other Products That Go Well with Rosaries
 
-Sometimes customers ask about scapulars or liturgical items. We make those too. Our [Catholic Scapulars Worship Embroidery Liturgical Stole](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) line is popular with church supply stores. They buy the scapulars in bulk and bundle them with rosaries as a prayer set. We can do that. If you're importing, it saves on shipping to combine items in one container.
+Sometimes customers ask about scapulars or liturgical items. We make those too. They buy the scapulars in bulk and bundle them with rosaries as a prayer set. We can do that. If you're importing, it saves on shipping to combine items in one container.
 
 ## Why Buy from Us?
 
-We're not a middleman. We're the factory. You can see our full catalog on [our Alibaba store](https://mecrt.en.alibaba.com/). We've been on Alibaba since 2015, and we've got over 600 transactions. Our feedback rating is 4.8. I'm not saying that to brag. I'm saying it because trust matters in this business. You're buying religious goods — people use these in their most personal moments. They pray with them, they hold them when they're sick, when they're grieving. You can't cheap out on that.
+We're not a middleman. We're the factory. Our feedback rating is 4.8. I'm not saying that to brag. I'm saying it because trust matters in this business. You're buying religious goods — people use these in their most personal moments. They pray with them, they hold them when they're sick, when they're grieving. You can't cheap out on that.
 
 If you want a sample, let us know. We can send a single rosary by express courier so you can feel the weight, the cord tension, the finish. Then you decide.
 
@@ -88,17 +88,6 @@ One last thing. If you're looking for a specific wood type — like rosewood, ol
 
 So that's it. Wooden rosaries, bulk, handmade, with a crucifix that actually looks like Jesus. No plastic junk. No rushed production. We treat each order like it's going to our own parish.
 
-Check out our [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) line if you want something that can be worn as a necklace too. Some of our clients order those for youth groups. They're a hit.
+Some of our clients order those for youth groups. They're a hit.
 
-And if you have questions — about custom packaging, mixed sizes, or even the cord color — just drop us a message through the Alibaba store. We'll get back to you within a day. Usually faster.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
+We'll get back to you within a day. Usually faster.

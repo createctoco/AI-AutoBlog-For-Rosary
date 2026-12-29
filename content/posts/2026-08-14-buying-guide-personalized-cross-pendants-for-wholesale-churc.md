@@ -70,4 +70,3 @@ You've got the product picture, the build details, and the questions to ask. The
 ## Request a Wholesale Quote
 
 Interested in sourcing **Buying Guide: Personalized Cross Pendants for Wholesale & Church** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/personalized-creative-necklace-pendant-car-bag-keychain-cross-ornament-pendant)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

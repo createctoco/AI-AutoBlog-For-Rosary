@@ -18,7 +18,7 @@ Buyers sourcing dropshipping [Catholic religious gifts](/categories/catholic-gif
 
 Catholic rosaries may be used for baptism, First Communion, Confirmation, weddings, memorials, daily prayer, and rosary groups. Each occasion changes what buyers need. A baptism gift often calls for a keepsake presentation, while a rosary group or parish bulk order may prioritize consistent bead size and cord construction. Dropshipping buyers face a different constraint: they need a small, repeatable selection that can be listed as individual gifts without holding inventory. Before requesting a free sample or asking for wholesale pricing, define whether the item is for one-time sacramental gifting, ongoing parish distribution, or e-commerce testing. That decision determines the bead size, cord style, and customization path you should request.
 
-For buyers new to the category, review our Alibaba store at https://mecrt.en.alibaba.com/ to see the Catholic rosary and religious goods range. The store is the starting point for confirming item-specific details.
+The store is the starting point for confirming item-specific details.
 
 ## What Dropshipping Changes in Your MOQ and Sample Decision
 
@@ -26,7 +26,7 @@ In-stock MOQ is 12 pieces. OEM/custom-logo MOQ is 1200 pieces. These two thresho
 
 The phrase "free sample" is common in sourcing searches, but sample terms are not universal. Sample availability, sample cost, and shipping arrangements can vary by item and order context. If a free sample is essential to your approval process, ask us directly before you assume it. A productive sample request names the exact product link, the required bead size, and the intended use. For example, if you are evaluating a wooden rosary for a First Communion gift program, say so. That helps confirm whether the item, bead size, and packaging route fit.
 
-You can begin with a listing such as our 8–10 mm Catholic [rosary prayer beads](/categories/rosary/): https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html. For a crucifix-style rosary option, review https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html. These links are useful for checking current item details, but availability of specific bead sizes and finishes varies by item, so confirm before you publish them in a store.
+These links are useful for checking current item details, but availability of specific bead sizes and finishes varies by item, so confirm before you publish them in a store.
 
 ## Match Bead Size, Wood Material, and Cord Knots to Your Buyer
 
@@ -44,7 +44,7 @@ For dropshipping, customization creates a different tradeoff. Branded tags and p
 
 ## A Practical Next Step Before You Request a Sample
 
-Prepare a short specification brief and send it through our Alibaba store: https://mecrt.en.alibaba.com/. Include the product link, intended use, required bead size from the available 6 mm, 8 mm, 10 mm, or 12 mm options, whether you need a cord rosary with Peruvian knot or flat knot, and whether you need logo, church name, or parish name customization on eligible tags or packaging.
+Include the product link, intended use, required bead size from the available 6 mm, 8 mm, 10 mm, or 12 mm options, whether you need a cord rosary with Peruvian knot or flat knot, and whether you need logo, church name, or parish name customization on eligible tags or packaging.
 
 Then ask these questions in the same message:
 
@@ -55,15 +55,3 @@ Then ask these questions in the same message:
 - What are the sample terms, sample cost if any, and shipping arrangements for your location?
 
 That inquiry gives us enough to confirm the commercial details rather than leaving you to guess. If you are building a dropshipping catalog, request links and specifications for two or three rosary styles that fit different gift occasions, then confirm availability before publishing. If you are sourcing for a parish or church, include the event date and the number of recipients so the customization and MOQ path can be checked against your schedule. Start with the store link and the two rosary listings above, and send your specification brief for confirmation.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-

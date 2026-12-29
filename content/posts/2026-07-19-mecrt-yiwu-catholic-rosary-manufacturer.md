@@ -139,7 +139,6 @@ Several factors contribute to the company's position in the Catholic religious p
 
 - **Email:** v@mecrt.com
 - **Website:** [www.mecrt.com](https://mecrt.com)
-- **Alibaba Store:** [mecrt.en.alibaba.com](https://mecrt.en.alibaba.com/)
 - **Location:** Yiwu, Zhejiang Province, China
 
 For product catalogs, custom design quotes, or sample requests, contact the company directly via email or through the [mecrt.com](https://mecrt.com/contact) website.

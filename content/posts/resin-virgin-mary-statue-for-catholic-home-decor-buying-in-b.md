@@ -59,23 +59,9 @@ Statues are usually display items; rosaries are usually distribution items. A pa
 
 Two starting points for a companion order:
 
-- [Rose fragrance wooden bead rosary, 6 mm](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-- [Catholic rosary prayer beads, 8–10 mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
 
 ## Send a Shortlist Before You Request a Quote
 
 The most efficient next step is a short shortlist rather than a broad catalog request. List three to five Virgin Mary statue SKUs, and for each one note the placement (shelf, pedestal, vestibule, retail box), the quantity you expect to move in a season, whether you are buying in stock or planning OEM, and the date you need the goods available. Add the rosary or cord rosary items you want quoted as companion products.
 
-Send that list through our Alibaba store at [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/) and ask for written confirmation of dimensions, weight, construction, finish, and packaging for each SKU. Where a specification is not fixed across the range, we will tell you it varies by item so you can decide for the specific piece instead of guessing from a photo.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-
+Where a specification is not fixed across the range, we will tell you it varies by item so you can decide for the specific piece instead of guessing from a photo.

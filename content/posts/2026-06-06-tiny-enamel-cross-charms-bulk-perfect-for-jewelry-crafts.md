@@ -60,9 +60,9 @@ Here’s something else. The loop size matters more than people think. Too small
 
 ### The Connection to Our Full Rosary Line
 
-I realize you’re here for the charms, but let me mention something relevant. These same enamel crosses are used on some of our premium rosaries. Take a look at this [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) – it uses a slightly larger version of the same enamel style. The difference is mostly in the size and the bail attachment. The charm version is smaller, lighter, designed for bulk crafting.
+I realize you’re here for the charms, but let me mention something relevant. These same enamel crosses are used on some of our premium rosaries. The difference is mostly in the size and the bail attachment. The charm version is smaller, lighter, designed for bulk crafting.
 
-If you’re buying charms for a church event or a fundraiser, you might also want to look at our [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html). That one’s a pendant, not a charm, but the enamel work is the same process. Same factory. Same quality control.
+That one’s a pendant, not a charm, but the enamel work is the same process. Same factory. Same quality control.
 
 I’ve got a photo on my phone from a customer in Kenya. She took 2,000 of our enamel crosses and made them into keychains for a youth conference. They gave them out to 500 attendees. The colors matched their event theme – purple and silver. She said they were a hit. I keep that photo because it reminds me that these small pieces end up in people’s hands, in pockets, on backpacks. They’re not just inventory.
 
@@ -76,7 +76,7 @@ Another thing – lead time. Right now, we’re running about 15 working days fo
 
 ### One More Product to Check
 
-If you’re stocking up on religious goods, you might as well look at our [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html). It’s a different style – more of a traditional pendant – but it’s made in the same facility. I just think it’s smarter to combine orders. Saves on shipping. Saves on time.
+It’s a different style – more of a traditional pendant – but it’s made in the same facility. I just think it’s smarter to combine orders. Saves on shipping. Saves on time.
 
 We’ve got a customer in Italy who orders enamel charms and this pendant together every quarter. He runs a religious gift shop in Rome. Tourists buy them. Locals buy them. He told me the markup is decent because the quality justifies the price. I can’t argue with that.
 
@@ -84,20 +84,8 @@ We’ve got a customer in Italy who orders enamel charms and this pendant togeth
 
 If you’re sourcing tiny enamel cross charms for jewelry craft, church events, or wholesale distribution, we can handle it. We’ve done 50,000-piece orders. We’ve done 500-piece sample runs. We don’t turn down small orders, but we’re built for volume.
 
-Check out our [Alibaba store](https://mecrt.en.alibaba.com/) if you want to browse. Or just send us a message with your quantity and color. I’ll give you a real quote, not some inflated number we plan to negotiate down. I hate that game.
+Or just send us a message with your quantity and color. I’ll give you a real quote, not some inflated number we plan to negotiate down. I hate that game.
 
 One last thing – we’re Catholic. Not in a fake, marketing way. The owner’s family has been making rosaries for three generations. We understand the meaning behind these objects. That matters when you’re buying for a church or a ministry. You’re not just getting product. You’re getting something made by people who respect what it represents.
 
 That’s it. If you’ve got questions, ask. I’ll answer directly, no sales script.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-

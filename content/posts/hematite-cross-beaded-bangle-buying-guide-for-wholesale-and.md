@@ -78,4 +78,3 @@ Send Mecrt an inquiry with your target quantity, packaging preference, and desti
 ## Request a Wholesale Quote
 
 Interested in sourcing **Hematite Cross Beaded Bangle Buying Guide for Wholesale and Church Buyers** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/trendy-fashion-unisex-hematite-cross-gold-silver-beaded-adjustable-bangles-black-ironstone-beads-bracelet-couple-gift)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

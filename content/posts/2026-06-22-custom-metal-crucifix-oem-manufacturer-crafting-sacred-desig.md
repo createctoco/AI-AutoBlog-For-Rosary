@@ -58,7 +58,7 @@ Nobody likes surprises when ordering custom religious goods. Here's the honest b
 
 For a custom metal crucifix — new mold, your design, your specs — the MOQ starts around 500-1000 pieces per SKU. That sounds like a lot, but think about it: one parish order for 200 rosary kits, each with a crucifix, that's 200 pieces right there. A diocesan gift shop chain? They'll move through 500 in a season easily.
 
-If you're just looking for our existing crucifix designs with your logo on the packaging or a small engraved plate, we can work with lower minimums. Our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) line, for example, comes with a metal crucifix already attached. You can order as few as 12 pieces for stock items. Add your church name on the card insert, and you're set.
+If you're just looking for our existing crucifix designs with your logo on the packaging or a small engraved plate, we can work with lower minimums. You can order as few as 12 pieces for stock items. Add your church name on the card insert, and you're set.
 
 But if you want a fully custom cruciform shape? Different story. That requires tooling investment.
 
@@ -68,7 +68,7 @@ We've tested a lot of metals over the years. Here's what sticks:
 
 **Brass** is the most popular for crucifixes that need to look traditional. It takes plating well — gold, silver, antique bronze. Holds detail on the corpus. Doesn't tarnish as fast as cheap zinc.
 
-**Zinc alloy** is lighter. Good for rosary crucifixes where weight matters. We do a lot of zinc alloy crucifixes on our [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) line. It's cost-effective and still feels solid.
+**Zinc alloy** is lighter. Good for rosary crucifixes where weight matters. It's cost-effective and still feels solid.
 
 **Stainless steel** — people ask for it because it's durable. But it's harder to cast fine detail on a small corpus. We recommend it for larger wall crosses, not rosary-sized pieces.
 
@@ -94,7 +94,7 @@ We've had parishes panic because they forgot to order [confirmation gifts](/post
 
 ### The Rosary Connection
 
-Most custom metal crucifixes end up on rosaries. That's just the reality. People want a matching set — the crucifix, the centerpiece, sometimes even the beads. Our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html) line lets you choose the crucifix style separately. So if you're doing a custom metal crucifix, we can pair it with our wooden or glass beads.
+Most custom metal crucifixes end up on rosaries. That's just the reality. People want a matching set — the crucifix, the centerpiece, sometimes even the beads. Our Catholic Rosary Prayer Beads 8-10mm line lets you choose the crucifix style separately. So if you're doing a custom metal crucifix, we can pair it with our wooden or glass beads.
 
 We had a client from a cathedral gift shop who wanted an antique brass crucifix on a dark wood rosary. We matched the metal finish to the wood tone. Sold out in two months. They reordered triple.
 
@@ -132,20 +132,8 @@ We've done logos for dioceses, convents, pilgrimage sites, and individual parish
 
 ### One Last Thing
 
-You can browse our full range on [our Alibaba store](https://mecrt.en.alibaba.com/). We keep product pages updated with current specs and pricing. If you see something close to what you want, reach out. We can usually modify an existing design faster than starting from scratch.
+We keep product pages updated with current specs and pricing. If you see something close to what you want, reach out. We can usually modify an existing design faster than starting from scratch.
 
 Custom metal crucifixes aren't the cheapest option. But for churches and religious goods stores that want something lasting — something that won't break or tarnish in a year — they're the right call. We've been doing this long enough to know what works. And what doesn't.
 
 If you've got a project in mind, just ask. We'll tell you if it's feasible, what it'll cost, and how long it'll take. No fluff, just answers.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-

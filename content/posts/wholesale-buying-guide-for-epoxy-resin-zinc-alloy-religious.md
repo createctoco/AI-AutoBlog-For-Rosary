@@ -64,4 +64,3 @@ Treat this charm as a basket-builder, not a hero SKU — the piece that fills th
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Buying Guide for Epoxy Resin Zinc Alloy Religious Keychains** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/car-bag-keychain-pendant-necklace-jewelry-epoxy-resin-zinc-alloy-picture-journey-chris-figure-small-accessories)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

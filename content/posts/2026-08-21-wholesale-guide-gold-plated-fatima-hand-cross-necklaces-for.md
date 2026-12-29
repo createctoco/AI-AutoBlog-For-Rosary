@@ -70,4 +70,3 @@ Grab a sample, confirm your specifications, and get a quote on the table — tha
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Guide: Gold-Plated Fatima Hand Cross Necklaces for Church** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/mecrt-fatima-hasam-hand-necklace-gold-plated-stainless-steel-round-beaded-chain-religious-cross-design-for-men-women-as-gift)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

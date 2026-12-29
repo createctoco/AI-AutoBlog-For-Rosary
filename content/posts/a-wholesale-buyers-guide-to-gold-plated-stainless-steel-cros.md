@@ -64,4 +64,3 @@ Request a sample and a volume quote together, and include your packaging and log
 ## Request a Wholesale Quote
 
 Interested in sourcing **A Wholesale Buyer’s Guide to Gold-Plated Stainless Steel Cross Necklaces** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/catholicism-religious-jewelry-gold-plated-stainless-steel-cross-necklace-gold-plated-for-gifts)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

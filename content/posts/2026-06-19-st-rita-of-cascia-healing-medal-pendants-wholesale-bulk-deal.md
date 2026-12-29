@@ -64,7 +64,7 @@ The 8mm size? That's our best seller by a wide margin. 10mm comes close second. 
 
 Here's a sales tip: pair the St. Rita medal with a matching rosary. Catholics love that.
 
-We have a [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) that works perfectly with a St. Rita centerpiece. The wood tones complement the medal nicely. Or if you want something more ornate, check out our [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) — it's got a detailed crucifix that matches the medal's craftsmanship.
+Rita centerpiece. The wood tones complement the medal nicely.
 
 We can do the knotwork however you want. Peruvian knot or flat knot — doesn't matter to us. Some customers prefer the clean look of flat knots. Others like the traditional Peruvian style. We'll set up the production line accordingly.
 
@@ -82,9 +82,9 @@ One customer — a parish gift shop in Texas — ordered 50 St. Rita medals for 
 
 People who love St. Rita don't stop at medals. They buy rosaries. They buy scapulars. They buy prayer cards.
 
-We've got a [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) that works as a daily wear piece. And for something unique, try our [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) rosary — the beads have a subtle rose scent. St. Rita is often associated with roses. See the connection?
+St. Rita is often associated with roses. See the connection?
 
-We also make [Catholic Scapulars Worship Embroidery Liturgical Stole](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) — good for [parish supply orders](/posts/2026-06-05-bulk-church-supply-orders-save-on-religious-items-for-your-c/). Some buyers combine these with medals for a complete St. Rita gift set.
+Some buyers combine these with medals for a complete St. Rita gift set.
 
 ### Practical Advice for Your Order
 
@@ -96,7 +96,7 @@ And please — if you want a specific knot style or a particular finish on the m
 
 ### We've Been Doing This a While
 
-Our Alibaba store — [mecrt.en.alibaba.com](https://mecrt.en.alibaba.com/) — has been up for years. Thousands of orders shipped. Catholic buyers from five continents.
+Thousands of orders shipped. Catholic buyers from five continents.
 
 We're not a middleman. We're the factory. When you email us, you're talking to the people who actually make the stuff. That means faster response times, better pricing, and no "let me check with production" runaround.
 
@@ -109,15 +109,3 @@ Give them something worth holding.
 Check out our product listings. Ask us questions. We're happy to send samples — just pay shipping. And if you're near our facility, you're welcome to visit and see how we work.
 
 The Catholic goods market is steady. People always need rosaries, medals, scapulars. Make sure you're buying from people who take the work seriously.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-

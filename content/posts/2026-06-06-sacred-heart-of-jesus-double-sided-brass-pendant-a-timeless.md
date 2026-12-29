@@ -59,7 +59,7 @@ We had a client from a Catholic bookstore chain in the Philippines who originall
 
 ### The Crucifix That Matches
 
-If you’re stocking pendants, you probably need matching crucifixes too. We make a [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) that pairs well with this Sacred Heart. Same brass alloy, same hand-polish. We’ve had customers buy them together for [confirmation gift sets](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/). The cross is 50mm tall, so it’s not dwarfed by the pendant.
+If you’re stocking pendants, you probably need matching crucifixes too. Same brass alloy, same hand-polish. We’ve had customers buy them together for [confirmation gift sets](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/). The cross is 50mm tall, so it’s not dwarfed by the pendant.
 
 Oh, and don’t get me started on the “Saint” part of that listing. That’s actually a small St. Benedict medal attached to the crucifix. Some buyers use it as a standalone pendant, but most combine it with the Sacred Heart for a full set. We ship them boxed or bulk — your call.
 
@@ -69,19 +69,19 @@ Brass is tricky. It’s a living metal. It oxidizes, it darkens, it develops cha
 
 We had a priest from Ireland once tell me, “The antique finish reminds me of the old monstrances in my grandfather’s church.” That’s exactly the vibe. But if you need bright and shiny for a first communion batch, we can do that too. Just mention it in the order notes.
 
-Speaking of orders, our minimum is usually 50 pieces per design. But if you’re a small parish or a mission store, email us. We can sometimes split a batch. We’re not a faceless factory. We’re a family operation that’s been making Catholic goods since 2009. Our Alibaba store is at [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/) — you can see the full catalog there.
+Speaking of orders, our minimum is usually 50 pieces per design. But if you’re a small parish or a mission store, email us. We can sometimes split a batch. We’re not a faceless factory. We’re a family operation that’s been making Catholic goods since 2009.
 
 ### What Else Fits With This Pendant?
 
-If you’re building a wholesale order, think about the whole kit. A pendant needs a chain. We’ve got a [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) that comes with a stainless steel chain already attached. Some buyers just buy the chain and add our Sacred Heart pendant separately. Works fine.
+If you’re building a wholesale order, think about the whole kit. A pendant needs a chain. Some buyers just buy the chain and add our Sacred Heart pendant separately. Works fine.
 
-For rosaries, we produce an 8-10mm bead set that’s popular with churches — check out the [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html). The beads are glass, not plastic. The centerpiece is where you’d put the Sacred Heart pendant. We’ve done custom combos where the pendant replaces the standard Miraculous Medal. Looks sharp.
+The beads are glass, not plastic. The centerpiece is where you’d put the Sacred Heart pendant. We’ve done custom combos where the pendant replaces the standard Miraculous Medal. Looks sharp.
 
-And if you’re doing a big liturgical order, don’t sleep on the [Catholic Scapulars Worship Embroidery Liturgical Stole](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html). We make those too. One buyer in Brazil ordered 300 scapulars and 200 Sacred Heart pendants in the same shipment. Saved on freight, and they sold as a set during a parish mission.
+We make those too. One buyer in Brazil ordered 300 scapulars and 200 Sacred Heart pendants in the same shipment. Saved on freight, and they sold as a set during a parish mission.
 
 ### One Thing About Pricing
 
-I’ll be straight with you. Our double-sided Sacred Heart pendant isn’t the cheapest on Alibaba. You can find brass pendants for 50 cents each from some suppliers. But those are usually cast from zinc alloy with a brass plating. They look good for a month, then the plating wears off and you get a gray lump.
+I’ll be straight with you. You can find brass pendants for 50 cents each from some suppliers. But those are usually cast from zinc alloy with a brass plating. They look good for a month, then the plating wears off and you get a gray lump.
 
 Ours are solid brass. The price reflects the material cost and the handwork. For a wholesale order of 500 pieces, you’re looking at around $1.80 to $2.50 per piece depending on finish and packaging. If you need 1,000 or more, we can negotiate. We’ve done bulk deals for $1.40 per pendant for a 5,000-piece order to a Catholic goods distributor in Poland. That’s real.
 
@@ -91,16 +91,4 @@ Look, we’re not trying to be the biggest Catholic goods factory in the world. 
 
 If you’re a wholesale buyer, an importer, or a church procurement person, reach out. We’ll send you a sample. You can drop it, scrape it, or just hold it. See if it feels right. I bet it will.
 
-Our Alibaba store is open 24/7: [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/). Or just message us direct. We respond faster than you’d expect from a factory. Because we’re the ones typing the replies.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-
+Or just message us direct. We respond faster than you’d expect from a factory. Because we’re the ones typing the replies.

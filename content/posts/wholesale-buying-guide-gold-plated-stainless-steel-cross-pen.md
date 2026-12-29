@@ -54,4 +54,3 @@ Before you place a bulk order, request a physical sample and confirm the pendant
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Buying Guide: Gold-Plated Stainless Steel Cross Pendant Necklaces** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/mecrt-stainless-steel-cross-pendant-necklace-for-men-and-women-gold-plated-for-gift-wholesale-jewelry)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

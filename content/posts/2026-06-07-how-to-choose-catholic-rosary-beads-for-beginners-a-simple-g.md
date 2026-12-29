@@ -90,7 +90,6 @@ We can put your **church name, parish name, or custom logo** on the packaging �
 
 For our **in-stock items**, you can start much smaller — just 12 pieces. Perfect for trying out a style before committing to a big order. Buy more, pay less. That’s how it works.
 
-[Check out our in-stock rosaries here — 8mm and 10mm options ready to ship.](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
 
 ### When Do People Use These?
 
@@ -108,7 +107,6 @@ Not all crucifixes are the same. I know, sounds obvious. But beginners often don
 
 We offer a range of crucifixes — from simple pewter to more detailed brass or wood carvings. Some have a Saint Benedict medal attached. Some don’t. If you’re ordering wholesale, just tell us what you want. We can match the metal finish to the beads.
 
-[Here’s a rosary with a detailed crucifix and Saint medal — very popular for Confirmation gifts.](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
 
 ### One More Thing About Wood Types
 
@@ -122,7 +120,7 @@ We hand-polish every bead. That’s the difference.
 
 Some people want a rosary they can wear. That’s fine — just make sure the chain or cord is long enough. Our standard rosary is about 20-22 inches. For a necklace, you might want something longer.
 
-We make rosary necklaces too. [This one has a cross pendant and wood beads — practical for daily wear.](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
+We make rosary necklaces too.
 
 ### Quick Tips for Wholesale Buyers
 
@@ -136,7 +134,6 @@ If you’re importing for a store or a parish:
 
 We’ve been doing this a long time. We know what moves and what doesn’t.
 
-[See our full range of rosaries and religious items on Alibaba.](https://mecrt.en.alibaba.com/)
 
 ### The Bottom Line
 
@@ -146,22 +143,8 @@ We do all of that. Every day.
 
 If you’ve got questions, ask. We don’t bite. And we don’t use sales scripts — we just tell you how it is.
 
-[Here’s another popular option — rose fragrance wood beads, 6mm, great for kids or travel.](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
 
-[And if you need scapulars or liturgical items to go with the rosaries, we’ve got those too.](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
 
 ---
 
 Hope this helps you pick the right rosary. For yourself, for your church, for your customers. A good rosary lasts a lifetime. Might as well get it right the first time.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-

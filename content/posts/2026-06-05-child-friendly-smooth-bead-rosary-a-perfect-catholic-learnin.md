@@ -58,11 +58,11 @@ So we started experimenting. What if we made beads out of a softer wood? What if
 
 We went through about 20 prototypes before we got it right. The final version used 6mm beads — small enough for little fingers, but large enough to feel substantial. We sanded each bead individually to make sure there were no rough edges. And we switched to a durable, tangle-resistant cord that could survive being stuffed in a backpack or a pocket.
 
-One of our best sellers now is this [rose fragrance wooden bead rosary](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html). It smells like flowers, which kids love, and the beads are so smooth they almost feel like polished stones. We had a nun from Texas order 200 of them for her first communion class. She told me the kids actually fight over who gets to hold it during prayer time. That’s the kind of feedback that keeps us going.
+It smells like flowers, which kids love, and the beads are so smooth they almost feel like polished stones. We had a nun from Texas order 200 of them for her first communion class. She told me the kids actually fight over who gets to hold it during prayer time. That’s the kind of feedback that keeps us going.
 
 ### The Numbers Don’t Lie (And Neither Do Our Clients)
 
-We’ve shipped over 1.2 million rosaries since we started. But the child-friendly ones? They’re growing faster than any other category. Last year alone, we sold 150,000 units specifically marketed for kids. And that’s just through our [Alibaba store](https://mecrt.en.alibaba.com/). I’m not counting the private label orders for churches and schools.
+We’ve shipped over 1.2 million rosaries since we started. But the child-friendly ones? They’re growing faster than any other category. Last year alone, we sold 150,000 units specifically marketed for kids. I’m not counting the private label orders for churches and schools.
 
 Here’s a stat that surprised me: 70% of churches that buy these rosaries for children’s programs come back for a second order within six months. Why? Because they work. Kids actually use them. And when kids use them, they learn the prayers faster. One Sunday school director told me, “We tried teaching the rosary with those cheap plastic beads from the dollar store. The kids dropped them, broke them, or just ignored them. Now with these, they’re actually paying attention.”
 
@@ -76,7 +76,7 @@ I get asked this a lot by buyers. So let me break it down from a manufacturing p
 
 **Material choice is critical.** Wood is our go-to for kids. It’s warm to the touch, doesn’t get slippery when sweaty (yes, kids sweat), and doesn’t feel cheap. We use a non-toxic, water-based finish that’s safe if a child decides to chew on it. Because let’s be honest — they will. We’ve tested it. Our quality control team actually had to create a “chew test” after we got complaints about chipping from one batch. Now every child-friendly rosary goes through a bite resistance check.
 
-**The crucifix and centerpiece need to be smooth.** No sharp edges. No delicate filigree that can break off. We use a rounded, one-piece molded crucifix on our [child-friendly rosary necklace designs](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html). It’s sturdy enough to survive being dropped on concrete. And the centerpiece is large enough to grip easily — about 15mm across. That might sound big, but try praying a decade with a tiny medal that keeps flipping over. It’s annoying even for adults.
+**The crucifix and centerpiece need to be smooth.** No sharp edges. No delicate filigree that can break off. It’s sturdy enough to survive being dropped on concrete. And the centerpiece is large enough to grip easily — about 15mm across. That might sound big, but try praying a decade with a tiny medal that keeps flipping over. It’s annoying even for adults.
 
 **Cord vs. chain.** For kids under 10, we recommend cord. Always. Chains tangle, they pinch, and they break. We use a braided nylon cord that’s rated for 50 pounds of tensile strength. That’s overkill for a rosary, but it means you can pull on it, twist it, even step on it without snapping. We had a client who tested one by tying it to a doorknob and yanking. The door broke before the cord did. I’m not recommending that, but it’s reassuring.
 
@@ -90,7 +90,7 @@ That’s the kind of relationship we build. We’re not a faceless factory. We�
 
 ### What About the Crucifix and Scapulars?
 
-Some buyers want a complete kit — rosary plus crucifix plus scapular. We get that. Especially for first communion or [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/). We make a [crucifix and saint medal rosary combo](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) that’s been really popular with catechists. The crucifix is attached with a jump ring that’s strong enough to hold, but not so tight that a kid can’t remove it if they want. We also offer [embroidered scapulars](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) that match the rosary. They’re made from a soft cotton blend that doesn’t scratch sensitive skin.
+Some buyers want a complete kit — rosary plus crucifix plus scapular. We get that. Especially for first communion or [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/). The crucifix is attached with a jump ring that’s strong enough to hold, but not so tight that a kid can’t remove it if they want. They’re made from a soft cotton blend that doesn’t scratch sensitive skin.
 
 One thing I’ve noticed: when you offer a matching set, churches buy more. It’s like a uniform effect. Kids feel special when everything coordinates. And parents appreciate not having to shop around for separate pieces.
 
@@ -100,20 +100,8 @@ If you’re a buyer for a church supply store, a diocese, or a religious educati
 
 We’ve been making these for years now. We’ve learned what works and what doesn’t. We’ve made mistakes — like that one time we used a finish that turned sticky in humid weather (that was a bad summer). But we fixed it. And now our child-friendly line is one of our most reliable products.
 
-Take a look at our [8-10mm smooth bead rosary options](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) or our [6mm wooden bead variation](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html). They’re not just for kids, honestly. I’ve seen adults buy them too, because they like the feel of the smooth beads. But they’re especially good for children.
+They’re not just for kids, honestly. I’ve seen adults buy them too, because they like the feel of the smooth beads. But they’re especially good for children.
 
 And if you have a specific need — a certain color, a different bead size, a custom crucifix — just ask. We can do it. We’ve done weirder requests. Like the time a priest asked for rosaries that glowed in the dark. We figured that one out too. Kids loved them.
 
 Anyway, that’s my spiel. If you’re serious about helping children learn the rosary, give our child-friendly line a shot. You won’t regret it. And if you do, we’ll make it right. That’s a promise.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-

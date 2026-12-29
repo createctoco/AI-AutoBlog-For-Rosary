@@ -48,20 +48,7 @@ For B2B buyers, consistency of supply and clear communication are as important a
 - Do they have a catalog of existing cross designs, or is every order a custom production?
 - What is the typical lead time for the MOQ you need?
 
-We maintain an Alibaba store at [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/) where you can browse our current inventory of Catholic religious goods. For example, you may review our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) to see how we construct bead sizes and finishes, which may inform your charm selection. Additionally, our [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) product page shows examples of cross and crucifix designs that could be scaled down for earring use.
 
 ### Next Step for Your Order
 
 To proceed, identify the exact micro cross charm you need—whether it is a plain Latin cross, a Celtic cross, or a crucifix with a corpus. Confirm the material (metal, wood, or other), the finish, and the hole size. Then, contact us with your desired quantity and any customization requirements. We will confirm whether the item is available in stock (12-piece MOQ) or requires an OEM run (1200-piece MOQ) and provide the relevant specifications.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-

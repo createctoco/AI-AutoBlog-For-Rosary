@@ -100,22 +100,18 @@ We’ve noticed that darker wood finishes sell better for men. Lighter finishes 
 
 The crucifix and centerpiece are metal. We use a durable zinc alloy with silver or antique bronze finish. If you need a specific saint on the centerpiece, let us know.
 
-## Check Out Our Alibaba Store
 
-Want to see exactly what we’re talking about? Head over to our Alibaba store:
+Want to see exactly what we’re talking about?
 
-[https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/)
+
 
 You’ll find our most popular cotton cord pocket rosary listing here:
-[https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
 
 That’s the 8mm and 10mm version. The one that sells the most.
 
 We also carry a slightly different style with a crucifix pendant:
-[https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
 
 And if you need something smaller, here’s a 6mm option:
-[https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
 
 Browse around. Prices are listed. If you see something you like but need a different quantity, send us a message.
 
@@ -128,15 +124,3 @@ If you’re sourcing for a church, a diocese, or a retail chain, send us your re
 The cotton cord pocket rosary is a simple product. But it serves a real purpose. People pray with them. They keep them in their pockets. They pass them down.
 
 That’s why we still make them by hand.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-

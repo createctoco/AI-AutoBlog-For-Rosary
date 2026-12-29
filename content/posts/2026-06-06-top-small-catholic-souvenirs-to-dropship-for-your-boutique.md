@@ -52,7 +52,7 @@ I’m not gonna sugarcoat it — dropshipping is a pain in the ass for most fact
 
 But we do.
 
-We set up our Alibaba store specifically for this. No, really. Go check it — [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/). We’ve got products listed with low MOQs, sometimes as low as 10 pieces. That’s unheard of in this industry. Most factories want 500 minimum. I think that’s stupid. Why turn away a customer who’s gonna come back every month?
+No, really. Go check it — . We’ve got products listed with low MOQs, sometimes as low as 10 pieces. That’s unheard of in this industry. Most factories want 500 minimum. I think that’s stupid. Why turn away a customer who’s gonna come back every month?
 
 We had a client from a small Catholic bookstore in Nebraska. She started with 30 rosaries. Last month she ordered 300. She didn’t need to hold inventory. We shipped direct to her customers. She never touched a single box.
 
@@ -68,7 +68,7 @@ So when I say “small Catholic souvenir,” I mean something that carries weigh
 
 We make a lot of styles. The classic 8-10mm rosary beads are our bread and butter. They’re durable, they feel good in the hand, and they don’t break after a week. I can’t stand cheap rosaries that fall apart. We use real brass, solid metal crucifixes, and good quality beads. No plastic crap.
 
-Check out this one — [https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) — it’s our standard workhorse. We sell thousands of these a month. And we can drop-ship them for you.
+We sell thousands of these a month. And we can drop-ship them for you.
 
 ## The Inventory Headache? Not Your Problem Anymore
 
@@ -80,7 +80,7 @@ That’s why we set up our dropshipping process to be simple. You send us the or
 
 No minimum per order for dropshipping. Really. We don’t care if it’s one rosary or one hundred. We’ll ship it.
 
-And here’s a little secret — our shipping is faster than most people expect. We keep popular items like the Crucifix religious jewelry in stock. That one right here — [https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) — we have over 2,000 pieces ready to go. So when your customer orders, they don’t wait three weeks. Usually it’s 5-7 days.
+And here’s a little secret — our shipping is faster than most people expect. We keep popular items like the Crucifix religious jewelry in stock. So when your customer orders, they don’t wait three weeks. Usually it’s 5-7 days.
 
 ### A Word About Quality Control (Because I’m Picky)
 
@@ -92,21 +92,21 @@ Every order we ship, we check. Our workers inspect each piece. If a bead is loos
 
 For dropshippers, this matters more than you think. Your customers aren’t buying from you because you’re the cheapest. They’re buying because they trust you. And if your supplier sends garbage, that trust is gone.
 
-We’ve been on Alibaba since 2016. We have a 4.9 rating. I’m proud of that.
+We have a 4.9 rating. I’m proud of that.
 
 ## What Sells: The Stuff That Surprised Me
 
 You’d think the classic rosary is the only thing that moves. But honestly? Some of our best sellers are the ones I didn’t expect.
 
-The Rose Fragrance Wooden Bead rosary — [https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) — that thing sells like crazy. Women buy it for their mothers. Young girls buy it for [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/). It smells like roses. I didn’t think people cared about that. They do.
+Women buy it for their mothers. Young girls buy it for [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/). It smells like roses. I didn’t think people cared about that. They do.
 
-And scapulars. I swear, scapulars are the forgotten gem of Catholic souvenirs. We make embroidered ones that look really sharp. [https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) — these are popular for parish groups and First Communion events. They’re small, easy to ship, and have a high perceived value. You can sell them for $15-$20 easy.
+And scapulars. I swear, scapulars are the forgotten gem of Catholic souvenirs. We make embroidered ones that look really sharp. They’re small, easy to ship, and have a high perceived value. You can sell them for $15-$20 easy.
 
-Another surprise? The [rosary necklace](/categories/rosary/) with the cross pendant. [https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) — it’s not a traditional rosary. But people wear it as jewelry. It’s fashionable. Young Catholics love it. I’ve seen it on Instagram. That’s not a market I expected, but hey, it works.
+Another surprise? The [rosary necklace](/categories/rosary/) with the cross pendant. But people wear it as jewelry. It’s fashionable. Young Catholics love it. I’ve seen it on Instagram. That’s not a market I expected, but hey, it works.
 
 ### Why You Should Talk to Us Directly
 
-Don’t just look at the Alibaba page and move on. Send us a message. Tell us what you’re trying to do. Are you a small boutique? Just starting out? We’ll work with you.
+Send us a message. Tell us what you’re trying to do. Are you a small boutique? Just starting out? We’ll work with you.
 
 We’ve done custom packaging for a client who wanted gold foil stickers. We’ve done rush orders for a church that needed 100 rosaries in 3 days for a retreat. We can do that.
 
@@ -118,18 +118,6 @@ If you’re an online boutique retailer looking to add Catholic souvenirs to you
 
 We’re that partner.
 
-Small orders, fast shipping, good quality, and no attitude. That’s what we do. Check out our store — [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/) — and send us a message. Tell us you’re a dropshipper. We’ll take care of the rest.
+Small orders, fast shipping, good quality, and no attitude. That’s what we do. Check out our store —  — and send us a message. Tell us you’re a dropshipper. We’ll take care of the rest.
 
 And hey, if you order 20 rosaries and sell them all in a week, don’t be surprised. It happens more than you think.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-

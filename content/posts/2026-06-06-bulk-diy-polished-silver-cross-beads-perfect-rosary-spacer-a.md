@@ -99,7 +99,6 @@ You don’t need packaging waste when you’re buying for assembly.
 
 We also sell the matching centerpieces and crucifixes separately.  
 
-If you want to see the full set, check our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) — it comes with the silver cross spacers already included, but some buyers prefer to order components separately for custom lengths.  
 
 For example, one customer from Ireland ordered 2,000 pieces of our polished silver cross spacers and combined them with wooden beads from a local supplier.  
 They wanted a rustic look with a shiny accent.  
@@ -109,7 +108,6 @@ Looked beautiful, honestly.
 
 You can’t have a rosary without a good crucifix.  
 
-Our [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) is a popular pairing with the silver cross bead spacers.  
 The metal finish matches — polished silver, no weird color mismatch.  
 
 A lot of importers buy the crucifix and the spacers from us in separate shipments to save on customs duties.  
@@ -123,7 +121,6 @@ That’s fine with us. We’re not pushy.
 Some churches prefer a more modern style.  
 Instead of a traditional rosary, they want a single-decade rosary that you can wear as a necklace.  
 
-Our [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) is exactly that.  
 It uses the same polished silver cross bead spacers we sell in bulk, but pre-assembled into a wearable piece.  
 
 We sell those in boxes of 50.  
@@ -148,7 +145,6 @@ We replace those for free, obviously.
 Sometimes a church orders rosary components and then asks, “Do you also make scapulars?”  
 
 Yes, we do.  
-Our [Catholic Scapulars Worship Embroidery Liturgical Stole](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) line has been growing fast this year.  
 Not directly related to the silver cross beads, but if you’re buying for a parish supply store, it’s worth a look.  
 
 We can ship everything in one container.  
@@ -157,7 +153,6 @@ We can ship everything in one container.
 
 This is a bit of a tangent, but I want to mention it because it’s unusual.  
 
-We have a [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) product that some customers combine with silver cross spacers.  
 The contrast between dark fragrant wood and bright polished silver is striking.  
 
 One nun in Italy ordered 300 sets of that combination for a retreat.  
@@ -177,7 +172,6 @@ If you’re sourcing bulk polished silver cross bead spacers for DIY rosary acce
 We don’t do fancy marketing.  
 We just make good parts and ship them on time.  
 
-Our Alibaba store is [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/) — take a look.  
 If you see something you like, send us a message. We answer within a few hours, usually.  
 
 ### One last thing
@@ -193,15 +187,3 @@ So when you buy from us, you’re not just getting a commodity.
 You’re getting something made by people who understand why those beads matter.  
 
 And that’s the truth.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-

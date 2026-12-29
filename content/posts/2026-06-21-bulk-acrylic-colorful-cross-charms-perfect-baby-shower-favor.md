@@ -74,7 +74,7 @@ The MOQ for custom packaging with your logo is 1200 pieces. That sounds like a l
 
 For our in-stock acrylic crosses, you can start at just 12 pieces. Need 50 for a baby shower? Done. Need 500 for a parish event? Also done. Buy more, pay less – that’s how it works.
 
-We’ve also done combo orders. Cross charms with matching rosaries. Or cross charms with small prayer cards. One parish ordered our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) along with the crosses. Gave the rosaries to the godparents and the crosses to the guests. Smart.
+We’ve also done combo orders. Cross charms with matching rosaries. Or cross charms with small prayer cards. Gave the rosaries to the godparents and the crosses to the guests. Smart.
 
 ### The Knot Question – Yes, We Can Do That
 
@@ -104,13 +104,13 @@ Is it the fanciest thing you’ve ever seen? No. But it’s honest. And for a ba
 
 ### How to Order
 
-You can see our full selection on our [Alibaba store](https://mecrt.en.alibaba.com/). We’ve got the acrylic crosses, the wooden ones, and a whole range of rosaries and religious jewelry.
+We’ve got the acrylic crosses, the wooden ones, and a whole range of rosaries and religious jewelry.
 
 If you’re looking for something specific – a certain color, a certain size, a certain knot – just send us a message. We’re a real factory. We make this stuff every day.
 
-For baptism gifts, we also recommend our [Catholic Rosary Necklace with Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.jpg). It’s a step up from the small charm. More substantial. Something the child can keep for years.
+It’s a step up from the small charm. More substantial. Something the child can keep for years.
 
-Or if you want to go really traditional, check out our [Catholic Rosary Crucifix Religious Jewelry](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html). Classic. Simple. Works for any occasion.
+Classic. Simple. Works for any occasion.
 
 ### The Bottom Line
 
@@ -120,18 +120,6 @@ We’ve shipped these to parishes, to Catholic bookstores, to individual familie
 
 That’s what we do.
 
-If you’re planning a baby shower, a baptism, or any other Catholic celebration, give us a call. Or message us on Alibaba. We’ll walk you through the options.
+If you’re planning a baby shower, a baptism, or any other Catholic celebration, give us a call. We’ll walk you through the options.
 
 And if you just need 12 pieces for a small gathering? We can do that too.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-

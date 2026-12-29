@@ -48,7 +48,7 @@ Catholic rosaries may be used for baptism, First Communion, Confirmation, weddin
 - For **adult parishioners or prayer groups**, a 10 mm or 12 mm bead offers a more substantial feel. The natural wood grain also makes each rosary slightly unique, which adds to its devotional character.
 - For **memorial or funeral distributions** that may occur during the Easter season, a subdued, natural wood finish is respectful and timeless.
 
-One product to consider for these applications is the Catholic [Rosary Prayer Beads](/categories/rosary/) 8-10mm, which offers a choice of bead sizes and a natural wood finish. Another option is the Catholic Rosary Crucifix Religious Jewelry Saint design, which includes a detailed crucifix and is suitable for gifting. Both are available on our Alibaba store at [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/), where you can browse current stock and confirm specifications.
+One product to consider for these applications is the Catholic [Rosary Prayer Beads](/categories/rosary/) 8-10mm, which offers a choice of bead sizes and a natural wood finish. Another option is the Catholic Rosary Crucifix Religious Jewelry Saint design, which includes a detailed crucifix and is suitable for gifting.
 
 ### Practical Checks Before Placing a Wholesale Order
 
@@ -63,16 +63,4 @@ Before finalizing a purchase for Easter presents, run through these checks to en
 
 ### Next Step: Review the Product Catalog
 
-The most efficient way to move forward is to review the specific product pages for the rosaries you are considering. For an affordable devotional wooden rosary suitable for Easter presents, start with the Catholic Rosary Prayer Beads 8-10mm at [this link](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) or the Catholic Rosary Crucifix Religious Jewelry Saint design at [this link](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html). Both items are available for wholesale purchase. Contact the supplier through the Alibaba store to confirm current stock, bead size options, and any customization details before placing your order.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-
+The most efficient way to move forward is to review the specific product pages for the rosaries you are considering. Both items are available for wholesale purchase.

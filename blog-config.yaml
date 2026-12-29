@@ -19,19 +19,6 @@ ignoreLogs:
   - warning-goldmark-raw-html
 
 # ============================================
-# ALIBABA STORE LINKS (Traffic 引流)
-# ============================================
-alibaba_store_url: "https://mecrt.en.alibaba.com/"
-
-alibaba_products:
-  - "https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html"
-  - "https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html"
-  - "https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html"
-  - "https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html"
-  - "https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html"
-  - "https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html"
-
-# ============================================
 # VERIFIED BUSINESS FACTS
 # Only claims listed here may be used as fixed commercial facts by the AI.
 # Update these values when the real sales policy changes.
@@ -416,11 +403,6 @@ params:
     Title: "Catholic Religious Gifts & Rosary Beads Guide"
     Content: "Your trusted source for wholesale catholic rosary beads, crucifix pendants, religious medals, and church supplies."
 
-  socialIcons:
-    - name: "alibaba"
-      url: "https://mecrt.en.alibaba.com/"
-
-
 # ============================================
 # MENU (Sidebar)
 # ============================================
@@ -429,6 +411,3 @@ menu:
     - name: "Home"
       url: "/"
       weight: 1
-    - name: "Alibaba Store"
-      url: "https://mecrt.en.alibaba.com/"
-      weight: 2

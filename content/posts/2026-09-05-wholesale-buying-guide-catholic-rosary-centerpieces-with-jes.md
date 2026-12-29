@@ -68,4 +68,3 @@ If this centerpiece fits your product mix, the practical move is a direct inquir
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Buying Guide: Catholic Rosary Centerpieces with Jesus & Mary Medals** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/religious-figure-jesus-mary-medal-backside-rose-centerpiece-catholic-rosary-metal-pendant-centerpiece)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

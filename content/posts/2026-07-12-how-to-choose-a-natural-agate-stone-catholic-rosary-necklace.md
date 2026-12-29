@@ -67,21 +67,7 @@ Before committing to a large agate rosary purchase, wholesale buyers should veri
 
 ### Next Steps for Buyers
 
-To evaluate natural agate rosaries for your church, parish, or wholesale inventory, we invite you to browse our selection at [MECRT Alibaba Store](https://mecrt.en.alibaba.com/). Two product listings relevant to this discussion are:
+Two product listings relevant to this discussion are:
 
-- [Catholic Rosary Prayer Beads 8/10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) – A versatile agate rosary available in multiple sizes.
-- [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) – A necklace-style agate rosary suitable for daily wear.
 
 Contact us through the store to confirm bead size availability for your desired item, discuss knot style preferences, or request a sample before placing a wholesale order. We can provide current stock information and lead times upon inquiry.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-

@@ -70,4 +70,3 @@ Treat this pendant as a low-risk category filler that earns its place across Eas
 ## Request a Wholesale Quote
 
 Interested in sourcing **Catholic Jewelry Wholesale Buying Guide: Oval Stainless Steel Jesus Pendants** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/catholic-jewelry-stainless-steel-oval-holy-father-jesus-pendant-christian-easter-necklace-pendant-fashion-religious-gifts)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

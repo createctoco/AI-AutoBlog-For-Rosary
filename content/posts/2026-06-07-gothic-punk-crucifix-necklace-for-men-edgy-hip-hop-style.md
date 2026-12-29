@@ -62,7 +62,6 @@ Young men wear crosses. Not rosaries – crosses. Big ones, metal ones, wooden o
 
 And some of those crosses? They're actually crucifixes. With the corpus. With Jesus on them.  
 
-We've had buyers from Japan, Germany, Brazil – they order our [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) and tell us they're selling them in punk boutiques.  
 
 Not what we expected. But we're not complaining.
 
@@ -92,7 +91,6 @@ We don't make diamond-encrusted crucifixes. That's not our lane.
 
 But we do make crucifixes that look authentic. That feel heavy in the hand. That don't scream "mall kiosk."  
 
-Some of our buyers take our [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html), swap the chain, pair it with a thick cord, and sell it as "gothic monk style" or "medieval warrior cross."  
 
 Works for them. Works for us.
 
@@ -108,7 +106,7 @@ Our carvers take time on the face. It sounds small. It's not.
 
 ## What about rosaries? Because this is still a rosary factory
 
-Yes, we make rosaries. Lots of them. [8mm and 10mm wooden rosaries](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) are our bread and butter.  
+Yes, we make rosaries. Lots of them.
 
 But a crucifix is not a rosary. A crucifix is a statement.  
 
@@ -124,7 +122,7 @@ That means our prices work for wholesalers. If you're buying 1200 pieces, you're
 
 Quantity breaks are real. 5000 pieces? Call us. 10000? We'll sharpen the pencil.  
 
-We ship worldwide. Our Alibaba store is [here](https://mecrt.en.alibaba.com/). You can browse, message us, request samples. We respond fast.
+We ship worldwide. You can browse, message us, request samples. We respond fast.
 
 ## One more thing – don't overthink the "gothic punk hip hop" label
 
@@ -138,18 +136,6 @@ That's what we make.
 
 So if you're looking for a crucifix that works for streetwear, for gothic fashion, for hip hop culture – or just for a guy who wants to wear his faith on his chest – we've got you.
 
-Check out our [Catholic Rosary 8-10mm Wooden Beads](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html) too. Some buyers pair the rosary with a standalone crucifix. Two products, one customer.
+Check out our Catholic Rosary 8-10mm Wooden Beads too. Some buyers pair the rosary with a standalone crucifix. Two products, one customer.
 
 We're not here to judge how you sell them. We're here to make them right.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-

@@ -44,7 +44,7 @@ So you’re looking into dropshipping cheap bulk rosaries.
 
 Let’s be real — margins matter. But so does quality. We’ve been making rosaries for churches and resellers long enough to know that if the beads look cheap, your customers will notice. And they’ll complain.
 
-We’re a Catholic rosary factory based in China. We ship worldwide. Our Alibaba store is here: https://mecrt.en.alibaba.com/. You can browse, but I’ll walk you through what actually sells.
+We’re a Catholic rosary factory based in China. We ship worldwide. You can browse, but I’ll walk you through what actually sells.
 
 ## Why wooden rosaries for dropshipping?
 
@@ -58,7 +58,7 @@ We make rosaries in 6mm, 8mm, 10mm, and 12mm beads.
 
 The 8mm size? That’s our best seller. 10mm comes a close second. 6mm is small — some people like it for travel or for kids. 12mm is chunky, more for display or older hands. If you’re just starting out, stock 8mm and 10mm. You’ll sell more.
 
-Here’s a link to our most popular model: [8mm and 10mm Catholic Rosary Prayer Beads](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html). That one’s been a steady mover for years.
+That one’s been a steady mover for years.
 
 ## Knots matter more than you think
 
@@ -78,7 +78,7 @@ We’ve had resellers start with 12 pieces, sell out in a week, and come back fo
 
 We have a lot of options. Some customers want a simple cross. Others want a detailed crucifix with Corpus. Some want a Saint Benedict medal attached. We’ve got all of that.
 
-Check this one — it’s a [Catholic Rosary Crucifix with Saint Benedict medal](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html). Sells well for [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/) and first communion.
+Sells well for [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/) and first communion.
 
 ## Dropshipping specific tips
 
@@ -88,7 +88,7 @@ Here’s what I’ve learned from talking to resellers:
 - **Product photos matter.** We provide real photos, not stock images. You can use them. If you need a specific angle, ask.
 - **Returns are rare.** Wood rosaries don’t break easily. And if one does, we replace it. We’ve been doing this long enough to know that quality control matters.
 
-Another popular item: [Catholic Rosary Necklace with Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html). That one’s a necklace style — good for everyday wear.
+That one’s a necklace style — good for everyday wear.
 
 ## Who buys these?
 
@@ -108,11 +108,11 @@ We’re not the cheapest factory in China. But we’re not the most expensive ei
 
 For dropshipping, you want a product that arrives looking good. Cheap rosaries arrive looking cheap. Your customers will leave bad reviews. Don’t do that to yourself.
 
-We also make [Rose Fragrance Wooden Bead 6mm Rosaries](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html). Those have a light scent. They’re popular for gift sets.
+Those have a light scent. They’re popular for gift sets.
 
 ## What about scapulars?
 
-We make those too. [Catholic Scapulars with embroidery](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html). They’re not rosaries, but if you’re building a Catholic religious goods store, you might want to add them. They ship just as easily.
+We make those too. They’re not rosaries, but if you’re building a Catholic religious goods store, you might want to add them. They ship just as easily.
 
 ## So what should you do?
 
@@ -122,18 +122,6 @@ If they sell, order more. If they don’t, try a different style. We have a lot 
 
 We’re not a faceless factory. We’re a team that actually cares about Catholic goods. We’ve been doing this for years. We know what works.
 
-Here’s the link again: [MECRT on Alibaba](https://mecrt.en.alibaba.com/). Browse around. If you have questions, message us. We answer.
+Browse around. If you have questions, message us. We answer.
 
 One last thing — don’t overthink it. People need rosaries. They pray with them. They give them as gifts. They carry them in their pockets. If you can get them a good wooden rosary at a fair price, you’ll do fine. We’ll handle the manufacturing. You handle the selling.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-

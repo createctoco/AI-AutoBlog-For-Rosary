@@ -52,20 +52,8 @@ Daily prayer rosaries and rosary groups place a premium on durability and grip. 
 
 The catalog also includes related items such as scapulars and additional religious jewelry. When building a wholesale assortment, you can pair a rosary with a complementary devotional item to create a more complete gift set. Keep in mind the MOQ constraints for each individual item in the assortment.
 
-When you are sourcing [catholic religious gifts](/categories/catholic-gifts/) wholesale from a supplier such as our Alibaba store at https://mecrt.en.alibaba.com/, it helps to organize your request around a specific use case. For example, if you are stocking a parish gift shop, you may want to review the 8–10 mm wooden rosary options at https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html. If your need is for a smaller, more delicate prayer bead, the 6 mm rose-fragrance wooden bead rosary at https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html may be a better fit. Either way, confirm the bead size and knot type for the exact item before placing the order.
+Either way, confirm the bead size and knot type for the exact item before placing the order.
 
 ## Next Step: Build Your Inquiry Around a Single Use Case
 
 Rather than sending a general request, prepare a short product brief. State the intended use (baptism, First Communion, Confirmation, wedding, memorial, daily prayer, or rosary group), the bead size you prefer, the knot type if you have one, and the order quantity. Ask the supplier to confirm the in-stock MOQ for that specific item and whether customization is available on the tag or packaging if your volume reaches the OEM threshold. This gives you a clear quote and shortens the back-and-forth.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-

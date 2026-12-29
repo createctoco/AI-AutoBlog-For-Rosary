@@ -80,4 +80,3 @@ Nothing here is a commitment. An inquiry costs you an email; a bad bulk order co
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Buying Guide: Handmade Wood Rosary Necklaces with Cross Pendants** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/handmade-natural-wood-beads-catholic-rosary-necklace-cross-jesus-pendant-religious-crucifix-jewelry-unisex-anniversary-wholesale)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

@@ -58,4 +58,3 @@ Wood-bead devotional jewelry sells on feel and price, not novelty, and this brac
 ## Request a Wholesale Quote
 
 Interested in sourcing **Sourcing Guide: Natural Wooden Bead Cross Bracelets for Wholesale Buyers** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/new-natural-wooden-bead-cross-bracelet-brown-wooden-cross-pendant-retro-rosary-bracelet)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

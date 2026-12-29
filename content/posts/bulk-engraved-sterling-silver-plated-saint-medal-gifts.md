@@ -50,18 +50,6 @@ For smaller programs, the OEM threshold may be out of reach. In that case, confi
 
 ## Confirm Complementary Items and Send a Complete Brief
 
-Some parish gift programs pair a saint medal with a crucifix or a rosary. If your program does that, treat each item as a separate line with its own specification, MOQ, personalization eligibility, and approval. Our Alibaba storefront is at [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/). If you are reviewing a coordinated Catholic gift set, you can also review the [Catholic rosary crucifix religious jewelry saint item](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) and the [Catholic rosary necklace Jesus cross pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) as separate items. Do not carry over plating, engraving, or packaging assumptions from the medal to another product; confirm each item’s details independently.
+Some parish gift programs pair a saint medal with a crucifix or a rosary. If your program does that, treat each item as a separate line with its own specification, MOQ, personalization eligibility, and approval. Do not carry over plating, engraving, or packaging assumptions from the medal to another product; confirm each item’s details independently.
 
 To move a bulk sterling silver plated personalized engraved saint medal gift from idea to quotation, send us the exact medal reference, required quantity, engraving wording, tag or packaging text, and any deadline you are working toward. Ask us to confirm the item’s plating and engraving details, OEM eligibility, MOQ fit, and proofing steps before you place the order. That single confirmation step is the most useful next action for a church, school, or wholesale buyer.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-

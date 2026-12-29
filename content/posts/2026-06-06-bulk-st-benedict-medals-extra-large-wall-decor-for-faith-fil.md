@@ -62,9 +62,9 @@ And look, I know some people worry about the St. Benedict medal being “too Cat
 
 ### Don’t Forget the Rest of the Package
 
-If you’re ordering large wall decor, you might also need other items to round out a display or a gift shop order. We make rosaries too. Lots of them. Our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) are a solid option if you want something that feels traditional but doesn’t break the bank. These come in wood, glass, and even rose fragrance beads—yeah, that’s a thing. The [Rose Fragrance Wooden Bead 6mm Holy Rosary](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) is one of our weirdest sellers. People love it. They say it reminds them of the rosary their grandmother had. I don’t question it.
+If you’re ordering large wall decor, you might also need other items to round out a display or a gift shop order. We make rosaries too. Lots of them. These come in wood, glass, and even rose fragrance beads—yeah, that’s a thing. People love it. They say it reminds them of the rosary their grandmother had. I don’t question it.
 
-And if you’re doing a full church outfitting, you might want scapulars or liturgical stoles. We make those too. Check out our [Catholic Scapulars Worship Embroidery Liturgical Stole](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html). The embroidery is done by hand. Not machine. That matters when you’re putting it on an altar.
+And if you’re doing a full church outfitting, you might want scapulars or liturgical stoles. We make those too. The embroidery is done by hand. Not machine. That matters when you’re putting it on an altar.
 
 ### One Thing I’ll Never Compromise On
 
@@ -74,7 +74,7 @@ We had a priest in Ireland who ordered a sample and then placed an order for 300
 
 ### How to Order Without Getting Burned
 
-Here’s the thing about Alibaba. There are a lot of listings. Some are real factories. Some are just guys with a laptop and a dropshipping account. We’ve been on the platform since 2015. Our store is [MECRT on Alibaba](https://mecrt.en.alibaba.com/). Check the verification badges. Check the transaction history. We’ve got over 2,000 transactions and a rating that doesn’t lie.
+There are a lot of listings. Some are real factories. Some are just guys with a laptop and a dropshipping account. We’ve been on the platform since 2015. Check the verification badges. Check the transaction history. We’ve got over 2,000 transactions and a rating that doesn’t lie.
 
 If you want our extra large St. Benedict medals, send us a message. Tell me exactly what size you’re looking for. We can do custom dimensions, but the 200x130mm is our bestseller. MOQ is usually 50 pieces for custom, but we can do smaller trial orders if you’re just testing the market. I’ve worked with importers who started with 20 units and came back for 500. That’s the relationship we want.
 
@@ -84,18 +84,6 @@ Also, if you’re thinking about combining a wall medal order with some rosaries
 
 You can find cheaper medals. I know that. There’s always someone undercutting. But you won’t find cheaper that looks this good and lasts this long. We’ve had customers come back after three years saying the medal still looks like the day they installed it. That’s not an accident. That’s the metal, the finish, and the care.
 
-So if you’re sourcing for a church, a school, a retreat center, or even a home decor line that leans traditional, give us a shot. Look at our [Catholic Rosary Crucifix Religious Jewelry Saint Benedict](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) while you’re at it. That one’s smaller, but it’s the same attention to detail.
+So if you’re sourcing for a church, a school, a retreat center, or even a home decor line that leans traditional, give us a shot. That one’s smaller, but it’s the same attention to detail.
 
 We’re not trying to be the biggest. We’re trying to be the one you trust. And if you’ve read this far, you probably care about the same things we do. Quality. Faith. Honesty in business. That’s rare. Let’s keep it that way.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-

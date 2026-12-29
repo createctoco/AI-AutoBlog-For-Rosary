@@ -66,4 +66,3 @@ Send Mecrt an inquiry through mecrt.com with your target quantity and any custom
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Guide: Hematite Rosary Crosses for Easter Church Gifts** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/catholic-rosary-hematite-holds-a-prayer-bead-cross-for-jesus-easter-day-christian-church-gifts)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

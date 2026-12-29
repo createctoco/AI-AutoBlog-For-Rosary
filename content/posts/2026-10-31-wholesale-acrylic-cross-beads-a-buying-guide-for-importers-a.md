@@ -74,4 +74,3 @@ Send an inquiry with your target bead count, preferred color mix, packaging form
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Acrylic Cross Beads: A Buying Guide for Importers and Churches** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/wholesale-acrylic-cross-beads-colorful-diy-bracelet-necklace-making-jewelry-accessories)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

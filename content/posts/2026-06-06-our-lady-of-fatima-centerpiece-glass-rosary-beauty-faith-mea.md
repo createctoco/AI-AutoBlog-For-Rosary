@@ -60,7 +60,7 @@ Here’s the thing. Most rosaries look similar from a distance. But the centerpi
 
 We’ve had buyers ask for custom colors. Like, “Can you make the background slightly darker blue?” Yes, we can. We’ve done runs with 500 pieces in light blue, 500 in clear glass. It’s not complicated for us — we just change the mold insert.  
 
-If you want to see the general style we work with, check out our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html). That listing shows our standard crystal beads, and we can swap in a Fatima glass centerpiece easily.  
+That listing shows our standard crystal beads, and we can swap in a Fatima glass centerpiece easily.
 
 ### How We Package and Ship These Rosaries  
 
@@ -74,7 +74,7 @@ Oh, and we also offer custom branded packaging. One importer from Canada ordered
 
 The crucifix matters. For our Fatima rosaries, we usually pair it with a simple silver-toned crucifix or a wooden one. Some buyers prefer the crucifix with a corpus (the body of Christ), others want just the cross. We have both.  
 
-Our [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) listing shows a few options. You can mix and match. The connectors are brass with a silver or gold finish. They don’t tarnish easily because we apply a protective coating.  
+You can mix and match. The connectors are brass with a silver or gold finish. They don’t tarnish easily because we apply a protective coating.
 
 A pastor from Florida once complained that his rosary’s connector broke after a month. That was a bad batch — our fault. We replaced the whole order (200 pieces) and upgraded the connector to a thicker gauge. No charge. Since then, we’ve used that thicker gauge as standard.  
 
@@ -84,7 +84,7 @@ Wood rosaries are nice, but they absorb moisture. Metal rosaries can feel cold. 
 
 Also, the glass beads are easy to clean. Just a damp cloth. No special care.  
 
-We’ve also had requests for rose-scented wooden rosaries, but that’s a different product. If you’re curious, we have a [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) listing. But for the Fatima rosary, glass is the way to go.  
+We’ve also had requests for rose-scented wooden rosaries, but that’s a different product. But for the Fatima rosary, glass is the way to go.
 
 ### A Quick Word on Quality Control  
 
@@ -94,17 +94,16 @@ Last month, we rejected 80 pieces out of a 5,000-piece order because the glass c
 
 ### How to Order in Bulk for Your Church or Store  
 
-If you’re a wholesale buyer, you can contact us directly through our [Alibaba store](https://mecrt.en.alibaba.com/). We respond within 24 hours, usually faster.  
+We respond within 24 hours, usually faster.
 
 Tell us the quantity, the bead size (8mm or 10mm), and the centerpiece design. We’ll send you a sample first — free, you just pay shipping. Then we produce the full order.  
 
 Minimum order quantity for the Fatima glass rosary is 200 pieces. For custom packaging, it’s 500 pieces.  
 
-We also have a [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) listing if you want to see another style we offer.  
 
 ### What About Scapulars and Liturgical Items?  
 
-Some customers order rosaries along with scapulars. We make those too. Our [Catholic Scapulars Worship Embroidery Liturgical Stole](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) page has the details. It’s common for churches to buy both in one shipment. That saves on freight.  
+Some customers order rosaries along with scapulars. We make those too. It’s common for churches to buy both in one shipment. That saves on freight.
 
 ### One Last Thing  
 
@@ -112,16 +111,4 @@ We’re not a faceless factory. I run this operation with my family. When you em
 
 If you want a rosary that feels right for prayer, that doesn’t break after a month, and that honors Our Lady of Fatima the way she deserves — try our glass centerpiece rosary. We’ll make it right.  
 
-Check our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html) listing for another view of our bead quality. And if you have questions, just ask. We’re here.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-
+Check our Catholic Rosary Prayer Beads 8-10mm listing for another view of our bead quality. And if you have questions, just ask. We’re here.

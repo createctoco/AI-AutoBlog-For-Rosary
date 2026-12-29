@@ -68,4 +68,3 @@ Send Mecrt an inquiry with three things: your target quantity, whether you need 
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Buying Guide: Catholic Wooden Cross Rosary Necklaces** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/catholic-crucifix-pendant-wooden-cross-rosary-necklace-diy-metal-handmade-woven-pendant-alloy-main-material-jewelry-accessories)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

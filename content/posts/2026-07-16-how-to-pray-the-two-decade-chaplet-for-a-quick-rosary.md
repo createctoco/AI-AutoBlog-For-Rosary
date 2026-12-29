@@ -38,17 +38,17 @@ For standard in-stock chaplets, the minimum order quantity is 12 pieces. This lo
 
 For custom orders requiring a logo, church name, or parish name on tags or packaging, the minimum order quantity is 1,200 pieces. This OEM option is suitable for diocesan-wide initiatives, anniversary celebrations, or fundraising campaigns where consistent branding across thousands of pieces is desired. Customization is limited to eligible tags or packaging; the beads and crucifix themselves cannot be altered under this option.
 
-When planning an OEM order, consider the lead time implications. While we cannot state specific production timelines here, a larger custom order naturally requires more coordination. We recommend contacting us through our Alibaba store (https://mecrt.en.alibaba.com/) to discuss your timeline and design requirements well in advance of your event date.
+When planning an OEM order, consider the lead time implications. While we cannot state specific production timelines here, a larger custom order naturally requires more coordination.
 
 ### Selecting the Right Chaplet for Your Ministry Context
 
 The two-decade chaplet serves several distinct devotional purposes beyond the Franciscan Crown. It can be used for the Divine Mercy Chaplet, which traditionally uses a five-decade rosary but is easily adapted to a two-decade format by repeating the decades. Some users also employ chaplets for the Rosary of the Seven Sorrows or as a simplified prayer aid for children and new Catholics.
 
-For baptismal gifts, a small chaplet with a cross pendant is appropriate. For First Communion, a slightly larger chaplet with a crucifix may be more suitable. Confirmations often call for a chaplet that can be worn as a necklace, while memorials may benefit from a design that includes a centerpiece medal. Our product line includes options that accommodate these various needs. For example, the Catholic Rosary Necklace Jesus Cross Pendant (https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) offers a wearable format suitable for daily use.
+For baptismal gifts, a small chaplet with a cross pendant is appropriate. For First Communion, a slightly larger chaplet with a crucifix may be more suitable. Confirmations often call for a chaplet that can be worn as a necklace, while memorials may benefit from a design that includes a centerpiece medal. Our product line includes options that accommodate these various needs.
 
-For rosary groups that meet regularly, a two-decade chaplet can serve as a portable companion to the full Rosary. Some groups distribute chaplets to members for use during adoration or communal prayer. The Catholic [Rosary Prayer Beads](/categories/rosary/) 8-10mm (https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) provides a mid-range bead size that balances portability with tactile comfort.
+For rosary groups that meet regularly, a two-decade chaplet can serve as a portable companion to the full Rosary. Some groups distribute chaplets to members for use during adoration or communal prayer.
 
-If your ministry serves the sick or elderly, consider the Rose Fragrance Wooden Bead 6mm Holy chaplet (https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html). The smaller bead size reduces weight, and the natural wood scent can be soothing during prayer. Confirm the availability of this item before ordering, as fragrance-treated beads may have different stock levels than standard wood.
+The smaller bead size reduces weight, and the natural wood scent can be soothing during prayer. Confirm the availability of this item before ordering, as fragrance-treated beads may have different stock levels than standard wood.
 
 ### Practical Checks Before Placing an Order
 
@@ -62,20 +62,8 @@ Also consider the end user’s devotional practice. A two-decade chaplet is not 
 
 ### Next Steps for Wholesale Buyers
 
-To evaluate a two-decade chaplet for your inventory, visit our Alibaba store at https://mecrt.en.alibaba.com/ and browse the available designs. For a chaplet suitable for general parish use, consider the Catholic Rosary Prayer Beads 8-10mm (https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html). For a more ornamental option suitable for gifts, review the Catholic Rosary Crucifix Religious Jewelry Saint design (https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html).
+For a chaplet suitable for general parish use, consider the Catholic Rosary Prayer Beads 8-10mm ().
 
 Once you have identified a model of interest, contact us through the store to confirm bead size availability, knot type, and current stock status. If you are planning a custom order for a parish name or logo, request a quote for the 1,200-piece minimum and provide your artwork or text specifications. We will confirm whether the selected chaplet supports customization on its tags or packaging.
 
-For parishes that also need complementary items such as scapulars, review the Catholic Scapulars Worship Embroidery Liturgical Stole (https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) to consolidate your order. Combining rosaries and scapulars in a single shipment can simplify logistics, though we cannot state specific shipping terms here. Confirm all details with us before placing your order.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-
+Combining rosaries and scapulars in a single shipment can simplify logistics, though we cannot state specific shipping terms here. Confirm all details with us before placing your order.

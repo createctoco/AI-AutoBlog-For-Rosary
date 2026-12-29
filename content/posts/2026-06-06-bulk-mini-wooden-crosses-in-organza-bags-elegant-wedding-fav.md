@@ -44,7 +44,7 @@ We’ve been making these mini wooden crosses for years. Honestly, it started as
 
 Now we sell thousands of these packaged crosses every month. And I mean thousands. Last August we shipped 12,000 units to a distributor in Texas. They were for wedding favors at a Catholic diocese event. The client told us later that guests kept the crosses on their nightstands, not in a drawer. That’s the kind of feedback that sticks with you.
 
-So if you’re a wholesale buyer, an importer, or a church procurement person looking for bulk mini wooden cross wedding favors, you’ve come to the right place. We’re not a middleman. We cut, sand, package, and ship from our own factory in [city]. You can see some of our other religious goods on our Alibaba store here: [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/)
+So if you’re a wholesale buyer, an importer, or a church procurement person looking for bulk mini wooden cross wedding favors, you’ve come to the right place. We’re not a middleman. We cut, sand, package, and ship from our own factory in [city].
 
 ## Why Mini Wooden Crosses Work for Weddings
 
@@ -60,7 +60,6 @@ Let me talk about the bag for a second. We source our organza from a supplier in
 
 Here’s a real example: A church in Ohio ordered 800 crosses with white bags and silver cords. They used them for a wedding retreat. The coordinator told me, “We handed them out during the closing Mass. People cried.” That’s not something you get from a mini bottle of champagne.
 
-If you want to see our full range of rosaries and crucifixes, check out this product: [https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
 
 ## Packaging and Shipping Details
 
@@ -74,7 +73,7 @@ You want a cross with a specific finish? We do that. You want a small engraving 
 
 We’ve done crosses with phrases like “God is Love” or “John 3:16.” One couple engraved their wedding date and initials. Another church group ordered crosses with “RCIA 2024” for their initiation class. These are not factory-pressed junk. Each cross is sanded by hand. Yes, hand-sanded. We have a team of 12 workers who do nothing but sanding and quality check. If a cross has a rough edge, it goes back. No exceptions.
 
-You can also pair the crosses with our rosary necklaces. Here’s a popular one: [https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
+You can also pair the crosses with our rosary necklaces.
 
 ## Why Buy From Us Direct
 
@@ -82,7 +81,6 @@ I’m not going to pretend we’re the only factory making mini crosses. But her
 
 That might not matter to some buyers. But for churches and Catholic event planners, it does. We’ve had clients visit our factory just to see the process. They leave with a deeper trust in what we do.
 
-Another product worth looking at: [https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
 
 ## Pricing and Minimums
 
@@ -94,24 +92,10 @@ We require a 30% deposit for custom orders. Standard orders (natural wood, white
 
 I’ve seen competitors selling crosses that look like they were cut with a dull saw. The wood splits. The bag tears. The cross feels like a toy. That’s not us. We use kiln-dried olive wood from [region]. No chemicals. No varnish unless requested. The cross is smooth enough to wear as a necklace—though it’s not designed for that. It’s a favor, not jewelry.
 
-But if you want jewelry, we make that too. Check out this rose fragrance rosary: [https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) It’s a different product, but it shows our range.
+But if you want jewelry, we make that too.
 
 ## Final Thoughts (No Fancy Ending)
 
 Look, I’m not going to pretend this is the most important product you’ll ever buy. But if you’re planning a Catholic wedding, a confirmation retreat, or a parish event, a mini wooden cross in a organza bag is a solid choice. It’s affordable, meaningful, and easy to distribute. We’ve shipped to churches in 14 countries. Every time we get a photo of the crosses on a table, I smile.
 
-Send me a message on Alibaba. Tell me your quantity and deadline. I’ll give you a price and a timeline. No fluff. No sales pitch. Just honest work.
-
-[https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/)
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-
+Tell me your quantity and deadline. I’ll give you a price and a timeline. No fluff. No sales pitch. Just honest work.

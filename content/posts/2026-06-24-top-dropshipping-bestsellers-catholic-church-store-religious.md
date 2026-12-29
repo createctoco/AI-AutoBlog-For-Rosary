@@ -66,7 +66,7 @@ Yes. We can.
 
 We offer both the Peruvian knot (tight, clean, traditional) and the flat knot (softer, more flexible). Some churches have a strong preference — it depends on their community’s tradition. We’ve even done custom knot colors for specific parish events.
 
-The crucifix matters too. Our [Catholic Rosary Crucifix Religious Jewelry](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) line gives you options: stainless steel, wood-toned, even antique bronze finish. We’ve noticed that stores selling the bronze-finish crucifixes report higher repeat purchases. Something about the vintage look resonates with older buyers.
+The crucifix matters too. We’ve noticed that stores selling the bronze-finish crucifixes report higher repeat purchases. Something about the vintage look resonates with older buyers.
 
 And here’s a pro tip for dropshippers: offer customization on the packaging. We can print your church name, parish name, or even a specific saint’s image on the hang tag or box. It doesn’t cost much, but it makes your product look exclusive. MOQ for that is 1200 pieces. For our in-stock items, you can start at just 12 pieces.
 
@@ -96,7 +96,7 @@ We see dropshippers load up on 6mm, 12mm, rose-scented beads, glow-in-the-dark c
 
 Another mistake? Ignoring the packaging. Church store buyers care about presentation. A rosary thrown in a plain poly bag looks cheap. One in a card with a prayer printed on it? That’s a gift. We’ve had stores double their sales just by switching to nicer display cards.
 
-Our [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) line comes with a presentation card standard. That alone makes it easier for your customers to gift.
+That alone makes it easier for your customers to gift.
 
 ### The Numbers You Actually Need
 
@@ -108,7 +108,7 @@ For our in-stock products (no custom logo): you can start at 12 pieces. Yes, a d
 
 Pricing scales with volume. Buy 12, pay per-piece. Buy 1200, your cost drops significantly. We’ve had customers start with 12, reorder 100, then jump to 5000 once they saw the demand.
 
-Our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) listing is a good starting point. That’s our core product. Wood beads, hand-carved, choice of knot. See what your customers think.
+That’s our core product. Wood beads, hand-carved, choice of knot. See what your customers think.
 
 ### One More Thing About Quality
 
@@ -122,9 +122,8 @@ Does that make us slower than factories that churn out plastic beads by the ton?
 
 ### Where to See Our Full Range
 
-If you want to browse what we currently have in stock, check out our [Alibaba store](https://mecrt.en.alibaba.com/). We update listings regularly — sometimes weekly when we get new wood batches or crucifix designs.
+We update listings regularly — sometimes weekly when we get new wood batches or crucifix designs.
 
-We also carry related items like [Catholic Scapulars](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) and [Rose Fragrance Wooden Beads](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) (those 6mm beads I mentioned earlier — they’re scented, surprisingly popular for first communion favors).
 
 ### The Bottom Line
 
@@ -133,15 +132,3 @@ You don’t need a massive catalog to succeed in church store dropshipping. Pick
 We’ve been doing this long enough to know what works. Wood rosaries outsell plastic ones. 8mm outsells everything else. Hand-carved beads keep customers coming back. And if you’re just starting, 12 pieces is all you need to test the waters.
 
 Give it a shot. Worst case, you’re stuck with a dozen beautiful rosaries. Best case, you find your bestseller.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-

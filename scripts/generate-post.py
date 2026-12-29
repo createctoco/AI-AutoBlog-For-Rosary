@@ -365,10 +365,6 @@ Example format:
 """
 
 def build_article_prompt(keyword, alibaba, facts):
-    products = alibaba["products"]
-    store = alibaba["store"]
-    product_list = "\n".join([f"  - {p}" for p in products]) if products else ""
-
     return f"""Write a useful B2B article for buyers of Catholic religious goods.
 
 {format_business_facts(facts)}
@@ -405,8 +401,7 @@ Requirements:
 - Use Markdown: ## for H2, ### for H3
 - Organize the article around the reader's decision rather than a fixed template
 - Use 3-5 descriptive Markdown headings (## or ###)
-- Naturally mention the Alibaba store ({store}) and 1-2 relevant product links in the body:
-{product_list}
+- Do NOT mention Alibaba, alibaba.com, or any Alibaba store or product links in the article body
 - Finish with a practical next step; do not add a generic conclusion section
 - Do NOT include a title (H1) — we add it separately
 - Do NOT include meta description or JSON-LD (we add separately)
@@ -513,13 +508,8 @@ def validate_article(article_md, facts, alibaba=None):
     heading_count = len(re.findall(r"(?m)^#{2,3}\s+", article_md))
     if not 3 <= heading_count <= 7:
         raise ValueError(f"Article heading count {heading_count} is outside 3-7")
-    if alibaba:
-        store = alibaba.get("store")
-        products = alibaba.get("products", [])
-        if store and store not in article_md:
-            raise ValueError("Article is missing the approved Alibaba store link")
-        if products and not any(link in article_md for link in products):
-            raise ValueError("Article is missing an approved product link")
+    if re.search(r"(?i)alibaba", article_md):
+        raise ValueError("Article must not mention Alibaba or include Alibaba links")
     return article_md
 
 def generate_validated_article(keyword, alibaba, facts, api_key, model, api_url, draft_attempts=3):
@@ -582,10 +572,6 @@ def build_markdown(title, keyword, article_md, alibaba, featured_image, faq_json
     if os.path.exists(filepath):
         filepath = f"content/posts/{slug}-{time_str}.md"
 
-    store = alibaba["store"]
-    products = alibaba["products"]
-    random_links = random.sample(products, min(2, len(products))) if products else []
-
     iso_date = now.strftime("%Y-%m-%dT%H:%M:%S+08:00")
 
     # Escape double quotes in title for safe YAML
@@ -613,22 +599,7 @@ def build_markdown(title, keyword, article_md, alibaba, featured_image, faq_json
     front_matter_lines.append('---')
     front_matter = '\n'.join(front_matter_lines)
 
-    # CTA block in Markdown
-    cta = "## Shop Wholesale Rosary Beads\n\n"
-    cta += f"Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store]({store})** for factory-direct pricing.\n\n"
-    if random_links:
-        cta += "### Featured Products\n\n"
-        for link in random_links:
-            cta += f"- [View Product on Alibaba]({link})\n"
-
-    content = f"""{front_matter}
-
-{article_md}
-
----
-
-{cta}
-"""
+    content = f"{front_matter}\n\n{article_md.rstrip()}\n"
 
     return filepath, content
 

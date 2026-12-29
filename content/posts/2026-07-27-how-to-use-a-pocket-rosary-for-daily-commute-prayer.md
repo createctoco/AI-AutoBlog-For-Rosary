@@ -50,25 +50,11 @@ While the primary focus here is the daily commute, many wholesale buyers purchas
 The hand‑polished wooden beads and choice of knots make these rosaries suitable for everyday wear and tear. If you are sourcing for a specific event—such as a parish‑wide “Rosary in the Park” or a memorial service—you may want to match the bead color or wood type to the occasion. Since we do not list all available wood species or finishes in the verified business facts, please inquire about the range of options for the item you are interested in.
 
 Two product listings that illustrate the variety in this category are:
-- [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) – a wooden rosary with hand‑polished beads in a medium size suitable for a pocket.
-- [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) – a smaller 6mm bead option that is especially compact and may appeal to commuters who prefer a very discreet rosary.
 
-These are examples of the range available. For additional styles, including crucifix pendants and cord rosaries, visit our Alibaba store at [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/). There you can browse current listings and filter by size, material, and type.
+These are examples of the range available. There you can browse current listings and filter by size, material, and type.
 
 ## Practical Next Steps for Wholesale Buyers
 
 When sourcing pocket mini rosaries for daily commute prayer, start by identifying the bead size and knot style that best fits your customers’ needs. For stock orders (12‑piece MOQ), you can test two or three sizes to gather feedback. For custom‑logo orders (1,200‑piece MOQ), plan ahead for lead times and confirm all specifications—including wood type, bead diameter, knot style, and packaging details—before production.
 
-Contact us through our Alibaba store to request a quote or to verify availability for a specific item. Because dimensions, materials beyond those listed, and other details vary by product, we will confirm the exact specifications for the model you choose. Whether you are equipping a parish with prayer tools for daily commuters or supplying a retail chain, ensure that you have the correct knot and bead size by confirming the selected item before ordering.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-
+Because dimensions, materials beyond those listed, and other details vary by product, we will confirm the exact specifications for the model you choose. Whether you are equipping a parish with prayer tools for daily commuters or supplying a retail chain, ensure that you have the correct knot and bead size by confirming the selected item before ordering.

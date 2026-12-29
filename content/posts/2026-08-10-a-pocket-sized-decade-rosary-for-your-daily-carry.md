@@ -24,7 +24,7 @@ The two most important decisions when sourcing a pocket-sized decade rosary are 
 
 Bead size determines both the feel of the rosary and the audience it suits. Common sizes are 6 mm, 8 mm, 10 mm, and 12 mm, though availability varies by item. For a pocket decade rosary, 6 mm beads are the most discreet and can be carried in a small pouch, coin pocket, or keychain case. Eight-millimeter beads remain compact but offer a slightly more secure grip during prayer. Ten-millimeter and 12 mm beads are heavier and more substantial, better suited to older users or those who prefer a pronounced tactile anchor during meditation.
 
-A church buyer sourcing for a parish bookstore might carry a 6 mm version for commuters and a 10 mm version for memorial gifts. Among the current options in our store, a 6 mm wooden bead item is listed as [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html), while a more conventional [Catholic Rosary Prayer Beads 8-10mm set](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) covers the standard range. Confirm the bead size for each item before ordering, since not every size is available on every design.
+A church buyer sourcing for a parish bookstore might carry a 6 mm version for commuters and a 10 mm version for memorial gifts. Confirm the bead size for each item before ordering, since not every size is available on every design.
 
 ## Cord Construction and Customization: What to Confirm Before Ordering
 
@@ -42,16 +42,4 @@ Buyers sourcing for rosary groups, prayer ministries, or memorial programs shoul
 
 ## Next Step: Confirm Specifications Before Placing an Order
 
-Because availability varies by item, the practical next step is to select one or two candidate designs from the store, note the bead size and knot style you need, and confirm them with us before ordering. For distributors planning a custom parish or church logo, request OEM terms at the 1200-piece level. For those testing the market or evaluating quality, start with the 12-piece in-stock minimum. You can browse the current Catholic rosary range at our [Alibaba store](https://mecrt.en.alibaba.com/). Send us the product link and your required bead size, knot type, and quantity, and we will confirm whether the selected item can be produced with those specifications.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-
+Because availability varies by item, the practical next step is to select one or two candidate designs from the store, note the bead size and knot style you need, and confirm them with us before ordering. For distributors planning a custom parish or church logo, request OEM terms at the 1200-piece level. For those testing the market or evaluating quality, start with the 12-piece in-stock minimum. Send us the product link and your required bead size, knot type, and quantity, and we will confirm whether the selected item can be produced with those specifications.

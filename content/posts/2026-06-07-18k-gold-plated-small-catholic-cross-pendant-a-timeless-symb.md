@@ -62,11 +62,11 @@ We also offer customization. Want your church name or parish logo stamped on the
 
 Here’s something we see a lot: buyers ordering small cross pendants alongside rosaries. Makes sense, right? A rosary with a matching gold cross pendant is a complete set.
 
-We’ve got a [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) line that pairs beautifully with our gold pendants. The wood beads give a warm, organic feel — real solid wood, by the way, not that plastic imitation wood you see on cheap imports. Each bead is hand-carved and polished. The 8mm size? That’s our best seller. 10mm comes close second.
+The wood beads give a warm, organic feel — real solid wood, by the way, not that plastic imitation wood you see on cheap imports. Each bead is hand-carved and polished. The 8mm size? That’s our best seller. 10mm comes close second.
 
 Some customers ask for the pendant attached directly to the rosary. Others want them separate — a rosary in one box, a pendant in another. We accommodate both. Just tell us how you want it packaged.
 
-And if you’re thinking about the logistics: our [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) collection includes options that work well as pendant chains too. Versatile pieces that move between rosary use and standalone wear.
+Versatile pieces that move between rosary use and standalone wear.
 
 ## Wholesale Pricing and Minimum Orders
 
@@ -118,7 +118,7 @@ We’ve also worked with funeral homes ordering memorial crosses for families. S
 
 ## How to Order
 
-Our [Alibaba store](https://mecrt.en.alibaba.com/) has the full catalog with current pricing. You can browse our [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) collection directly. For custom orders, send us a message with your specs — pendant size, chain length, plating color (18k gold, silver, or rose gold), and any engraving text.
+For custom orders, send us a message with your specs — pendant size, chain length, plating color (18k gold, silver, or rose gold), and any engraving text.
 
 We respond within 24 hours. Usually faster.
 
@@ -129,15 +129,3 @@ If you’re not sure what sells best, just ask. We’ve been in this business lo
 Faith is personal. A cross pendant isn’t just jewelry. It’s a statement of belief, a reminder of Christ’s sacrifice, a comfort in hard times. When we make these pendants, we keep that in mind. Every polish, every plating check, every careful inspection — it’s all for someone who will wear this cross close to their heart.
 
 We’re a [Catholic rosary beads](/categories/rosary-beads/) factory. We know what matters to Catholic buyers. If you’ve got questions about our 18k gold plated small cross pendants, reach out. We’re happy to talk specifics — pricing, customization, shipping timelines. No pressure. Just good products made by people who care.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-

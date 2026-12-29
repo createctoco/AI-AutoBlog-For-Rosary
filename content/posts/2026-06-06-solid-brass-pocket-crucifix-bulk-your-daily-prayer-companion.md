@@ -40,7 +40,7 @@ You’d be surprised how many churches and religious goods stores order these in
 
 I’ve had customers tell me they’ve carried the same brass crucifix for over a decade. The brass develops a patina over time, which some people love. Others want it shiny forever, so we offer a nickel-plated version too. But the brass core is what gives it that heft. You can feel it in your hand. It’s not a toy.
 
-We also make rosaries that pair well with these crucifixes. If you’re ordering for a parish or a store, you might want to check out our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html). The brass on those matches the pocket crucifixes perfectly. Same finish, same quality control. Some customers buy them separately, some ask for a combo pack. We can do that.
+We also make rosaries that pair well with these crucifixes. The brass on those matches the pocket crucifixes perfectly. Same finish, same quality control. Some customers buy them separately, some ask for a combo pack. We can do that.
 
 ## The problem with most pocket crucifixes on the market
 
@@ -48,7 +48,7 @@ They’re too thin. Or the corpus breaks off. Or the finish flakes. I’ve seen 
 
 We solved that by making our crucifixes a bit thicker. About 3mm at the thickest part of the cross. That may not sound like much, but it makes a difference. We also weld the corpus to the cross. Not glue. Not a cheap press fit. Actual welding. Then we hand-file the joint smooth. It takes longer, but you don’t get returns.
 
-We’ve got a [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) line that uses the same brass and the same approach. That one’s a bit more decorative, but the core is the same solid metal.
+That one’s a bit more decorative, but the core is the same solid metal.
 
 ## Who buys these in bulk?
 
@@ -62,11 +62,10 @@ We’ve learned this the hard way. One time, we shipped 5,000 crucifixes to a di
 
 We also do private labeling. Some customers want their parish name or a specific verse on the back. We can engrave that. Minimums apply, but we’re flexible. If you’re a church group ordering for a retreat, we can work with smaller quantities. Call us.
 
-## Let’s talk about the Alibaba store
 
-If you’re reading this and you’re an importer or a church buyer, you’ve probably seen our [Alibaba store](https://mecrt.en.alibaba.com/). We keep it updated with current stock and pricing. The small pocket crucifixes are listed there, but we also have other items that might interest you. For example, our [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) is a popular add-on. It’s a longer rosary that can be worn as a necklace, with a solid brass crucifix at the end. Some customers buy both and use the pocket crucifix as a backup.
+We keep it updated with current stock and pricing. The small pocket crucifixes are listed there, but we also have other items that might interest you. It’s a longer rosary that can be worn as a necklace, with a solid brass crucifix at the end. Some customers buy both and use the pocket crucifix as a backup.
 
-We also carry a [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) rosary, which is a different product entirely but appeals to a different customer. The point is, we make a lot of Catholic religious goods. Brass crucifixes are just one part of what we do. But they’re a part we take seriously.
+The point is, we make a lot of Catholic religious goods. Brass crucifixes are just one part of what we do. But they’re a part we take seriously.
 
 ## A note on pricing
 
@@ -78,18 +77,6 @@ For bulk orders of 1,000 pieces or more, we can bring the unit price down signif
 
 If you’re on the fence about ordering, just request a sample. We’ll send you one for the cost of shipping. Hold it in your hand. Bend it a little. See if you can break it. That’s the best way to understand the quality. We’ve been doing this since 1998. We’re not going anywhere.
 
-We also make [Catholic Scapulars Worship Embroidery Liturgical Stole](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html), which is a whole different product line. But I’m not here to pitch everything. Just the crucifixes. And maybe the rosaries that go with them.
+But I’m not here to pitch everything. Just the crucifixes. And maybe the rosaries that go with them.
 
 Solid brass. Small enough to carry. Built to last. That’s what we do. If that’s what you need, get in touch. We’ll take care of you.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-

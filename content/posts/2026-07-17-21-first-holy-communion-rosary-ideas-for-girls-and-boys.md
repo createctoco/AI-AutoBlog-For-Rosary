@@ -55,20 +55,8 @@ Before finalizing your order, review these decision criteria:
 - **Customization eligibility**: For OEM orders, ensure the rosary includes a tag or packaging that can be printed with your church or school name.
 - **Order quantity**: For custom-logo orders, 1200 pieces is the minimum. For standard in-stock rosaries, 12 pieces is the minimum.
 
-You can browse our selection of First Holy Communion rosaries at our Alibaba store: [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/). Two relevant product lines to consider are the Catholic [Rosary Prayer Beads](/categories/rosary/) in 8-10mm wood ([link](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)) and the Catholic Rosary Crucifix Religious Jewelry Saint model ([link](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)). Both are suitable for children and can be ordered in the quantities described above.
+Both are suitable for children and can be ordered in the quantities described above.
 
 ### Next Step for Buyers
 
-If you are planning a First Holy Communion order, identify the bead size and knot type that best suits your group. Then contact us through the Alibaba store to confirm availability for your preferred item and to discuss customization if needed. We can provide details on which models accept logos or church names on tags or packaging.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-
+If you are planning a First Holy Communion order, identify the bead size and knot type that best suits your group. We can provide details on which models accept logos or church names on tags or packaging.

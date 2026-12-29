@@ -64,4 +64,3 @@ If the Our Lady medal fits the gaps in your current catalog, the practical next 
 ## Request a Wholesale Quote
 
 Interested in sourcing **Stainless Steel Our Lady Medal Pendants: Wholesale Buying Guide** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/catholic-stainless-steel-our-lady-medal-christian-embossed-oval-medal-raised-edge-rays-of-light-virgin-mary-pendant)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

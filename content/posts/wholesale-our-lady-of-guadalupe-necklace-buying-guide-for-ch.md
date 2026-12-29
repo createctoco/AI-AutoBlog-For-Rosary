@@ -60,4 +60,3 @@ Treat the 12-piece stock minimum as your evaluation route and the 1,200-piece OE
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Our Lady of Guadalupe Necklace Buying Guide for Churches & Importers** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/mecrt-virgin-mary-necklace-simple-collar-religious-our-lady-of-guadalupe-alloy-jewelry-with-cross-for-gift-wholesale)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

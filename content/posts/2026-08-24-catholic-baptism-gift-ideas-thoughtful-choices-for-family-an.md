@@ -62,16 +62,4 @@ When you are sourcing for a sacramental occasion, the stakes are higher than for
 
 ### Your Next Step
 
-Start by shortlisting two or three rosary styles that match the bead size you need for your primary audience. For a typical baptism gift program, the [8–10 mm Catholic rosary prayer beads](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) are a reasonable place to begin. For infant baptisms or children’s First Communion gifts, review the [6 mm rose fragrance wooden bead rosary](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) to see whether the smaller bead fits your plans. Then contact us through our [Alibaba store](https://mecrt.en.alibaba.com/) with your target quantity and your preferred bead size. Confirm the knot type, the packaging details, and whether your order falls below or above the OEM customization threshold. Once those three points are verified, you will have everything needed to place an order with confidence.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-
+Start by shortlisting two or three rosary styles that match the bead size you need for your primary audience. Confirm the knot type, the packaging details, and whether your order falls below or above the OEM customization threshold. Once those three points are verified, you will have everything needed to place an order with confidence.

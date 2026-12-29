@@ -64,4 +64,3 @@ Send Mecrt an inquiry through mecrt.com describing your target volume, any custo
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wood Cross Pendants: A Bulk Buying Guide for Retailers and Churches** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/premium-quality-wood-cross-pendant-fashionable-wooden-cross-ornament-for-jewelry)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

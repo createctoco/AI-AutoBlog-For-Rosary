@@ -62,4 +62,3 @@ This rosary is a low-risk way to test a brighter, more contemporary devotional S
 ## Request a Wholesale Quote
 
 Interested in sourcing **Best Catholic Rosary Crucifix Necklaces for Wholesale Buyers** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/catholic-rosary-crucifix-necklace-colorful-cross-polymer-clay-8mm-6mm-colored-patterned-beads-prayer-beads-jesus-alloy-pendant)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

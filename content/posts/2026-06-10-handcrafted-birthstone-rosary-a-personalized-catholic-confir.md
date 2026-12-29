@@ -56,7 +56,7 @@ Then the birthstone. We set the stone bead as the centerpiece — usually the �
 
 The stringing matters too. We can tie Peruvian knot or flat knot — whichever you prefer. Peruvian knot is tighter, less likely to loosen over time. Flat knot lays flatter against the beads, looks cleaner for display. We ask our wholesale clients which they want before we start production.
 
-And the crucifix? We’ve got options. You can browse our [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) line for ideas. Stainless steel, silver-plated, even wood crosses that match the beads. Some parishes order the crucifix separately and assemble later. Others want it all done at our end.
+And the crucifix? We’ve got options. Stainless steel, silver-plated, even wood crosses that match the beads. Some parishes order the crucifix separately and assemble later. Others want it all done at our end.
 
 ### Why B2B Buyers Keep Coming Back to Us
 
@@ -72,7 +72,7 @@ We also offer custom LOGO options. Your church name, parish name, even a specifi
 
 We’ve shipped to diocesan warehouses, monastery gift shops, even a couple of cathedral bookstores. One buyer told us their confirmation class of 80 kids wanted different birthstones — we handled it. No drama. Just good communication and consistent product.
 
-Check out our [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) for a style that works well with birthstone accents. That pendant design is popular for teenage girls — delicate but not flimsy.
+That pendant design is popular for teenage girls — delicate but not flimsy.
 
 ### The Seasonal Timing Matters
 
@@ -84,13 +84,13 @@ We see a spike in orders around February for May confirmations. Then another wav
 
 I mentioned 8mm is our best seller. Let me explain why.
 
-8mm beads are big enough to feel substantial in the hand but not so big that the rosary becomes bulky. For a teenager or adult, it’s the sweet spot. Our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) line gives you both size options in one listing. The 10mm is chunkier, more traditional. Some older parishioners prefer it because it’s easier to grip.
+8mm beads are big enough to feel substantial in the hand but not so big that the rosary becomes bulky. For a teenager or adult, it’s the sweet spot. The 10mm is chunkier, more traditional. Some older parishioners prefer it because it’s easier to grip.
 
-For children’s confirmations, we sometimes recommend 6mm. It’s smaller, lighter. We’ve got a [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) option that’s surprisingly popular with younger girls. The scent is subtle, not overpowering.
+For children’s confirmations, we sometimes recommend 6mm. It’s smaller, lighter. The scent is subtle, not overpowering.
 
 ### A Quick Word on Other Gift Items
 
-While birthstone rosaries are our focus here, some buyers pair them with other items for [confirmation gift sets](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/). A rosary plus a scapular, for example. We make those too. Our [Catholic Scapulars Worship Embroidery Liturgical Stole](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) line includes hand-embroidered designs that complement the rosaries nicely.
+While birthstone rosaries are our focus here, some buyers pair them with other items for [confirmation gift sets](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/). A rosary plus a scapular, for example. We make those too.
 
 But if you’re just starting, stick with the birthstone rosary. It’s the item that gets the most positive feedback. We’ve had buyers reorder three, four times because the first batch sold out so fast.
 
@@ -98,18 +98,6 @@ But if you’re just starting, stick with the birthstone rosary. It’s the item
 
 If you’re sourcing confirmation gifts for a parish, a school, or a wholesale ministry, birthstone rosaries are a solid bet. They’re personal, they’re durable, and they carry real meaning.
 
-We’re just a factory — we don’t pretend to be theologians. But we know wood, we know beads, and we know what sells. Our [Alibaba store](https://mecrt.en.alibaba.com/) has the full catalog. Browse around. See what fits your budget and your timeline.
+We’re just a factory — we don’t pretend to be theologians. But we know wood, we know beads, and we know what sells. Browse around. See what fits your budget and your timeline.
 
 And if you’ve got questions about birthstone colors, custom packaging, or MOQ — just ask. We reply fast. We ship on time. And we take pride in making rosaries that people actually want to use.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-

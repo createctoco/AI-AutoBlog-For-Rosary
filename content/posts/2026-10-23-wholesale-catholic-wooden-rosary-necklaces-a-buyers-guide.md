@@ -56,4 +56,3 @@ Reach out to Mecrt through mecrt.com with your projected volume and any packagin
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Catholic Wooden Rosary Necklaces: A Buyer's Guide** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/catholic-rosary-crucifix-vintage-necklace-religious-jewelry-gift-wooden-beads-classic-rosaries-with-cross-jesus-wholesale)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

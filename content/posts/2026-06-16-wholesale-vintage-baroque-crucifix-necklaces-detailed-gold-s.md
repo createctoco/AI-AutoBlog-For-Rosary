@@ -70,9 +70,9 @@ Here’s something we’ve noticed. A lot of our wholesale buyers don’t just o
 
 Our wooden rosaries use real solid wood. Not plastic, not resin imitation. Each bead is hand-carved and polished. The 8mm size? That’s our best seller. 10mm comes close second. We can do Peruvian knot or flat knot for the connections — up to you. Some customers prefer the look of a flat knot for a cleaner finish. Others like the Peruvian knot because it’s more traditional.
 
-Take a look at this rosary set we make: [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html). It comes with a gold-tone crucifix that’s simple but elegant. If you want something more ornate, we can swap the crucifix for a baroque style. That’s the advantage of working with a factory — we mix and match components.
+It comes with a gold-tone crucifix that’s simple but elegant. If you want something more ornate, we can swap the crucifix for a baroque style. That’s the advantage of working with a factory — we mix and match components.
 
-We also have a dedicated crucifix and religious jewelry line here: [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html). All handmade, all inspected before packing.
+All handmade, all inspected before packing.
 
 ### Why Church Buyers Come Back to Us
 
@@ -90,7 +90,7 @@ We’ve seen some buyers start with 12 pieces, test the market, then come back f
 
 A baroque crucifix needs a good chain. A thin snake chain? No. A delicate cable chain? Also no. You need something substantial — a curb chain at least 2mm wide, or a rolo chain with solid links. We supply both.
 
-If you’re ordering just the crucifix (no chain), we can package them individually in velvet pouches or bulk in poly bags. If you want the full necklace, we string it and package it ready for retail. Our [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) comes with a matching chain already attached. That one’s popular for [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/).
+If you’re ordering just the crucifix (no chain), we can package them individually in velvet pouches or bulk in poly bags. If you want the full necklace, we string it and package it ready for retail. That one’s popular for [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/).
 
 ### A Few Practical Tips for Wholesale Buyers
 
@@ -105,20 +105,8 @@ We’ve been in this business long enough to know what sells. Baroque crucifixes
 
 ### Final Thoughts
 
-If you’re looking for vintage baroque gold crucifix necklaces for wholesale, we can help. Our factory is on Alibaba: [MECRT on Alibaba](https://mecrt.en.alibaba.com/). You can browse our catalog, send us a message, or request a quote. We’re straightforward. No sales fluff. Just good rosaries and crucifixes made by people who care.
+If you’re looking for vintage baroque gold crucifix necklaces for wholesale, we can help. You can browse our catalog, send us a message, or request a quote. We’re straightforward. No sales fluff. Just good rosaries and crucifixes made by people who care.
 
-We also make scapulars, liturgical stoles, and other Catholic items. Check out our [Catholic Scapulars Worship Embroidery](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) if that’s something your customers ask for.
+We also make scapulars, liturgical stoles, and other Catholic items.
 
 Send us a message. Tell us what you need. We’ll give you a price and a timeline. Simple as that.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-

@@ -66,7 +66,7 @@ When we combine that with a rosary, something happens. It’s not just a necklac
 
 The crucifix on these auto rosaries is important too. We use the classic St. Benedict crucifix — the one with the cross and the lettering. Some buyers prefer the plain crucifix. We offer both. But for rearview mirror use, the St. Benedict version outsells the plain one about 3 to 1.
 
-Check out our [Catholic Rosary Crucifix Religious Jewelry Saint Benedict collection](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) if you want to see what I mean. That St. Benedict medal on the chain? It’s a favorite for car use.
+That St. Benedict medal on the chain? It’s a favorite for car use.
 
 ## Customization Options for Church Groups and Parishes
 
@@ -76,7 +76,7 @@ We do custom logos. Your church name, parish name, even a short Bible verse — 
 
 The rope? We can tie it two ways. Peruvian knot — that’s the classic style, tight and clean. Or flat knot, which lies flatter against the mirror. Most customers go with Peruvian knot for durability. But we’ve had a few parishes request flat knot for elderly drivers who want something less bulky.
 
-For OEM orders, the minimum is 1200 pieces. That gets you your own design, custom packaging, logo — the whole package. If you need smaller quantities, our in-stock items start at just 12 pieces. [This particular model](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) is one of our most popular for auto use. We keep it in stock year-round.
+For OEM orders, the minimum is 1200 pieces. That gets you your own design, custom packaging, logo — the whole package. If you need smaller quantities, our in-stock items start at just 12 pieces. We keep it in stock year-round.
 
 ## The Practical Side of Auto Rosaries
 
@@ -91,7 +91,7 @@ We’ve seen these rosaries used at:
 
 The beauty of the wooden beads is that they last. I’ve had customers tell me their auto rosary has been hanging in the same car for five years. The wood darkens a little with age. The crucifix gets a patina. But it still prays the same.
 
-If you want something smaller, our [Rose Fragrance Wooden Bead 6mm Holy collection](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) is popular for compact cars. The rose scent is subtle — not overpowering. Some customers love it, some prefer unscented. We offer both.
+The rose scent is subtle — not overpowering. Some customers love it, some prefer unscented. We offer both.
 
 ## Why Import from Our Factory?
 
@@ -99,9 +99,9 @@ You’ve probably seen cheap auto rosaries on Amazon or eBay. $2.99 with free sh
 
 We don’t play that game. Our rosaries are made by Catholic craftsmen who understand what these items mean to the faithful. Every bead is blessed before it leaves our workshop. We take that seriously.
 
-Check our [Alibaba store](https://mecrt.en.alibaba.com/) — you’ll see the difference. The detail on the crucifixes. The smoothness of the wooden beads. The strength of the cord. We’ve been making rosaries for over a decade. We know what holds up in a car.
+The detail on the crucifixes. The smoothness of the wooden beads. The strength of the cord. We’ve been making rosaries for over a decade. We know what holds up in a car.
 
-For group orders, we can also include [Catholic Scapulars Worship Embroidery Liturgical Stole](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) as part of a bundle. Many churches order scapulars and rosaries together for parish events. Saves on shipping too.
+Many churches order scapulars and rosaries together for parish events. Saves on shipping too.
 
 ## One Last Thing About the Cord
 
@@ -117,16 +117,4 @@ If you’re a wholesale buyer looking for rearview mirror rosaries that actually
 
 People buy these for themselves, for their kids, for their parents. They buy them as gifts for friends going through tough times. They buy them because driving can be dangerous, and having something holy in the car brings peace.
 
-We’ve been making these for years. We’ll keep making them. Stop by our [store](https://mecrt.en.alibaba.com/) and take a look. If you have questions about MOQ, sizing, or customization, just send us a message. We’re here to help.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-
+We’ve been making these for years. We’ll keep making them. If you have questions about MOQ, sizing, or customization, just send us a message. We’re here to help.

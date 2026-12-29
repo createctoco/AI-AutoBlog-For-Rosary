@@ -55,7 +55,7 @@ Wait 2-5 minutes, then check your site at `https://yourusername.github.io/AI-Aut
 
 - **Fully automated**: Set once, articles generate on schedule forever
 - **B2B SEO optimized**: Prompts tuned for wholesale buyer intent
-- **Alibaba traffic引流**: Sidebar + article footer + inline links
+- **Footer store link**: The Alibaba store link is rendered by the site footer, not inserted into article bodies
 - **Auto images**: AI-generated featured images for each article
 - **SEO ready**: Hugo static site, fast loading, Google-friendly
 - **Review mode**: Optional PR-based review before publishing

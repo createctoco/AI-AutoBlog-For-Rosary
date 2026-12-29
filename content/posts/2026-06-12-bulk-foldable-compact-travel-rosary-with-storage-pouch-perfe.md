@@ -79,11 +79,8 @@ For our in-stock items, you can start with just 12 pieces. That’s for testing 
 
 The more you order, the less you pay per piece. Simple math.
 
-You can browse our travel rosary options on our Alibaba store: [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/). Check out this 8mm wooden rosary with crucifix — it’s a popular pick for travel sets: [https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
 
-We also have a version with a saint centerpiece, which some buyers prefer for [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/): [https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
 
-And if you’re looking for something with a pendant cross that can also be worn as a necklace: [https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
 
 ## A Few Practical Notes for Importers
 
@@ -111,16 +108,4 @@ We’re not a faceless supplier. We’re a Catholic family business that’s bee
 
 If you’re looking for a reliable source for foldable travel rosaries with pouches, give us a try. Start with a small order. See the quality. Feel the beads. Then we’ll talk quantity.
 
-You can reach us through the Alibaba store or just send a message. We’ll get back to you — usually within 24 hours.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-
+We’ll get back to you — usually within 24 hours.

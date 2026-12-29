@@ -65,7 +65,7 @@ Here’s where it gets interesting. These components aren’t ending up only on 
 
 We got an order last month from a parish in Texas ordering 2,400 pieces. They wanted 12 different saints, 200 each. Took us three weeks to get the tooling right on all 12 dies. Worth it.
 
-If you’re looking to source bulk components like these, check our [Alibaba store](https://mecrt.en.alibaba.com/). We keep stock on the most popular saints — Our Lady of Guadalupe, St. Joseph, St. Michael, St. Francis, St. Anthony. The usual suspects. But we can also custom-stamp any saint you need, as long as you have the image file or an existing die.
+We keep stock on the most popular saints — Our Lady of Guadalupe, St. Joseph, St. Michael, St. Francis, St. Anthony. The usual suspects. But we can also custom-stamp any saint you need, as long as you have the image file or an existing die.
 
 ### Mixing Medals with Wooden Beads
 
@@ -73,7 +73,7 @@ We’ve seen a growing number of buyers pairing these tiny saint medals with our
 
 Our wooden beads are real solid wood. Not plastic. Not resin. Real olive wood or rosewood, hand-carved and polished one bead at a time. You can feel the grain. Some buyers tell us their customers specifically request “the wooden ones that smell like a church.” That’s the olive wood.
 
-We offer these beads in 6mm, 8mm, 10mm, and 12mm. The 8mm is our best seller by a long shot. 10mm comes close second. The 6mm is too small for most adult hands — works for children’s rosaries or bracelets. The 12mm is for people who want a chunky, heavy feel. You can see the full selection here: [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html).
+We offer these beads in 6mm, 8mm, 10mm, and 12mm. The 8mm is our best seller by a long shot. 10mm comes close second. The 6mm is too small for most adult hands — works for children’s rosaries or bracelets. The 12mm is for people who want a chunky, heavy feel.
 
 If you’re buying the beads and the medals together, we can pre-string them for you. Or we can ship them loose. Up to you. We do both.
 
@@ -85,7 +85,6 @@ We’ve also done runs where the medal itself has a specific prayer on the rever
 
 For the bracelets, we can assemble them with your choice of cord. We use either Peruvian knot or flat knot, depending on what you prefer. Peruvian knot is tighter, more uniform. Flat knot is more traditional, gives a slightly looser drape. We’ll send you samples of both if you ask.
 
-Check out our [Catholic Rosary Crucifix Religious Jewelry Saint Medal](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) page for more on the medal options.
 
 ### A Note on Pricing
 
@@ -93,7 +92,6 @@ We keep bulk pricing simple. For our in-stock saint medals, you can start with j
 
 For OEM orders with your own design or logo, MOQ is 1,200 pieces. We’ve done runs as small as 500 for repeat customers, but that’s the exception, not the rule.
 
-Our [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) line has been moving well too — people like pairing the cross pendant with the saint medal on the same bracelet.
 
 ### Why We’re Sticking to Catholic
 
@@ -107,20 +105,7 @@ But if you need 2,000 tiny St. Benedict medals with custom back stamps and a vel
 
 We’ve been at this for over a decade. We’ve shipped to parishes in 30 countries. We’ve seen trends come and go — remember the glow-in-the-dark rosary phase? That was weird. But the tiny saint medal bracelet component? That one’s sticking around. It’s simple, it’s personal, and it’s affordable for the end customer.
 
-If you want to see what we’re talking about, browse our [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) listing — people are combining those scented beads with saint medals for a unique sensory prayer experience. Not something I’d have predicted, but it works.
+Not something I’d have predicted, but it works.
 
-Or if scapulars are more your thing, we make those too: [Catholic Scapulars Worship Embroidery Liturgical Stole](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html).
 
-Give us a call or send a message on Alibaba. We’ll send you samples, talk finishes, and figure out what works for your customers. No pressure. Just honest talk about religious goods.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-
+We’ll send you samples, talk finishes, and figure out what works for your customers. No pressure. Just honest talk about religious goods.

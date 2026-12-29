@@ -52,13 +52,13 @@ Here’s the thing nobody tells you: if you wait until November to place your wh
 
 Let me be blunt. We’ve shipped to over 200 churches and religious goods distributors globally. The pattern is consistent.
 
-**Rosaries are the #1 Christmas souvenir.** Not even close. People buy them for godchildren, for grandparents, for the Catechism class kids. Our [8mm and 10mm solid wood rosaries](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) dominate the bulk order list every single year. Why? Because they’re affordable enough to buy in quantity but still feel substantial. Not plastic. Not resin pretending to be wood. Real wood, hand-carved, hand-polished.
+**Rosaries are the #1 Christmas souvenir.** Not even close. People buy them for godchildren, for grandparents, for the Catechism class kids. Why? Because they’re affordable enough to buy in quantity but still feel substantial. Not plastic. Not resin pretending to be wood. Real wood, hand-carved, hand-polished.
 
 One parish in Chicago ordered 500 of these for their Christmas novena gift bags. They came back two weeks later for 300 more.
 
-**Second biggest seller: crucifix necklaces.** Not the cheap die-cast metal ones. The ones with weight. Our [crucifix and religious jewelry line](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) has been getting reordered like crazy. People wear them under their sweaters during winter. It’s a quiet thing — but it moves.
+**Second biggest seller: crucifix necklaces.** Not the cheap die-cast metal ones. The ones with weight. People wear them under their sweaters during winter. It’s a quiet thing — but it moves.
 
-And then there’s the wildcard. **Rose fragrance wooden rosaries.** Honest to God, we did not expect this to take off. But the [6mm rose-scented wooden bead rosary](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) sold out twice last Christmas season. The scent comes from the natural wood oil, not some chemical spray. Women buy them for their mothers, for their daughters. It’s a sensory thing — you hold it, you pray, you smell the rosewood.
+And then there’s the wildcard. **Rose fragrance wooden rosaries.** Honest to God, we did not expect this to take off. The scent comes from the natural wood oil, not some chemical spray. Women buy them for their mothers, for their daughters. It’s a sensory thing — you hold it, you pray, you smell the rosewood.
 
 ## The Logistics of Bulk Church Orders (What Nobody Tells You)
 
@@ -88,7 +88,7 @@ Not every buyer needs 1,200 pieces. Maybe you run a small parish gift shop. Mayb
 
 Our in-stock items start at just 12 pieces per style. No custom logo, no special packaging — but you get the same quality. Same solid wood. Same hand-carved beads. Same durable knotting.
 
-We’ve had Catholic school teachers order 24 rosaries for their confirmation class. We’ve had funeral homes order 50 for memorial services. The [rosary necklace with Jesus cross pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) is popular for this — it’s wearable, it’s tasteful, it doesn’t scream “I’m a souvenir.”
+We’ve had Catholic school teachers order 24 rosaries for their confirmation class. We’ve had funeral homes order 50 for memorial services.
 
 The pricing scales. Buy 12, pay one price. Buy 100, pay less. Buy 1,000, pay even less. It’s not complicated.
 
@@ -106,22 +106,10 @@ Christmas 2024 is 16 weeks away as I write this. If you’re planning a bulk ord
 
 We’ve got production slots open for October delivery. After that, we’re booked solid through mid-December.
 
-You can browse our full catalog on [our Alibaba store](https://mecrt.en.alibaba.com/). We’ve got rosaries, scapulars, crucifixes, and more. Filter by material, size, style, price. See what other churches are buying.
+We’ve got rosaries, scapulars, crucifixes, and more. Filter by material, size, style, price. See what other churches are buying.
 
 Or just send us a message. Tell us your quantity, your timeline, your budget. We’ll tell you what’s realistic.
 
 Christmas comes every year. But the preparation doesn’t have to be stressful. Get the order in early, get the quality you deserve, and spend December focusing on what actually matters.
 
 We’ll handle the beads.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-

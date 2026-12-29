@@ -66,4 +66,3 @@ Send Mecrt an inquiry through mecrt.com with your target quantity, customization
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Catholic Rosary Beads: A Buyer’s Guide for Churches and Importers** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/mecrt-rosaries-religious-catholic-rosary-beads-with-jesus-pendant-rosary-jewelry-resurrection-sunday-christmas-gifts-wholesale)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

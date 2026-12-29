@@ -67,17 +67,17 @@ I’ve had buyers tell me they went through a trading company first. Paid 40% mo
 
 We cast the metal crosses in-house. We bake the enamel in our own ovens. We test every magnet before packing. Last month, we rejected a whole batch of 500 pieces because the magnet strength was 10% below spec. Cost us a few hundred dollars. But I’d rather lose that than lose a customer.
 
-You can see our full catalog on our Alibaba store: https://mecrt.en.alibaba.com/. We update listings every quarter. Right now, our best-selling decorative cross fridge magnet SKU is the **8mm faceted cross with silver plating** — it’s lightweight, scratch-resistant, and comes in a poly bag with a card.
+We update listings every quarter. Right now, our best-selling decorative cross fridge magnet SKU is the **8mm faceted cross with silver plating** — it’s lightweight, scratch-resistant, and comes in a poly bag with a card.
 
 ### Mix and Match: Fridge Magnets With Other Catholic Souvenirs
 
 Here’s a strategy I keep recommending to church gift shop buyers: bundle the magnets with rosaries or scapulars. The magnet becomes the entry-level item ($3 retail), and the rosary is the upsell ($8–$15 retail).
 
-For example, check out this **8-10mm Catholic rosary prayer beads** link: https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html. Pair it with a matching cross magnet in the same finish — customers love that coherence.
+Pair it with a matching cross magnet in the same finish — customers love that coherence.
 
-We also have a **crucifix religious jewelry pendant** that works well as a premium add-on: https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html. Some wholesale clients order the pendant as a standalone product but include a free magnet with every 100 units. That drives repeat traffic to their store.
+Some wholesale clients order the pendant as a standalone product but include a free magnet with every 100 units. That drives repeat traffic to their store.
 
-And if you’re looking for something unique, we stock **rose fragrance wooden beads** — 6mm holy beads that smell like real roses: https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html. Those are popular in retreat centers.
+Those are popular in retreat centers.
 
 ### How to Order Wholesale Without Getting Stuck With Dead Stock
 
@@ -89,7 +89,7 @@ One tip: if you’re importing to Europe, we can supply the CE mark and REACH co
 
 ### What About Scapulars and Liturgical Items?
 
-Not everything has to be a magnet. Some of our wholesale clients also buy **Catholic scapulars** — the traditional wool ones or the embroidered polyester versions. We make those too: https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html
+Not everything has to be a magnet. Some of our wholesale clients also buy **Catholic scapulars** — the traditional wool ones or the embroidered polyester versions.
 
 Those are often sold alongside magnets in church gift shops. The scapular is for the devotee who wants a wearable item. The magnet is for the casual visitor. Both serve the same mission — keeping the faith visible.
 
@@ -114,24 +114,12 @@ Decorative cross fridge magnets are a low-risk, high-turnover product for any Ca
 
 We’ve been making these for 22 years. We know the molds. We know the magnets. We know what sells.
 
-If you want to see the full range, head over to our Alibaba page: https://mecrt.en.alibaba.com/. Or just message me directly through the store — I answer all inquiries within 24 hours, even on Sundays.
+Or just message me directly through the store — I answer all inquiries within 24 hours, even on Sundays.
 
-You can also check out one of our most popular rosary necklaces with a cross pendant: https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html. People buy that as a gift set — one necklace, one magnet, one prayer card.
+People buy that as a gift set — one necklace, one magnet, one prayer card.
 
-Or this **8-10mm rosary beads** variant with a different style: https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html. It’s a bestseller in South America.
+Or this **8-10mm rosary beads** variant with a different style: . It’s a bestseller in South America.
 
 We’re not a faceless corporation. We’re a family-run factory that still prays the Rosary every morning before the first shift. That’s not a marketing line — that’s just how we do things.
 
 Drop us a line. Let’s talk about your next order. Even if it’s just 200 magnets to test the market. We’ll treat you the same as a container buyer.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-

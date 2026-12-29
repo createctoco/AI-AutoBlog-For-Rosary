@@ -66,4 +66,3 @@ Send Mecrt your target volume, preferred finish, and any engraving or packaging 
 ## Request a Wholesale Quote
 
 Interested in sourcing **A Wholesale Buying Guide to Catholic Cross Pendants and Necklaces** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/catholic-cross-of-jesus-fashion-jewelry-pendants-and-accessories-vintage-plain-diy-braided-necklace-religious-alloy)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

@@ -79,18 +79,6 @@ When sourcing rosaries for resale or church distribution, keep these historical 
 
 The [history of the rosary](/posts/the-history-and-symbolism-of-the-59-bead-catholic-rosary/) is a history of adaptation: from prayer ropes to structured decades, from simple wood to varied materials, from private devotion to public parish use. As a buyer, your job is to match that history to the needs of your customers.
 
-We invite you to browse our product listings to see the range of options available. For standard in-stock rosaries (minimum 12 pieces), consider the [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) or the [Rose Fragrance Wooden Bead 6mm Holy Rosary](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html). For a more decorative option, the [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) may suit weddings or Confirmation gifts.
+We invite you to browse our product listings to see the range of options available.
 
-For larger custom orders, our OEM service (minimum 1,200 pieces) allows you to add your church name or logo to tags or packaging. Contact us through our Alibaba store at [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/) with your bead size, material preference, and desired quantity. We will confirm availability and lead time based on current stock and production capacity.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-
+For larger custom orders, our OEM service (minimum 1,200 pieces) allows you to add your church name or logo to tags or packaging. We will confirm availability and lead time based on current stock and production capacity.

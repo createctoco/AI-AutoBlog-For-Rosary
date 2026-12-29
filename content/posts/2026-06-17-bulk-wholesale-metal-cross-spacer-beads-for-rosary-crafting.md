@@ -72,15 +72,11 @@ We’ve done runs where the spacers are plain crosses. Other times, buyers want 
 
 One thing we always tell wholesale buyers: order samples first. Seriously. A photo online never tells the full story. Get the spacers in your hand. String them on your beads. See how they sit.
 
-### Our Alibaba Store — What You’ll Find There
 
-We’re not a faceless factory. We’re a Catholic rosary beads manufacturer that actually cares about what we produce. You can browse our full range on our Alibaba store: [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/)
+We’re not a faceless factory. We’re a Catholic rosary beads manufacturer that actually cares about what we produce.
 
 Some products that pair especially well with metal cross spacers:
 
-- Our [8-10mm Catholic rosary prayer beads](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) — solid wood, hand-carved, ready for customization. Add metal spacers and they look twice as premium.
-- The [Catholic rosary crucifix religious jewelry](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) line — these already come with quality crucifixes, but swapping in metal spacer beads between the main beads changes the whole feel.
-- Our [rose fragrance wooden bead rosary](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) — 6mm beads, smaller profile, but metal cross spacers give it that extra detail that customers notice.
 
 We’ve shipped to churches, religious stores, and individual ministries all over the world. Customization is our thing.
 
@@ -104,7 +100,7 @@ One more thing — if you’re planning to add custom logo tags or packaging wit
 
 Funny thing — we’ve seen metal cross spacer beads used in ways we didn’t expect.
 
-Some buyers use them for [rosary bracelets](/categories/rosary/). Others integrate them into scapular designs. We’ve even had requests for spacer beads on [Catholic scapulars and liturgical stoles](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html). Not our typical order, but hey — if it works, it works.
+Some buyers use them for [rosary bracelets](/categories/rosary/). Others integrate them into scapular designs. Not our typical order, but hey — if it works, it works.
 
 The point is: metal cross spacers aren’t just for full rosaries. They work in smaller devotional items too. And that opens up your product line without adding complexity.
 
@@ -124,20 +120,8 @@ We’re not here to push you into a bigger order than you need. Start small, tes
 
 Metal cross spacer beads aren’t a revolution. They’re a detail. But in our experience, details are what separate a rosary that sits on a shelf from one that goes in someone’s pocket and stays there.
 
-If you’re sourcing for a church, a religious goods store, or a ministry — take a look at what we offer. Check out the [Catholic rosary necklace with cross pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) while you’re at it. See what works for your customers.
+If you’re sourcing for a church, a religious goods store, or a ministry — take a look at what we offer. See what works for your customers.
 
 We’re happy to talk about bead sizes, knot styles, logo placement, or anything else. That’s what we do.
 
-Drop us a message on Alibaba. We’ll get back to you.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-
+We’ll get back to you.

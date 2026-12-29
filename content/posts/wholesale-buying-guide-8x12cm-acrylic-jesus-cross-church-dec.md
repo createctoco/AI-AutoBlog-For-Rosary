@@ -65,4 +65,3 @@ Send Mecrt a short brief through mecrt.com: the prayer or scripture line you nee
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Buying Guide: 8x12cm Acrylic Jesus Cross Church Decor** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/812cm-jesus-cross-acrylic-scripture-home-decoration-catholic-bible-church-icon-decor-hail-mary)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

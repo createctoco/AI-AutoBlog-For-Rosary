@@ -73,4 +73,3 @@ Send an inquiry with four things: target quantity, color mix, whether you need c
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Metal Rosary Bead Boxes: A Buyer's Guide for Church Suppliers** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/wholesale-metal-rosary-bead-boxes-colorful-virgin-mary-themed-small-jewelry-boxes)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

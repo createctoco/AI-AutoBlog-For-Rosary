@@ -30,7 +30,6 @@ Confirm the attachment method and its dimensions. The bail or loop must suit the
 
 The reverse face also affects how the pendant sits. A heavier or deeper two-sided design may hang differently from a single-sided piece, and a narrow border may leave less room for a clean edge finish. Ask for the item’s dimensions and weight before approving a display or catalog description. Do not publish a size or material claim until it has been confirmed for the exact item.
 
-For pendant-format references, review the [Catholic rosary necklace Jesus cross pendant listing](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) and the [Catholic rosary crucifix religious jewelry saint listing](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html). Current options and item-level details are available through our Alibaba store at [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/).
 
 ## Choose the order route: stock quantity or custom program
 
@@ -58,16 +57,4 @@ Where a specification is not confirmed, treat it as variable by item. That appli
 
 Prepare a short sourcing brief with the saint or saints required, what should appear on each face, the intended quantity, whether a chain or pendant-only format is needed, and whether a logo, church name, or parish name must appear on a tag or package. Include the market and the presentation format so the quotation can be built around the finished unit.
 
-Send that brief through our Alibaba store or the relevant product page, and ask for item-level confirmation of both faces, attachment, packaging, MOQ route, and customization eligibility. A written specification at the quotation stage reduces the risk of approving a pendant that looks correct from the front but does not meet the order requirements from the back.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-
+A written specification at the quotation stage reduces the risk of approving a pendant that looks correct from the front but does not meet the order requirements from the back.

@@ -84,7 +84,7 @@ We can do Peruvian knot or flat knot on both sizes — that's up to you. The kno
 
 ### What About the Other Sizes?
 
-We get asked about 10mm a lot too. That's a good middle ground if you want something more substantial than 8mm but not as chunky as 12mm. Our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) line covers both sizes in one listing, so you can compare them side by side.
+We get asked about 10mm a lot too. That's a good middle ground if you want something more substantial than 8mm but not as chunky as 12mm.
 
 The 12mm? We don't sell many of those, to be honest. Too big for most people. Feels like you're holding marbles. Unless someone specifically requests it for a wall hanging or a decorative piece, we usually recommend against it.
 
@@ -92,7 +92,7 @@ The 12mm? We don't sell many of those, to be honest. Too big for most people. Fe
 
 Here's where we might sound like we're bragging, but it's just the truth. Our wooden rosaries use real solid wood — not the plastic imitation stuff you see on cheap imports. Each bead is hand-carved and polished. That matters for comfort because machine-pressed beads often have rough edges or inconsistent shapes. Hand-finished beads roll smoothly between your fingers.
 
-For our [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) line, we also offer custom finishes — matte, semi-gloss, or natural wood. The finish affects grip too. Glossy beads can feel slippery after a while. Matte has more friction.
+The finish affects grip too. Glossy beads can feel slippery after a while. Matte has more friction.
 
 ### Practical Considerations for Church Buyers
 
@@ -106,7 +106,7 @@ We've seen churches order 500 of one size and then realize half their parishione
 
 One thing we didn't expect? The 6mm is actually more popular for gift-giving than we thought. People buy them for baptism gifts, First Communion, Confirmation — the smaller size feels more appropriate for children. Plus, they're easier to pack in a small gift box.
 
-Check out our [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) line. That one surprises people — the subtle rose scent comes from the wood itself, not any coating. It's subtle enough not to be distracting but pleasant during prayer.
+That one surprises people — the subtle rose scent comes from the wood itself, not any coating. It's subtle enough not to be distracting but pleasant during prayer.
 
 ### One More Thing About Knots
 
@@ -114,28 +114,16 @@ I mentioned Peruvian vs flat knot earlier. Let me elaborate because this actuall
 
 Flat knots lie closer to the bead. That means the beads are tighter together. Some people prefer this because it feels more "connected" — like one continuous prayer. Peruvian knots have a small gap between each bead, which gives your fingers more room to feel each individual prayer.
 
-We can do either. Just tell us when you order. For our [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) line, we default to Peruvian knot unless specified otherwise. But we've done flat knot for plenty of church orders too.
+We can do either. Just tell us when you order. But we've done flat knot for plenty of church orders too.
 
 ### What About Customization?
 
-You can put your church name or parish name on the packaging or on a hang tag. We've done that for dozens of diocesan gift shops. The [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html) listing shows some examples of our custom packaging.
+You can put your church name or parish name on the packaging or on a hang tag. We've done that for dozens of diocesan gift shops. The Catholic Rosary Prayer Beads 8-10mm listing shows some examples of our custom packaging.
 
 For larger orders, we can even emboss the crucifix or centerpiece with your parish logo. Minimums apply, obviously, but it's doable.
 
 ### Final Thoughts (No Summary Mumbo Jumbo)
 
-Look, at the end of the day, you know your congregation better than we do. If they're mostly elderly, go 8mm. If it's a mix, get some of both. If you're still unsure, order a few samples first. We're on Alibaba at [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/) — just send us a message and we'll help you figure it out.
+Look, at the end of the day, you know your congregation better than we do. If they're mostly elderly, go 8mm. If it's a mix, get some of both. If you're still unsure, order a few samples first.
 
 One thing I'll say with confidence: whether you pick 6mm or 8mm, our hand-carved wooden beads will feel better than anything you've imported before. That's not marketing talk. That's just twenty years of making Rosaries talking.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-

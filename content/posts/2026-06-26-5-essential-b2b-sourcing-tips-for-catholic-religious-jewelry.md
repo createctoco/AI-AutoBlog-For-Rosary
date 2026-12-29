@@ -74,13 +74,13 @@ We’ve seen some buyers start with 12 pieces for a church bazaar, then come bac
 
 Let’s look at some actual listings so you know what we’re talking about.
 
-Our [Catholic Rosary Prayer Beads 8/10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) is the workhorse of our catalog. Solid wood beads, hand-knotted, available in both sizes. Churches order this one for everything from daily rosary groups to funeral services. It’s simple, durable, and prayerful.
+Solid wood beads, hand-knotted, available in both sizes. Churches order this one for everything from daily rosary groups to funeral services. It’s simple, durable, and prayerful.
 
-For something with a bit more presence, check out the [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html). This one includes a detailed crucifix and saint medal. Popular for [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/) and anniversary presents. The 10mm beads feel substantial in hand.
+This one includes a detailed crucifix and saint medal. Popular for [confirmation gifts](/posts/2026-06-05-wholesale-catholic-gifts-for-confirmation-meaningful-sacrame/) and anniversary presents. The 10mm beads feel substantial in hand.
 
-And if you’re looking for something that works as both a rosary and a daily necklace, the [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) is a strong option. We see a lot of demand from youth groups and young adults who want to wear their faith visibly.
+We see a lot of demand from youth groups and young adults who want to wear their faith visibly.
 
-We also have a [Rose Fragrance Wooden Bead 6mm Holy Rosary](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) that’s been surprisingly popular for first communion gifts. The subtle scent adds a sensory element that kids love. And for parishes that need liturgical items beyond rosaries, we make [Catholic Scapulars and Worship Embroidery Stoles](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) too.
+The subtle scent adds a sensory element that kids love.
 
 ### Why Work Directly with a Factory?
 
@@ -88,7 +88,7 @@ Middlemen add cost and complexity. When you source from us directly, you skip th
 
 We’ve been making Catholic rosaries for years. We understand the importance of proper crucifix design, correct bead counts, and respectful packaging. This isn’t a sideline business for us — it’s what we do.
 
-Our Alibaba store ([https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/)) shows our full catalog. Browse around. See the reviews. Check the product photos. Then send us a message with your requirements.
+Browse around. See the reviews. Check the product photos. Then send us a message with your requirements.
 
 ### A Few Practical Tips for First-Time Importers
 
@@ -109,15 +109,3 @@ We build relationships with our buyers. Many have been ordering from us for year
 If you’re looking for a reliable partner for your next bulk order, take a look at our store. Send us your requirements. We’ll give you a straight answer on pricing, timeline, and what’s possible.
 
 No fluff. Just honest manufacturing.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-

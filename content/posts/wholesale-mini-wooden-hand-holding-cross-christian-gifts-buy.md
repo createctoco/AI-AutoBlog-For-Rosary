@@ -68,4 +68,3 @@ Send Mecrt an inquiry through mecrt.com with your target quantity, whether you n
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Mini Wooden Hand Holding Cross Christian Gifts: Buyer’s Guide** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/mini-wooden-hand-holding-the-cross-holding-a-wooden-cross-as-a-christian-religious-gift)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

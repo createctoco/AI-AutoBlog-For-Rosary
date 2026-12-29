@@ -37,7 +37,7 @@ Ivory resin and natural wood are not interchangeable in production terms, and th
 
 If your brief calls for a wood rosary, note that our relevant wooden rosaries use natural solid wood rather than plastic or resin imitation wood, and the beads are hand polished. That distinction matters to buyers whose customers handle a rosary regularly and expect a natural material with visible grain. It also matters when a quotation comes back cheaper than expected: imitation wood is a different material, so confirm which one the price reflects.
 
-If your brief specifically calls for ivory resin beads, treat it as an item-level question. Availability varies by item, and the honest step is to send us the item you are considering and ask us to confirm the material, finish, and bead size before you commit to a sample or a purchase order. You can review the current catalog on our Alibaba store at https://mecrt.en.alibaba.com/, including [8–10 mm Catholic rosary prayer beads](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) and a [Catholic rosary necklace with Jesus cross pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html). Where a specification is not shown on the listing, ask rather than infer it.
+If your brief specifically calls for ivory resin beads, treat it as an item-level question. Availability varies by item, and the honest step is to send us the item you are considering and ask us to confirm the material, finish, and bead size before you commit to a sample or a purchase order. Where a specification is not shown on the listing, ask rather than infer it.
 
 ## MOQ, OEM Tags, and Church or Parish Branding
 
@@ -54,7 +54,7 @@ If your organization needs the customization to match a diocesan style guide or 
 
 ## What to Send for a Firm Quotation
 
-A single, complete enquiry removes most of the delay in a wholesale rosary order. Include the following when you contact us through https://mecrt.en.alibaba.com/:
+A single, complete enquiry removes most of the delay in a wholesale rosary order.
 
 1. **Item or listing link**, so the quotation refers to one product rather than a category.
 2. **Bead size** — 6 mm, 8 mm, 10 mm, or 12 mm — and confirmation of what is available on that item.
@@ -65,15 +65,3 @@ A single, complete enquiry removes most of the delay in a wholesale rosary order
 7. **Intended use**, such as baptism, First Communion, Confirmation, a wedding, a memorial, daily prayer, or a rosary group, since that often clarifies the size and packing decisions.
 
 Send those seven points together and we can confirm what is available on the item you have chosen, what must be adjusted, and what the order would involve.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-

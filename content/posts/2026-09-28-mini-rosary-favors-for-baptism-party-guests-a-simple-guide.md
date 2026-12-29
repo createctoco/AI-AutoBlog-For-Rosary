@@ -18,7 +18,7 @@ Baptism favors are handed out in volume and usually kept as a memento, not used 
 
 Bead diameter is the most controllable variable. Common [rosary bead sizes](/posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/) are 6 mm, 8 mm, 10 mm, and 12 mm, and availability varies by item. Smaller beads generally produce a more compact favor, but finished length also depends on knot spacing and crucifix size, which are item-specific. If the favor must fit inside a fixed envelope, pouch, or gift box, confirm the finished dimensions of the exact item instead of assuming that a small bead size guarantees a short overall length.
 
-Cord construction deserves the same attention as bead size. For relevant cord rosaries, Peruvian knots and flat knots are available, and each produces a different texture along the cord. Knot options are not universal across every cord rosary, so confirm the selected item before ordering rather than assuming both styles apply. Buyers comparing [6 mm wooden bead rosaries](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) against larger formats should treat this as a specification question, not a style preference alone.
+Cord construction deserves the same attention as bead size. For relevant cord rosaries, Peruvian knots and flat knots are available, and each produces a different texture along the cord. Knot options are not universal across every cord rosary, so confirm the selected item before ordering rather than assuming both styles apply.
 
 ### Wood Material and Polish: Where Cheap Favors Become Visible
 
@@ -62,18 +62,6 @@ For items with a crucifix or pendant format, verify how the cross is attached an
 
 ## Next Step
 
-Start with your guest count and event date, then work backward. If the count is modest and no branding is needed, review in-stock options such as [8–10 mm Catholic rosary prayer beads](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) on our Alibaba store at [mecrt.en.alibaba.com](https://mecrt.en.alibaba.com/). If personalization is required, confirm that your planned quantity reaches the OEM threshold and that the tag or packaging you want can carry your text.
+Start with your guest count and event date, then work backward. If personalization is required, confirm that your planned quantity reaches the OEM threshold and that the tag or packaging you want can carry your text.
 
 Send us the item link, required bead size, knot preference for cord styles, quantity, and the exact wording for any tag or packaging. We will confirm availability for the specific item and flag anything that varies by item before you commit.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-

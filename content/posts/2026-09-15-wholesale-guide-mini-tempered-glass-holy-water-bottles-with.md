@@ -64,4 +64,3 @@ Send an inquiry with your target quantity, your market, and whether you're buyin
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Guide: Mini Tempered Glass Holy Water Bottles with Rose Ornament** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/glass-holy-water-bottle-mini-rose-tempered-transparent-glass-bottle-handicraft-jewelry-ornament)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

@@ -58,7 +58,7 @@ You need a rosary. That’s it. No special lighting, no incense, no fancy app. J
 
 Here’s the thing — if you’re buying for a church or a ministry, you want rosaries that last. We’ve been making them for years. Every bead is hand-carved and polished, not machine-pressed. The crucifix? Solid. The center? Durable. We’ve got options with Peruvian knot or flat knot, depending on what your congregation prefers.
 
-Check our [8mm and 10mm Catholic rosary prayer beads](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) — those are our workhorses. They ship fast, and the MOQ for in-stock is just 12 pieces. Want your parish logo on the packaging? We can do that too. OEM starts at 1200 pieces.
+They ship fast, and the MOQ for in-stock is just 12 pieces. Want your parish logo on the packaging? We can do that too. OEM starts at 1200 pieces.
 
 ### Step-by-Step: Praying the Rosary
 
@@ -124,15 +124,15 @@ Done.
 
 **“What if I lose count?”**
 
-Happens all the time. That’s why we make rosaries with clear bead separation. Our [Catholic rosary crucifix jewelry](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) has distinct beads — you can feel each one. No guessing.
+Happens all the time. That’s why we make rosaries with clear bead separation. No guessing.
 
 **“Can I pray the rosary without beads?”**
 
-Technically, yes. But why would you? Beads are cheap, portable, and tactile. They anchor your prayer. We’ve seen people use our [rosary necklace with Jesus cross pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) as both jewelry and prayer tool. Worn around the neck, it’s always handy.
+Technically, yes. But why would you? Beads are cheap, portable, and tactile. They anchor your prayer. Worn around the neck, it’s always handy.
 
 **“What about children?”**
 
-Start with one decade. Don’t force the whole thing. We make smaller rosaries with 6mm beads for little hands — they’re not too heavy. Check our [rose fragrance wooden bead rosary](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) if you want something gentle for kids.
+Start with one decade. Don’t force the whole thing. We make smaller rosaries with 6mm beads for little hands — they’re not too heavy.
 
 ### A Word on Quality
 
@@ -142,7 +142,7 @@ Cheap plastic rosaries break. Beads chip. Knots come undone. That’s frustratin
 
 If you’re stocking a parish gift shop or ordering for a ministry, don’t buy garbage. Your customers will thank you. And they’ll come back.
 
-We’ve got a full line on our [Alibaba store](https://mecrt.en.alibaba.com/). Everything from basic wooden rosaries to scapulars and liturgical items. The [Catholic scapulars](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) are popular too — but that’s a different article.
+Everything from basic wooden rosaries to scapulars and liturgical items.
 
 ### Final Thoughts
 
@@ -153,15 +153,3 @@ Start with one decade if five feels overwhelming. Build up over time. The Church
 And if you’re buying for a church or group, remember: our MOQ for in-stock rosaries is 12 pieces. For custom orders with your parish name, it’s 1200. Buy more, pay less. That’s how we do it.
 
 Now go pray. Or sell. Or both.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-

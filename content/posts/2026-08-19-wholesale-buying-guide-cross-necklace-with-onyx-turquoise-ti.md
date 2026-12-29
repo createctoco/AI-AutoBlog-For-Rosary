@@ -71,4 +71,3 @@ Reach out to Mecrt through mecrt.com with your target order quantity, packaging 
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Buying Guide: Cross Necklace with Onyx, Turquoise & Tiger Eye** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/mecrt-religious-black-onyx-african-turquoise-hematite-tiger-eye-stone-pray-beads-blessing-christian-cross-necklace)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

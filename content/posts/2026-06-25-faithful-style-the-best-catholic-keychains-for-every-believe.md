@@ -82,7 +82,7 @@ Catholic keychains aren’t just for personal use. Think about the volume:
 
 We’ve seen orders from individual Catholics buying a dozen for their prayer group. We’ve seen churches ordering 500 for a retreat. And we’ve seen importers ordering 2400 for their catalog.
 
-The [MOQ for OEM with your logo is 1200 pieces](https://mecrt.en.alibaba.com/). For stock items, you can start at just 12. Buy more, pay less. That’s how we work.
+For stock items, you can start at just 12. Buy more, pay less. That’s how we work.
 
 ---
 
@@ -100,13 +100,10 @@ One customer wanted “St. Joseph’s Parish” on every keychain. We did 1800 p
 
 If you’re browsing, here’s what’s popular:
 
-- [This 8mm and 10mm wooden rosary keychain](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) — our standard workhorse. Solid, simple, works for everything.
-- [This crucifix and saint medal version](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) — a bit more ornamented. Good for gifts.
-- [This Jesus cross pendant keychain](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) — not a full rosary, but a single cross on a chain. Some people prefer that.
 
-We also make [rose fragrance wooden beads](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) — these are 6mm, scented, and people love them for the novelty. Not our best seller, but steady.
+Not our best seller, but steady.
 
-And [scapulars](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) — we do those too. Different product, same audience.
+Different product, same audience.
 
 ---
 
@@ -127,15 +124,3 @@ A keychain rosary might seem small. But the person who carries it might pray it 
 So if you’re looking for a supplier — whether you’re a church buyer, an importer, or a gift shop owner — take a look at what we offer. We’ve been doing this long enough to know what works.
 
 And if you’re not sure what works? Ask us. We’ll tell you.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-

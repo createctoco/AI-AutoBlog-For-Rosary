@@ -70,4 +70,3 @@ Pull together your quantity, preferred finish, packaging format, and destination
 ## Request a Wholesale Quote
 
 Interested in sourcing **Best Wholesale Plastic Prayer Cross Bags for Church Gifts: Buyer's Guide** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/wholesale-wooden-prayer-cross-keychain-handmade-wood-bag-prayer-gift-pocket-cross)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

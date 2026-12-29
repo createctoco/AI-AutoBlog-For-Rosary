@@ -59,7 +59,6 @@ Each St. Benedict crucifix we produce goes through a three-step quality check. O
 Our beads? 8mm to 10mm, depending on the line. The wood ones come from actual rosewood — not that dyed poplar some competitors use. You can smell the difference. Seriously, open a box and it’s like a garden.
 
 Check out our most popular model here:  
-[8-10mm Catholic Rosary Prayer Beads](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
 
 ### That Time a Bishop Called Us
 
@@ -79,7 +78,7 @@ We make these crucifixes in brass, zinc alloy, and sterling silver. The brass on
 
 One thing I insist on: the engraving must be deep. Not surface-level. If someone runs their finger over the letters, they should feel the indent. That’s how you know it’ll last.
 
-Our [Saint Benedict Crucifix Rosary](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) line has been our bestseller for three years running. Not because of fancy marketing. Because priests recommend it.
+Not because of fancy marketing. Because priests recommend it.
 
 ### Wholesale Buyers, Listen Up
 
@@ -93,7 +92,7 @@ Our factory runs on a 10,000-square-foot facility. 45 workers. Most have been wi
 
 We also do custom packaging. Need each rosary in a velvet pouch with your parish logo? Done. Need bulk packing in cartons of 100? Also done. We’ve shipped to churches in Brazil, Australia, Poland, and Kenya.
 
-Take a look at our [Catholic Rosary Necklace with Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) for another option that combines the crucifix with a wearable necklace design. Some buyers prefer this for everyday carry.
+Some buyers prefer this for everyday carry.
 
 ### Why St. Benedict Specifically
 
@@ -112,7 +111,7 @@ Each rosary comes with a card explaining the St. Benedict medal’s meaning. In 
 - Samples? Yes. We’ll send you one for free, you pay shipping. Takes about a week.
 - Payment: T/T, L/C, Western Union. We’ve also done PayPal for smaller orders.
 
-Our [Rose Fragrance Wooden Bead Rosary](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) is another product that pairs well with the St. Benedict theme — the rose scent is subtle, not overwhelming. Some of our customers combine them in gift sets.
+Benedict theme — the rose scent is subtle, not overwhelming. Some of our customers combine them in gift sets.
 
 ### Last Thing Before I Let You Go
 
@@ -121,15 +120,3 @@ We’re not the biggest factory. We’re not the cheapest. But we’re honest. I
 I’ve been in this business for 12 years. Seen suppliers come and go. The ones who survive? The ones who treat their customers like partners, not order numbers.
 
 So if you’re looking for St. Benedict crucifix rosaries that actually
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-

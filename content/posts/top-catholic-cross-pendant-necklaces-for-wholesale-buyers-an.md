@@ -76,4 +76,3 @@ Send a short inquiry through mecrt.com with your target quantity, preferred pack
 ## Request a Wholesale Quote
 
 Interested in sourcing **Top Catholic Cross Pendant Necklaces for Wholesale Buyers and Churches** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/catholic-cross-pendant-necklace-retro-beaded-chain-collarbone-chain-gold-womens-necklace-christianity-jewelry-wholesale)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

@@ -85,7 +85,7 @@ Our sodalite rosaries come with several customization options:
 
 **Knot type.** We can do Peruvian knot or flat knot. Peruvian knot is more traditional, holds tighter over time. Flat knot lies flatter against the hand. Both work. Tell us your preference.
 
-**Crucifix style.** We carry several options — from simple silver-toned crosses to more detailed corpus designs. Check out our [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) line for ideas.
+**Crucifix style.** We carry several options — from simple silver-toned crosses to more detailed corpus designs.
 
 **Centerpiece.** Choose from standard Miraculous Medal, Sacred Heart, or other saint medals.
 
@@ -105,7 +105,6 @@ We’ve had customers tell us their sodalite rosaries have lasted five, six, sev
 
 Here’s the honest truth: sodalite costs more than glass or plastic. The stone itself is more expensive. The hand-carving takes time. But the price difference is smaller than you’d think — especially when you buy wholesale.
 
-For our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) line, the price drops significantly as quantity goes up.
 
 If you’re just starting out, order 12 pieces from our in-stock selection. See how they move. If your customers love them (and they will), come back for larger quantities. We’ve shipped to over 30 countries. We know how to handle international orders.
 
@@ -113,26 +112,14 @@ If you’re just starting out, order 12 pieces from our in-stock selection. See 
 
 We only make Catholic and Christian rosaries. No Buddhist malas. No Islamic tasbih. No Hindu prayer beads. That’s not our lane. We respect other traditions, but our expertise is in Catholic devotional items — rosaries, scapulars, crucifixes, medals.
 
-If you need a [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) rosary, we do that too. Or [Catholic Scapulars Worship Embroidery](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) for your parish supply. But sodalite? That’s our fastest-growing gemstone line right now.
+But sodalite? That’s our fastest-growing gemstone line right now.
 
 ### Final Thoughts
 
 We’re not a faceless factory. We’re a family-run operation that takes pride in making rosaries that last. Every bead is hand-carved, every knot hand-tied, every piece inspected before it ships.
 
-If you’re a wholesale buyer looking for blue sodalite rosaries that actually sell — not just sit on a shelf — give us a look. Visit our [Alibaba store](https://mecrt.en.alibaba.com/) to see our full catalog. Or reach out directly. We’ll help you find the right combination of bead size, crucifix style, and packaging for your market.
+If you’re a wholesale buyer looking for blue sodalite rosaries that actually sell — not just sit on a shelf — give us a look. Or reach out directly. We’ll help you find the right combination of bead size, crucifix style, and packaging for your market.
 
 The way we see it, a rosary isn’t just a product. It’s a tool for prayer. A gift for a loved one. A comfort in hard times. We take that seriously.
 
 And yes, we really do hand-carve every bead. That’s not marketing talk. That’s how we’ve always done it.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-

@@ -66,4 +66,3 @@ This figurine works best as a bridge SKU — neutral enough for mainstream home 
 ## Request a Wholesale Quote
 
 Interested in sourcing **How to Source Wholesale Nordic Angel Figurines for Churches and Offices** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/wholesale-nordic-angel-figurine-sculpture-home-office-decoration-plastic-crafts-resin-style)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

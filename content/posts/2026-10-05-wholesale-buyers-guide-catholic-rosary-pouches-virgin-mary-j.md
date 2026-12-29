@@ -69,4 +69,3 @@ Send Mecrt your target quantity, preferred colors, and any branding requirements
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Buyer's Guide: Catholic Rosary Pouches & Virgin Mary Jewelry Bags** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/catholic-virgin-mary-theme-jewelry-packaging-bags-rosary-storage-colorful-mini-bags-kiss-lock-rosary-pouch-coin-purse-wholesale-2)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

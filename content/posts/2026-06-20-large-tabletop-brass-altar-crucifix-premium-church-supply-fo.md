@@ -68,9 +68,9 @@ And the cross? No hollow tubes. Solid brass tubing or cast brass, depending on t
 
 Now, I know this is an article about altar crucifixes. But here’s the thing: we also make rosaries. A lot of them. And the two products go together more than you’d think.
 
-When a church orders a new altar crucifix, they often pick up matching rosaries for the gift shop or for baptism gifts. Our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) are a natural companion. Solid wood beads, hand-carved — not plastic. The 8mm size? That’s our best seller. 10mm comes close second.
+When a church orders a new altar crucifix, they often pick up matching rosaries for the gift shop or for baptism gifts. Solid wood beads, hand-carved — not plastic. The 8mm size? That’s our best seller. 10mm comes close second.
 
-Or maybe you need crucifixes for the rosaries themselves. We sell [Catholic Rosary Crucifix Religious Jewelry](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) separately, so you can mix and match. Some parishes want a plain brass crucifix. Others prefer one with a Saint Benedict medal attached. We can do both.
+Or maybe you need crucifixes for the rosaries themselves. Some parishes want a plain brass crucifix. Others prefer one with a Saint Benedict medal attached. We can do both.
 
 ### Customization Options That Matter
 
@@ -88,13 +88,13 @@ Here’s the honest truth: you can buy a brass-colored altar crucifix for $30 on
 
 Our tabletop crucifixes start around $85-$150 wholesale, depending on size and finish. You get a piece that lasts twenty years. Do the math — $150 once beats $30 four times.
 
-We ship directly from our factory. No middleman markup. If you’re an importer or church procurement officer, you can contact us through [our Alibaba store](https://mecrt.en.alibaba.com/) and we’ll work out bulk pricing.
+We ship directly from our factory. No middleman markup.
 
 ### Packaging and Presentation
 
 Altar crucifixes should arrive looking like what they are — sacred objects. We pack each one in a custom foam insert inside a sturdy box. The crucifix doesn’t rattle around. The corpus doesn’t get bent.
 
-For rosaries, we offer velvet pouches or carded displays. Our [Rose Fragrance Wooden Bead 6mm Holy Rosary](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) comes in a nice gift box — popular for baptisms and first communion.
+For rosaries, we offer velvet pouches or carded displays.
 
 ### A Few Practical Notes
 
@@ -110,16 +110,4 @@ We’re not a faceless factory. We’re Catholics who make church goods for othe
 
 That doesn’t mean we’re perfect. We’ve had orders where the finish wasn’t quite right, or the engraving was off-center. When that happens, we fix it — no charge, no hassle.
 
-So if you’re looking for a supplier for your church or your store, take a look at our [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) and our other items. Give us a try. We think you’ll notice the difference.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-
+Give us a try. We think you’ll notice the difference.

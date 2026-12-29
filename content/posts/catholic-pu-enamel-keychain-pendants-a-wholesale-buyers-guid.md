@@ -73,4 +73,3 @@ Put your sample request and your quote request in the same email — state volum
 ## Request a Wholesale Quote
 
 Interested in sourcing **Catholic PU Enamel Keychain Pendants: A Wholesale Buyer’s Guide** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/catholic-metal-pu-micro-inlaid-enamel-color-keychain-accessories-pendant)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

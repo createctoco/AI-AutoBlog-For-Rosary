@@ -34,7 +34,7 @@ Buyers who resell rosaries tend to underestimate how much perceived quality depe
 
 Our relevant wooden rosaries use natural solid wood rather than plastic or resin imitation wood. For a buyer, that distinction matters because imitation wood can vary in weight and surface feel in ways that invite returns, and because parish customers often handle rosaries repeatedly over years. Our relevant [wooden rosary beads](/posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/) are hand polished, which affects how evenly the bead surface takes light and how the rosary feels in the hand.
 
-Bead size is the next decision. Common rosary bead sizes are 6 mm, 8 mm, 10 mm, and 12 mm, and availability varies by item. Size influences the visual proportion of the crucifix and centerpiece, the overall weight, and how a rosary sits when worn as a necklace. You can review current options such as the [8–10 mm Catholic rosary prayer beads](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) or the [6 mm rose fragrance wooden bead rosary](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) as reference points, then confirm exact size and finish per item.
+Bead size is the next decision. Common rosary bead sizes are 6 mm, 8 mm, 10 mm, and 12 mm, and availability varies by item. Size influences the visual proportion of the crucifix and centerpiece, the overall weight, and how a rosary sits when worn as a necklace.
 
 Cord construction deserves the same attention. Peruvian knots and flat knots are available for relevant cord rosaries, and the correct choice depends on the item. Knot style affects spacing between beads, how the cord sits, and the overall look of the strand. Because these options are item-specific, confirm the selected item before ordering rather than assuming a knot type carries across a whole range.
 
@@ -48,7 +48,6 @@ For OEM orders, a logo, church name, or parish name can be customized on eligibl
 
 Assortment planning follows from how the rosaries will be used. Catholic rosaries may be used for baptism, First Communion, Confirmation, weddings, memorials, daily prayer, and rosary groups. A memorial distribution, for example, typically calls for a consistent single design in a defined quantity, while a parish shop may need several bead sizes and finishes on one shelf. Rosary groups often prefer sturdier cord construction because the rosary is handled frequently.
 
-If your account also includes non-rosary items, our [Alibaba store](https://mecrt.en.alibaba.com/) lists the wider range, including crucifixes and related religious goods, so you can consolidate a review before contacting us.
 
 ## Checks to Complete Before You Request a Quote
 
@@ -62,16 +61,4 @@ A short verification list reduces the risk of a mismatch after production:
 
 ## Your Next Step
 
-Shortlist two or three rosary items from our [Alibaba store](https://mecrt.en.alibaba.com/), note the bead size and knot type you are considering, and send us your target quantity together with the intended use — for example, a parish First Communion distribution or a resale assortment. We will confirm which items match your specification, which details vary by item, and whether your quantity fits the in-stock or OEM order model.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-
+We will confirm which items match your specification, which details vary by item, and whether your quantity fits the in-stock or OEM order model.

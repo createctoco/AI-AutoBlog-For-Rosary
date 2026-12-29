@@ -70,4 +70,3 @@ Send Mecrt your target quantity, sales channel, and any logo or packaging requir
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Buying Guide: Rhinestone Cross Keychains for Church Gifts** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/wholesale-zinc-alloy-rhinestone-cross-keychain-key-ring-drip-oil-charm-light-luxury-gift-key-holder-accessory)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

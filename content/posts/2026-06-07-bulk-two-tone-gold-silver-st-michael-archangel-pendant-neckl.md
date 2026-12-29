@@ -50,7 +50,7 @@ Now, you might be wondering — why two-tone? Simple. It matches everything. Sil
 
 We’ve seen a lot of suppliers try to cut corners on this stuff. Thin plating. Fake gold. Cheap clasps. That’s not how we do it. Every pendant we ship gets checked. No loose parts. No fading after a month of wear.
 
-If you’re looking for bulk wholesale — and I mean real bulk — [check out our store on Alibaba](https://mecrt.en.alibaba.com/). We’ve got the St. Michael pendants listed there, along with full rosaries and other Catholic religious goods.
+We’ve got the St. Michael pendants listed there, along with full rosaries and other Catholic religious goods.
 
 ## Bulk pricing that actually makes sense
 
@@ -68,7 +68,7 @@ We’ve noticed this finish sells faster than solid gold or solid silver alone. 
 
 And the chain? We match it. Silver chain with a gold pendant accent. Or gold chain with silver details. Mix and match. Whatever works for your inventory.
 
-Our [8mm and 10mm wooden rosary beads](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) also come in a two-tone style sometimes. People pair them with the St. Michael pendant for a full set. Makes a nice gift package.
+People pair them with the St. Michael pendant for a full set. Makes a nice gift package.
 
 ## Real wood, real craftsmanship
 
@@ -78,7 +78,7 @@ The 8mm size? That’s the best seller. 10mm is close behind. 6mm exists but fee
 
 We can do Peruvian knot or flat knot for the rosary body. Depends on what your customers prefer. Some like the look of Peruvian knot — it’s tighter, more traditional. Flat knot is easier to handle for people with arthritis or larger hands. We’ve done both. No problem.
 
-If you want to see the full range, here’s our [Catholic rosary crucifix and religious jewelry collection](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html). St. Michael pendants are in there too.
+St. Michael pendants are in there too.
 
 ## Why churches and gift shops buy from us
 
@@ -88,7 +88,7 @@ We’ve had buyers tell us horror stories about other suppliers — wrong color,
 
 Another thing: we understand the Catholic market. We know what sells for baptisms, first communion, confirmation, weddings, funerals. We know that a St. Michael pendant is different from a Miraculous Medal or a St. Benedict cross. They’re not interchangeable. We treat them with respect.
 
-Our [St. Michael rosary necklace with cross pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) is another popular item. Combines the pendant with a full rosary. Two in one. People love that.
+Our [St. Combines the pendant with a full rosary. Two in one. People love that.
 
 ## A word on packaging and custom logos
 
@@ -98,7 +98,7 @@ We’ve done this for dozens of churches. Some want it simple — just a white b
 
 For OEM, again, 1200 pieces minimum. But if you’re ordering stock items, no minimum for custom packaging — just ask.
 
-We also have [rose fragrance wooden rosary beads](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) and [embroidered scapulars](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) that pair nicely with St. Michael pendants. Some buyers order a bundle: pendant + rosary + scapular. Makes a complete gift set for confirmands or new Catholics.
+Michael pendants. Some buyers order a bundle: pendant + rosary + scapular. Makes a complete gift set for confirmands or new Catholics.
 
 ## What to watch out for when sourcing
 
@@ -116,20 +116,8 @@ Fourth, check the pendant size. St. Michael pendants usually range from 20mm to 
 
 If you’re sourcing St. Michael Archangel pendants in bulk — two-tone gold silver — we can help. We’ve got the inventory, the experience, and the willingness to work with your timeline.
 
-Check out our Alibaba store: [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/). Browse the catalog. See the pendants, the rosaries, the scapulars. If you have questions, just reach out. We reply fast.
+Browse the catalog. See the pendants, the rosaries, the scapulars. If you have questions, just reach out. We reply fast.
 
 And if you’re not sure what size or finish works best for your market — ask us. We’ve shipped to enough countries to know what sells where.
 
 No pressure. Just good Catholic goods, made right.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-

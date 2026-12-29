@@ -57,12 +57,10 @@ For wholesale buyers serving parishes, schools, or diocesan gift shops, customiz
 
 ### Sourcing from a Reliable Supplier
 
-When sourcing relic rosaries for wholesale, you need a supplier who can provide consistent quality, clear communication, and realistic lead times. One option to evaluate is our Alibaba store at [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/), where you can browse current offerings. Two relevant product listings to consider:
+When sourcing relic rosaries for wholesale, you need a supplier who can provide consistent quality, clear communication, and realistic lead times. Two relevant product listings to consider:
 
-- **Catholic Rosary Prayer Beads 8-10mm** ([link](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)) – This listing features olive wood beads in a common size range suitable for adult use.
-- **Catholic Rosary Crucifix Religious Jewelry Saint** ([link](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)) – This product includes a crucifix component, which may be important for relic rosaries that require a specific cross or corpus design.
 
-**Important:** Because we cannot state prices, shipping terms, lead times, or stock status here, you must contact us directly through the Alibaba store to confirm these details for your specific order. Each product may have different availability for bead sizes and knot types.
+Each product may have different availability for bead sizes and knot types.
 
 ### Practical Next Step
 
@@ -71,16 +69,3 @@ To proceed with a relic rosary order, follow this checklist:
 1. **Confirm your target bead size** (6, 8, 10, or 12 mm) and verify availability for your chosen product.
 2. **Decide on knot type** (Peruvian or flat) and confirm it is offered for your selected item.
 3. **Determine if customization is needed** – If yes, ensure your order meets the 1,200-piece OEM MOQ and confirm which tags or packaging can be imprinted.
-4. **Contact us via our Alibaba store** at [https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/) with your product selections and quantity. Provide your preferred bead size, knot type, and any customization requirements so we can confirm feasibility and provide current availability.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-

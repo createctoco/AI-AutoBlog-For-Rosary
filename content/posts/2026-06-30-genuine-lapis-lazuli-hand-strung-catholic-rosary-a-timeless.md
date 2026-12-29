@@ -58,7 +58,6 @@ Honestly, the 8mm size outsells everything else by a mile. It’s the sweet spot
 
 We don’t do 6mm much anymore. Too small. Feels like a bracelet, not a rosary. 12mm? Only for very specific requests — usually for large display pieces or for people with arthritis who need bigger beads to grip.
 
-Check out our standard lapis rosary here: https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html
 
 That listing shows the 8mm and 10mm options. Both are genuine lapis, both are hand-strung. You can choose between a Peruvian knot or a flat knot — we do both. The Peruvian knot holds the beads tighter, less slipping. The flat knot is more traditional, easier to pray with if you’re moving from bead to bead quickly.
 
@@ -68,7 +67,7 @@ We’ve done custom runs for churches in the Philippines, schools in Ireland, an
 
 MOQ for OEM with your logo is 1200 pieces. That’s for full custom packaging, custom crucifix, and your branding on the back of the card. For our in-stock items, you can start at just 12 pieces. We’ve had small parish groups order 24, test the quality, then come back for 500.
 
-If you need a specific crucifix — maybe a St. Benedict, a Miraculous Medal, or a plain pewter cross — we can swap those in. We carry a range of crucifixes and center medals. Take a look at this listing for some of the options: https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html
+If you need a specific crucifix — maybe a St. Benedict, a Miraculous Medal, or a plain pewter cross — we can swap those in. We carry a range of crucifixes and center medals.
 
 ## How to Tell If Your Supplier Is Selling Real Lapis
 
@@ -80,7 +79,7 @@ We’ve seen suppliers in other countries sell “lapis” that’s actually rec
 
 Let’s be straightforward. Genuine lapis costs more than wood, more than glass, more than resin. But it’s not outrageous. For a wholesale order of 1200 pieces, we can bring the per-unit cost down significantly. For smaller orders, the price is higher per piece — that’s just the reality of handcrafting and sourcing real stone.
 
-We also have some rosewood and olive wood options that are incredibly popular for every day use — those are great for First Communion gifts or parish giveaways. Check out this rosewood option: https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html
+We also have some rosewood and olive wood options that are incredibly popular for every day use — those are great for First Communion gifts or parish giveaways.
 
 But for something that feels truly premium, for a wedding rosary, for a ordination gift, for a piece that will be kept in the family for generations — lapis is the way to go.
 
@@ -94,22 +93,9 @@ We’ve done runs for cathedral bookshops where the packaging itself becomes a s
 
 If you’re new to importing rosaries, start small. Order 12 or 24 pieces from our stock. Feel the weight, check the stone, see how the knots hold up. Then when you’re confident, scale up.
 
-Our Alibaba store has everything: https://mecrt.en.alibaba.com/
 
 Browse the lapis options, the wooden ones, the crucifixes. If you don’t see exactly what you need, message us. We’ve done custom bead counts, custom crucifix styles, even custom prayer cards in Spanish and Latin.
 
 We’re not a faceless factory. We’re people who pray the rosary, who understand why a bead that slips in your hand is frustrating, who know that a well-made rosary can last fifty years if it’s done right.
 
 That’s the kind of supplier you want.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-

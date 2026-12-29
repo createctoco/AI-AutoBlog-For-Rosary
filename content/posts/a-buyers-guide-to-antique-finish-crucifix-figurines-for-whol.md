@@ -76,4 +76,3 @@ Once that's settled, send your target quantity, packaging format, and delivery w
 ## Request a Wholesale Quote
 
 Interested in sourcing **A Buyer's Guide to Antique-Finish Crucifix Figurines for Wholesale** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/cross-stand-cristian-crucifix-antique-finish-religious-figure-jesus-cross-crucifix-figurine-religious-gifts)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

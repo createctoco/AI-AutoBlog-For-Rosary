@@ -52,7 +52,7 @@ And honestly? It’s become one of our quieter, steadier lines. Not as big as ou
 
 Now, I know what you’re thinking. “You’re a rosary factory. Why should I buy cake toppers from you?” Fair question.
 
-Here’s the thing. We already work with wood. Our [Rose Fragrance Wooden Bead 6mm Holy Rosary](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) uses the same basic material—high-quality natural wood, sanded smooth, no splinters. The cross cake toppers are cut from the same stock. We just shape them differently. Same workshop, same workers, same attention to detail.
+Here’s the thing. We already work with wood. The cross cake toppers are cut from the same stock. We just shape them differently. Same workshop, same workers, same attention to detail.
 
 And because we’re a factory, not a middleman, you’re getting wholesale pricing. I mean real wholesale. Not some “wholesale” where the price is still marked up 40%. We produce in volume. Our minimum order for the cake toppers is 100 pieces, but most of our buyers go for 500 or 1,000. One church in the Philippines ordered 2,500 for their diocese-wide baptism event. That was a fun shipment to pack.
 
@@ -62,7 +62,7 @@ Last month, a woman from a Catholic parish in Ohio emailed me. She was organizin
 
 That stuck with me.
 
-We sent her a sample pack first. She tweaked the size a bit—wanted it slightly thicker so it wouldn’t tip over in the frosting. We adjusted. That’s the kind of thing we can do. We’re not a giant automated factory with no flexibility. We’re a mid-size operation in China, and we talk to our customers. If you need a different wood type—say olive wood instead of pine—we can source it. If you want a crucifix style instead of a plain cross, we have molds for that too. Check out our [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) page to see the kind of crucifix details we can replicate.
+We sent her a sample pack first. She tweaked the size a bit—wanted it slightly thicker so it wouldn’t tip over in the frosting. We adjusted. That’s the kind of thing we can do. We’re not a giant automated factory with no flexibility. We’re a mid-size operation in China, and we talk to our customers. If you need a different wood type—say olive wood instead of pine—we can source it. If you want a crucifix style instead of a plain cross, we have molds for that too.
 
 ## Wait, Are Cake Toppers Even a Religious Item?
 
@@ -76,7 +76,7 @@ We can do a lot. Different wood stains—light oak, dark walnut, even a whitewas
 
 We can’t do metal plating or plastic molding. That’s not our thing. We’re wood workers and bead makers. Our specialty is natural materials. If you need plastic religious party supplies, you should look elsewhere. But if you want something that feels authentic, that your congregation will appreciate as genuine—wood is the way.
 
-And by the way, we also make [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) that pair nicely with these cake toppers as gifts. We’ve had churches order both together—the toppers for the event, the rosaries as favors for guests. It’s a nice combo.
+We’ve had churches order both together—the toppers for the event, the rosaries as favors for guests. It’s a nice combo.
 
 ## Pricing That Makes Sense for Bulk Buyers
 
@@ -84,9 +84,8 @@ I’ll be straight with you. We’re not the cheapest option if you only want 50
 
 Shipping is where it gets tricky. These are small but they’re bulky—lots of air in the packaging. We ship by sea for large orders, air for smaller ones. Our logistics team handles customs documentation. We’ve shipped to the US, Canada, UK, Australia, South Africa, you name it. Never had a lost shipment. Knock on wood. (Pun intended.)
 
-## The Alibaba Store: Where You Can Browse Without Pressure
 
-If you want to see what we actually make, our [Alibaba store](https://mecrt.en.alibaba.com/) has everything laid out. You’ll find our rosaries, scapulars, crucifixes. The cake toppers aren’t listed separately yet—we’re working on that. But you can message us through the store and ask for a quote. Mention this blog post and I’ll personally make sure we respond within 24 hours.
+You’ll find our rosaries, scapulars, crucifixes. The cake toppers aren’t listed separately yet—we’re working on that. But you can message us through the store and ask for a quote. Mention this blog post and I’ll personally make sure we respond within 24 hours.
 
 We don’t do pushy sales. Some buyers just want to compare prices, and that’s fine. Others want to talk about theology for 20 minutes before placing an order. I’ve had those conversations too. Once a priest in Ireland asked me about the wood sourcing—whether it was sustainable. I told him we use plantation-grown pine and poplar, not rainforest wood. He ordered 800 pieces on the spot.
 
@@ -100,18 +99,6 @@ That’s the kind of relationship we build. Not every order is perfect, but we f
 
 Maybe. It depends on what you value. If you want the absolute lowest price and don’t care about the material or the story behind it, go with a general party supplier. But if you want a product made by people who understand what the cross means, who handle it with respect every day—then yeah, we’re your people.
 
-We’ve got the wood. We’ve got the skill. And we’ve got the shipping process down to a science. Drop us a line on Alibaba, or just send an inquiry through the store. We’ll talk.
+We’ve got the wood. We’ve got the skill. And we’ve got the shipping process down to a science. We’ll talk.
 
-And hey, if you order 2,000 pieces, I might even throw in a [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) as a sample. No promises, but I’ve done it before.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-
+No promises, but I’ve done it before.

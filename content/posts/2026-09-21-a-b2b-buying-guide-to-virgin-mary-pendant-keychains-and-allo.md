@@ -70,4 +70,3 @@ Send Mecrt your target volume, preferred finish, and any customization requireme
 ## Request a Wholesale Quote
 
 Interested in sourcing **A B2B Buying Guide to Virgin Mary Pendant Keychains and Alloy Parts** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/factory-direct-diymetal-jewelry-parts-virgin-mary-pendant-keychain-hanging-accessories-alloy)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

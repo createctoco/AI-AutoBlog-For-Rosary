@@ -50,7 +50,7 @@ We make them here in our factory. Same workshop where we hand-finish our [wooden
 
 ### The Resin Advantage Nobody Talks About
 
-Wood is beautiful. We love wood. Our [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html) rosaries are some of our most popular items. But for wall mount crucifixes? Resin wins.
+Wood is beautiful. We love wood. But for wall mount crucifixes? Resin wins.
 
 Here's why:
 
@@ -90,9 +90,8 @@ Here's something interesting. When someone buys a wall mount crucifix, they ofte
 
 We see these patterns in our orders. A church orders 200 crucifixes for their gift shop. Three weeks later, they order 500 rosaries. It's not a coincidence.
 
-Check out our [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) — those are the ones that pair perfectly with a wall crucifix. Same aesthetic. Same quality.
+Same aesthetic. Same quality.
 
-Or if you're looking for something with a bit more presence, our [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) line has been getting a lot of repeat orders.
 
 ### Why Churches Buy From Us
 
@@ -104,7 +103,7 @@ One customer told us: "I called three other suppliers. They all sounded like the
 
 That's our style. Direct. No fluff.
 
-If you want to browse our full catalog, visit our [Alibaba store](https://mecrt.en.alibaba.com/). Everything we make is listed there. Wall crucifixes, rosaries, scapulars, liturgical items. If you don't see exactly what you need, ask. We can probably make it.
+Everything we make is listed there. Wall crucifixes, rosaries, scapulars, liturgical items. If you don't see exactly what you need, ask. We can probably make it.
 
 ### A Quick Note on Packaging
 
@@ -118,18 +117,6 @@ We've been making these for years. Not much changes in the design — it's a cru
 
 If you're sourcing for a church, a gift shop, or a distributor, give us a try. Start with a small order. See how they look on the wall. We think you'll come back for more.
 
-Our [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) is another item that often goes alongside the wall crucifixes. Same family. Same quality standard.
+Same family. Same quality standard.
 
 We're here to help. Just ask.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-

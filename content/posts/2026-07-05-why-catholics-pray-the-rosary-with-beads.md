@@ -66,16 +66,4 @@ When evaluating rosary suppliers for your church or retail operation, focus on t
 
 ### Practical Next Step
 
-To evaluate a specific product for your next order, review the available wooden rosary options at [MECRT’s Alibaba store](https://mecrt.en.alibaba.com/). For example, the [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) offers a mid-range bead size suitable for general use. If you are sourcing for a sacramental gift program that requires a crucifix pendant, consider the [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) as a potential base design. For each item, confirm the bead size and material with the supplier before placing your order, and specify the knot type if you are purchasing a cord rosary. This upfront verification ensures that the rosaries you receive will serve their intended purpose from the first prayer to the last.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html)
-
+For each item, confirm the bead size and material with the supplier before placing your order, and specify the knot type if you are purchasing a cord rosary. This upfront verification ensures that the rosaries you receive will serve their intended purpose from the first prayer to the last.

@@ -60,4 +60,3 @@ If you're building or expanding a Catholic devotional gift line, this newborn ro
 ## Request a Wholesale Quote
 
 Interested in sourcing **Baptism & Communion Bracelets: Wholesale Guide for Church Buyers** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/catholic-bracelet-jewelry-holy-communion-baptism-gift-bead-rosary-charm-bracelet-mini-denary-for-new-born-baby)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

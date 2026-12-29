@@ -62,4 +62,3 @@ Send your specifications — quantity, destination market, packaging preference 
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale, Importers & Church Procurement Guide: I Love Jesus Keychain Pendants** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/in-stock-supply-exquisite-metal-keychain-pendant-keychains-i-love-jesus-ornament-decoration)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

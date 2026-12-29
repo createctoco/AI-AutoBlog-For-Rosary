@@ -18,13 +18,13 @@ Buyers searching for a "St. Joseph rosary for family protection" usually have on
 
 Devotion to St. Joseph as patron of families, fathers, and workers makes this a natural item for marriage preparation, home blessings, and family-life ministry. That devotional framing also shapes buying decisions. A rosary intended to be handled by several family members, kept in a drawer, or handed out at a parish event has different requirements from one meant for a display case.
 
-Because item composition varies, confirm with the supplier which centerpiece, crucifix, and tag the chosen SKU carries. Our store at https://mecrt.en.alibaba.com/ lists rosary styles you can use as a starting reference, and we can confirm the specifics of any selected item before an order is placed.
+Because item composition varies, confirm with the supplier which centerpiece, crucifix, and tag the chosen SKU carries.
 
 ## Bead Size, Wood Type, and Cord Construction
 
 Three specifications drive most of the perceived quality in a wooden rosary: bead diameter, bead material, and cord or chain construction.
 
-Common [rosary bead sizes](/posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/) are 6 mm, 8 mm, 10 mm, and 12 mm; availability varies by item. Smaller beads produce a lighter rosary that sits easily in a pocket or a child's hand, while larger beads read more clearly at a distance and are easier to grip for older parishioners. If your assortment covers several age groups, carrying two sizes is often more useful than one compromise size. An example in the 8–10 mm range appears in this listing: https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html, and a 6 mm wooden bead option is shown here: https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html.
+Common [rosary bead sizes](/posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/) are 6 mm, 8 mm, 10 mm, and 12 mm; availability varies by item. Smaller beads produce a lighter rosary that sits easily in a pocket or a child's hand, while larger beads read more clearly at a distance and are easier to grip for older parishioners. If your assortment covers several age groups, carrying two sizes is often more useful than one compromise size.
 
 Material deserves a direct question. Wooden rosaries in our range use natural solid wood rather than plastic or resin imitation wood, and the beads are hand polished. That matters for touch and for the way a rosary ages: solid wood tends to show handling and develop character over years of family use, while imitation wood stays visually uniform. The tradeoff is natural variation in grain and tone between beads, which some buyers appreciate and others need to explain to retail customers in advance.
 
@@ -58,16 +58,4 @@ A short checklist prevents most sourcing errors:
 
 Where a specification is not listed, ask rather than infer. Several details vary by item, and a written confirmation is easier to reference later than an assumption made from a photo.
 
-The next step is to shortlist two or three rosary styles from https://mecrt.en.alibaba.com/, note the bead size and construction you need for each intended occasion, and send that spec sheet to us for confirmation. We can then confirm the details of the selected items, customization eligibility, and the quantity tier that fits your program.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-
+We can then confirm the details of the selected items, customization eligibility, and the quantity tier that fits your program.

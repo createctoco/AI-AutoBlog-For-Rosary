@@ -78,4 +78,3 @@ If your assortment needs a devotional piece that competes on looks rather than p
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Lady of Guadalupe Pendant Buying Guide for Bulk Buyers** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/wholesale-fashion-lady-of-guadalupe-pendant-colorful-oval-inlaid-crystal-pendants-zircon-shell-necklace-pendant)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

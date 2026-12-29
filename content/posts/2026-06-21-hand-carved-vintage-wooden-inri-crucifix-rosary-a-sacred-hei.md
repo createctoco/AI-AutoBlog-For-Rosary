@@ -58,8 +58,6 @@ We get asked about 6mm and 12mm too. 6mm is a bit dainty — works for some peop
 
 For wholesale orders, the 8mm vintage wood rosary with INRI crucifix is the safest bet. We’ve shipped thousands of them to church supply stores across the US and Europe.  
 
-Check out this listing on our Alibaba store:  
-[Catholic Rosary Prayer Beads 8-10mm Wooden INRI Crucifix](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)  
 
 ---
 
@@ -84,10 +82,8 @@ MOQ for OEM with your logo is 1200 pieces. That sounds like a lot, but for a dio
 For smaller orders? We have in-stock items with no custom branding. MOQ is just 12 pieces. So if you’re testing the waters, start small.  
 
 Here’s a popular in-stock option with a crucifix pendant:  
-[Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.jpg)  
 
 Or if you need something with a bit more detail on the cross:  
-[Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)  
 
 ---
 
@@ -122,8 +118,7 @@ We use natural wood, not composite. The color variation? That’s normal. Wood i
 
 ### How to Order
 
-Our Alibaba store has all the specs:  
-[https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/)  
+  
 
 You’ll find the 8mm and 10mm options there. Also a few variations with different crucifix styles. If you don’t see exactly what you need, message us. We can do custom bead counts, different wood finishes, or even mix sizes in the same order.  
 
@@ -142,15 +137,3 @@ If you’re looking for a supplier who cares about the quality as much as you ca
 We think you’ll come back for more.  
 
 ---
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html)
-

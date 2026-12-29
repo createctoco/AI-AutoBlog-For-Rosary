@@ -36,7 +36,7 @@ Rosary bead size affects how the piece reads in the hand and how it wears. Commo
 
 Material choice carries both symbolic and practical weight. The relevant wooden rosaries we supply use natural solid wood rather than plastic or resin imitation wood, and the wooden beads are hand polished. For buyers, that distinction matters in two ways: the grain and warmth read as devotional rather than ornamental, and the finish quality is the difference between a piece that endures years of handling and one that looks worn before it is distributed.
 
-Cord construction is worth a separate decision. Peruvian knots and flat knots are available for the relevant cord rosaries, and the two produce visibly different spacing and drape. Confirming the selected item before ordering is necessary because knot style is not universally available across every strand. For example, a [wooden rosary prayer beads strand](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) may offer different fittings from a [Catholic rosary with crucifix](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html), and the knot or link method should be verified item by item rather than carried over from one style to another.
+Cord construction is worth a separate decision. Peruvian knots and flat knots are available for the relevant cord rosaries, and the two produce visibly different spacing and drape. Confirming the selected item before ordering is necessary because knot style is not universally available across every strand.
 
 ## Customization for Parish Programs and Ministry Distribution
 
@@ -44,7 +44,6 @@ Rosaries are used for baptism, First Communion, Confirmation, weddings, memorial
 
 For in-stock items, the minimum order quantity is 12 pieces, which suits parishes, schools, and small ministries placing targeted orders. Where a parish, diocese, or ministry wants its name on the piece, the route is an OEM order with a minimum of 1,200 pieces. A logo, church name, or parish name can be customized on eligible tags or packaging for OEM orders — note that eligibility is item-specific, so the customization point needs confirming before the artwork is finalized. Keep the artwork simple enough to remain legible at tag or packaging scale; intricate crests often lose detail in the size available for a printed tag.
 
-If you are evaluating options across several items, the full range is listed on our [Alibaba store](https://mecrt.en.alibaba.com/), where item-level pages set out the configurations for each style.
 
 ## Specifications to Confirm Before You Request a Quote
 
@@ -53,15 +52,3 @@ A clear quote request removes most of the back-and-forth that delays a church pr
 Where a specification is unknown, state it plainly as varying by item and ask for confirmation with us rather than accepting a general answer. Two buyers can order what sounds like the same rosary and receive different fittings, sizes, or knot work if they rely on a category name instead of an item reference.
 
 A practical next step: select the items you are considering from the store, list the bead size, cord or wire construction, and crucifix style you need for each, and send that list with your target quantity — under 1,200 pieces for in-stock or 1,200 and above for OEM with custom tags or packaging. Ask for confirmation of each specification per item before you place the order, particularly if your program needs the same strand supplied again later.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-

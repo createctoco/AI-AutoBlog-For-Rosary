@@ -66,7 +66,7 @@ Take our wooden rosaries, for example. Those use real solid wood — not the pla
 
 Same principle applies to the magnets. Small order? Fine. Big order? Even better pricing.
 
-We’ve got a whole line of small Catholic novelties on our Alibaba store: [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html), [Crucifix Religious Jewelry](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html), even [Rose Fragrance Wooden Bead Holy Rosaries](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html). But the magnets? They’re the unsung heroes. Low cost, high margin, easy to stock.
+But the magnets? They’re the unsung heroes. Low cost, high margin, easy to stock.
 
 ## Practical Uses for Religious Magnets
 
@@ -86,31 +86,18 @@ One customer ordered 2,000 magnets with a custom prayer printed on the back. He 
 
 You don’t need to be a big distributor. We work with small shops, individual parishes, even homeschool groups. Here’s how it works:
 
-1. **Browse our stock designs** on our [Alibaba store](https://mecrt.en.alibaba.com/). We’ve got dozens of saint images, crosses, and Marian designs ready to go.
 2. **Pick a quantity.** Minimum is 50 for stock magnets. For custom designs, 500.
 3. **Tell us if you want packaging.** We can do poly bags, card backing, or custom boxes.
 4. **We ship.** Usually 2-3 weeks for stock items, 4-6 weeks for custom.
 
-Our [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) is another popular bulk item — pairs nicely with a magnet as a little gift set. Same with our [Scapulars and Liturgical Stoles](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html). But the magnets are the easiest to move. No sizing issues. No breakage. Just stick and go.
+But the magnets are the easiest to move. No sizing issues. No breakage. Just stick and go.
 
 ## A Few Things We’ve Learned
 
 People overthink religious novelties. They want complicated designs, fancy materials, big production runs. But the stuff that sells best is simple. A clear image. A strong magnet. A reasonable price.
 
-We’ve been doing this long enough to know what works. And we’re happy to help you figure out what fits your customer base. Just reach out through our Alibaba store or send us a message directly. We’ll walk you through the options.
+We’ve been doing this long enough to know what works. And we’re happy to help you figure out what fits your customer base. We’ll walk you through the options.
 
 Oh, and one more thing. If you’re wondering about [6mm rosary beads](/posts/catholic-rosary-bead-materials-compared-wood-glass-and-metal/) — yes, we make those too. But they’re small. Most people prefer 8mm or 10mm. The 6mm works well for children or for travel rosaries that fit in a pocket. Just something to keep in mind.
 
 For now, start with the magnets. They’re cheap, they’re Catholic, and they sell. What more do you need?
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale catholic rosary beads? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html)
-

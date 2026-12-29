@@ -70,23 +70,23 @@ If you’re ordering for a baby shower where the favors will be handed out by vo
 
 ## What about the crucifix and centerpiece?
 
-A baby shower rosary doesn’t need a huge crucifix. A small one — maybe 1.5 inches — is plenty. We’ve got options. Some clients want a simple cross, others want a full crucifix with the corpus. We’ve got both. The [Catholic Rosary Crucifix Religious Jewelry Saint](https://www.alibaba.com/product-detail/Catholic-Rosary-Crucifix-Religious-Jewelry-Saint_1601126619552.html) line is popular for this. Small enough for a favor, meaningful enough to keep.
+A baby shower rosary doesn’t need a huge crucifix. A small one — maybe 1.5 inches — is plenty. We’ve got options. Some clients want a simple cross, others want a full crucifix with the corpus. We’ve got both. Small enough for a favor, meaningful enough to keep.
 
-You can also pair it with a scapular or a small holy medal. Some buyers add a [Catholic Scapulars Worship Embroidery Liturgical Stole](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html) to the set. Makes it feel more complete. But honestly, a simple rosary and a card is enough for most showers.
+You can also pair it with a scapular or a small holy medal. Makes it feel more complete. But honestly, a simple rosary and a card is enough for most showers.
 
 ## The size question again
 
 I mentioned 8mm is the sweet spot. But let me be more specific.
 
-The [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601125568905.html) is our most popular listing for this purpose. It’s versatile. You can use it as a favor, a gift, or even a keepsake for the godparents. The 10mm is a bit bigger — some people prefer that for a more substantial feel. But for a baby shower, the 8mm is usually the right call.
+It’s versatile. You can use it as a favor, a gift, or even a keepsake for the godparents. The 10mm is a bit bigger — some people prefer that for a more substantial feel. But for a baby shower, the 8mm is usually the right call.
 
-If you want something that smells nice, we also have the [Rose Fragrance Wooden Bead 6mm Holy](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html). That one’s a bit different. The beads are scented with rose oil. It’s subtle, not overpowering. We’ve seen it used for baptism favors and girl baby showers. It’s a nice touch.
+That one’s a bit different. The beads are scented with rose oil. It’s subtle, not overpowering. We’ve seen it used for baptism favors and girl baby showers. It’s a nice touch.
 
 ## Bulk pricing and logistics
 
 Let’s be real — you’re reading this because you need to buy in bulk. So here’s the straight talk.
 
-Our Alibaba store ([https://mecrt.en.alibaba.com/](https://mecrt.en.alibaba.com/)) has all the listings. You can browse, message us, ask for samples. We ship worldwide. For OEM orders, the MOQ is 1200 pieces. For stock items, it’s 12 pieces. The more you order, the less you pay per piece. That’s how it works.
+You can browse, message us, ask for samples. We ship worldwide. For OEM orders, the MOQ is 1200 pieces. For stock items, it’s 12 pieces. The more you order, the less you pay per piece. That’s how it works.
 
 We’ve shipped to churches in the US, Canada, UK, Australia, Philippines. Baby shower favors, baptism gifts, first communion sets. If you need a rush order, let us know. We can usually handle it.
 
@@ -98,7 +98,7 @@ We’ve been doing this long enough to know that the best favor is the one that 
 
 ## One more thing — the packaging
 
-We can do custom cards, pouches, boxes. If you want a little tag that says “Thank you for celebrating with us” or “Blessed be God forever,” we can print that. We’ve done it for parishes that wanted a specific prayer on the back. The [Catholic Rosary Necklace Jesus Cross Pendant](https://www.alibaba.com/product-detail/Catholic-Rosary-Necklace-Jesus-Cross-Pendant_1601127964579.html) line comes with a nice card option. Just ask.
+We can do custom cards, pouches, boxes. If you want a little tag that says “Thank you for celebrating with us” or “Blessed be God forever,” we can print that. We’ve done it for parishes that wanted a specific prayer on the back. Just ask.
 
 The packaging doesn’t have to be fancy. A simple organza bag or a kraft paper card works. But if you want something that looks premium, we can do that too. It’s your call.
 
@@ -106,18 +106,6 @@ The packaging doesn’t have to be fancy. A simple organza bag or a kraft paper 
 
 If you’re planning a Catholic baby shower and need bulk favors that actually mean something, we’ve got you covered. Real wood, hand-carved, custom logo, your choice of knot and bead size. We’ve done it a hundred times. We can do it for you.
 
-Check out the [Catholic Rosary Prayer Beads 8-10mm](https://www.alibaba.com/product-detail/Catholic-Rosary-Prayer-Beads-8-10mm_1601629510892.html) listing if you want to see what we’re talking about. Or message us on Alibaba. We’ll walk you through the options.
+Check out the Catholic Rosary Prayer Beads 8-10mm listing if you want to see what we’re talking about. We’ll walk you through the options.
 
 A baby shower is about welcoming a new life into the faith. The favor should reflect that. Not just a trinket, but something that carries a blessing. That’s what we make.
-
----
-
-## Shop Wholesale Rosary Beads
-
-Looking for wholesale [catholic rosary beads](/categories/rosary-beads/)? Visit our **[Alibaba Store](https://mecrt.en.alibaba.com/)** for factory-direct pricing.
-
-### Featured Products
-
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Catholic-Scapulars-Worship-Embroidery-Liturgical-Stole_1601321075842.html)
-- [View Product on Alibaba](https://www.alibaba.com/product-detail/Rose-Fragrance-Wooden-Bead-6mm-Holy_1601140558861.html)
-

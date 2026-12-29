@@ -70,4 +70,3 @@ Use the 12-piece in-stock minimum as your test order and the 1,200-piece thresho
 ## Request a Wholesale Quote
 
 Interested in sourcing **Buying Guide for Churches, Wholesalers & Importers: Virgin Mary Steel Necklaces** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/fashion-pave-rhinestone-zircon-necklace-charms-virgin-mary-pendant-necklaces-for-women-religious-stainless-steel-jewelry-gifts)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-

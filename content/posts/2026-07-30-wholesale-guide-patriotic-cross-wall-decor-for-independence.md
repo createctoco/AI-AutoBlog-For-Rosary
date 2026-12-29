@@ -68,4 +68,3 @@ The US Flag Cross represents a straightforward addition to any patriotic or reli
 ## Request a Wholesale Quote
 
 Interested in sourcing **Wholesale Guide: Patriotic Cross Wall Decor for Independence Day & Churches** for your store, parish, or distribution network? **[View this product on mecrt.com](https://mecrt.com/product/cross-border-new-arrival-independence-day-us-flag-cross-american-patriotic-home-hanging-ornament-wreath-wall-hanging-decoration)** to review specifications and send an inquiry. Our team responds within 24 hours with pricing, MOQ, and customization options.
-
