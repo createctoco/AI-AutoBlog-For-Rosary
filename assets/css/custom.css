@@ -570,8 +570,14 @@ body {
 
 .rs-footer-grid {
   display: grid;
-  gap: 2.25rem;
-  padding-block: 3.5rem 2.75rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 2.25rem 0.55rem;
+  padding-block: 2.75rem 2.25rem;
+}
+
+.rs-footer-brand {
+  grid-column: 1 / -1;
 }
 
 .rs-footer-logo {
@@ -601,27 +607,73 @@ body {
 }
 
 .rs-footer-label {
-  margin: 0 0 0.8rem;
+  margin: 0;
   color: var(--rs-gold-light);
-  font-size: 0.72rem;
+  font-size: clamp(0.62rem, 2.7vw, 0.72rem);
   font-weight: 700;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.08em;
+  line-height: 1.25;
+  text-align: center;
   text-transform: uppercase;
 }
 
-.rs-footer-nav {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 0.55rem;
+.rs-footer-group {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 0.8rem;
+  background: rgba(255, 255, 255, 0.045);
+  transition:
+    border-color 180ms ease,
+    background-color 180ms ease;
 }
 
-.rs-footer-nav a,
+.rs-footer-group:focus-within {
+  border-color: rgba(212, 179, 127, 0.72);
+}
+
+.rs-footer-group:has(.rs-footer-disclosure[open]) {
+  border-color: rgba(212, 179, 127, 0.5);
+  background: rgba(255, 255, 255, 0.075);
+}
+
+.rs-footer-disclosure > summary {
+  padding: 0.75rem 0.25rem 0.62rem;
+  cursor: pointer;
+  list-style: none;
+  text-align: center;
+  text-decoration: none;
+  user-select: none;
+}
+
+.rs-footer-disclosure > summary::-webkit-details-marker {
+  display: none;
+}
+
+.rs-footer-disclosure[open] > .rs-footer-links {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.1rem;
+  padding: 0.35rem 0.42rem 0.6rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.rs-footer-links a {
+  display: block;
+  padding-block: 0.3rem;
+  font-size: 0.68rem;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+
+.rs-footer-links a,
 .rs-footer-bottom a {
   color: rgba(255, 255, 255, 0.82);
 }
 
-.rs-footer-nav a:hover,
+.rs-footer-links a:hover,
 .rs-footer-bottom a:hover {
   color: var(--rs-gold-light);
 }
@@ -1345,6 +1397,54 @@ body {
 
   .rs-footer-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.25rem;
+    padding-block: 3.5rem 2.75rem;
+  }
+
+  .rs-footer-brand {
+    grid-column: auto;
+  }
+
+  .rs-footer-group {
+    overflow: visible;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    transition: none;
+  }
+
+  .rs-footer-group:has(.rs-footer-disclosure[open]),
+  .rs-footer-group:focus-within {
+    border-color: transparent;
+    background: transparent;
+  }
+
+  .rs-footer-disclosure > summary {
+    padding: 0;
+    margin: 0 0 0.8rem;
+    cursor: default;
+    pointer-events: none;
+    text-align: left;
+    user-select: auto;
+  }
+
+  .rs-footer-disclosure > .rs-footer-links,
+  .rs-footer-disclosure[open] > .rs-footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.55rem;
+    padding: 0;
+    border: 0;
+  }
+
+  .rs-footer-links a {
+    width: auto;
+    padding: 0;
+    font-size: inherit;
+    line-height: inherit;
+    overflow-wrap: normal;
+    text-align: left;
   }
 
   .rs-footer-bottom {

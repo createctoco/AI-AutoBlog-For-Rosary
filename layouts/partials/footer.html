@@ -10,28 +10,40 @@
         </p>
       </div>
 
-      <nav class="rs-footer-nav" aria-label="Explore RosarySupply">
-        <p class="rs-footer-label">Explore</p>
-        <a href="{{ "/" | relURL }}">Home</a>
-        <a href="{{ "posts/" | relURL }}">Sourcing guides</a>
-        <a href="{{ "categories/rosary-beads/" | relURL }}">Rosary beads &amp; materials</a>
-        <a href="{{ "categories/catholic-gifts/" | relURL }}">Catholic gifts</a>
-        <a href="{{ "categories/rosary/" | relURL }}">Rosary guides</a>
+      <nav class="rs-footer-nav rs-footer-group" aria-label="Explore RosarySupply">
+        <details class="rs-footer-disclosure">
+          <summary class="rs-footer-label">Explore</summary>
+          <div class="rs-footer-links">
+            <a href="{{ "/" | relURL }}">Home</a>
+            <a href="{{ "posts/" | relURL }}">Sourcing guides</a>
+            <a href="{{ "categories/rosary-beads/" | relURL }}">Rosary Beads</a>
+            <a href="{{ "categories/catholic-gifts/" | relURL }}">Catholic gifts</a>
+            <a href="{{ "categories/rosary/" | relURL }}">Rosary guides</a>
+          </div>
+        </details>
       </nav>
 
-      <nav class="rs-footer-nav" aria-label="About and resources">
-        <p class="rs-footer-label">Information</p>
-        <a href="{{ "about/" | relURL }}">About</a>
-        <a href="{{ "editorial-policy/" | relURL }}">Editorial standards</a>
-        <a href="{{ "contact/" | relURL }}">Contact</a>
-        <a href="{{ "sitemap.xml" | relURL }}">Sitemap</a>
+      <nav class="rs-footer-nav rs-footer-group" aria-label="About and resources">
+        <details class="rs-footer-disclosure">
+          <summary class="rs-footer-label">Information</summary>
+          <div class="rs-footer-links">
+            <a href="{{ "about/" | relURL }}">About</a>
+            <a href="{{ "editorial-policy/" | relURL }}">Editorial standards</a>
+            <a href="{{ "contact/" | relURL }}">Contact</a>
+            <a href="{{ "sitemap.xml" | relURL }}">Sitemap</a>
+          </div>
+        </details>
       </nav>
 
-      <nav class="rs-footer-nav" aria-label="Wholesale and manufacturer links">
-        <p class="rs-footer-label">Wholesale</p>
-        <a href="https://mecrt.com/" target="_blank" rel="noopener noreferrer">Catholic gifts catalog</a>
-        <a href="https://ctoco.com/" target="_blank" rel="noopener noreferrer">CTOCO rosary manufacturer</a>
-        <a href="https://mecrt.en.alibaba.com/" target="_blank" rel="nofollow noopener noreferrer">Alibaba store</a>
+      <nav class="rs-footer-nav rs-footer-group" aria-label="Wholesale and manufacturer links">
+        <details class="rs-footer-disclosure">
+          <summary class="rs-footer-label">Wholesale</summary>
+          <div class="rs-footer-links">
+            <a href="https://mecrt.com/" target="_blank" rel="noopener noreferrer">Catholic catalog</a>
+            <a href="https://ctoco.com/" target="_blank" rel="noopener noreferrer">CTOCO group</a>
+            <a href="https://mecrt.en.alibaba.com/" target="_blank" rel="nofollow noopener noreferrer">Alibaba store</a>
+          </div>
+        </details>
       </nav>
     </div>
 
@@ -41,3 +53,33 @@
     </div>
   </div>
 </footer>
+<script>
+  (function () {
+    var footerGroups = document.querySelectorAll('.rs-footer-disclosure');
+    if (!footerGroups.length || !window.matchMedia) return;
+
+    var desktopFooter = window.matchMedia('(min-width: 640px)');
+
+    function syncFooterGroups(event) {
+      footerGroups.forEach(function (group) {
+        group.open = event.matches;
+      });
+    }
+
+    footerGroups.forEach(function (group) {
+      var summary = group.querySelector('summary');
+      if (summary) {
+        summary.addEventListener('click', function (event) {
+          if (desktopFooter.matches) event.preventDefault();
+        });
+      }
+    });
+
+    syncFooterGroups(desktopFooter);
+    if (desktopFooter.addEventListener) {
+      desktopFooter.addEventListener('change', syncFooterGroups);
+    } else if (desktopFooter.addListener) {
+      desktopFooter.addListener(syncFooterGroups);
+    }
+  })();
+</script>
