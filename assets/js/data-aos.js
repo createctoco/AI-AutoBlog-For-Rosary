@@ -15,15 +15,7 @@
   };
 
   var autoSelectors = [
-    ".rs-prose > h2",
-    ".rs-prose > h2 + p",
-    ".rs-prose > h3",
-    ".rs-prose > h3 + p",
-    ".rs-prose > figure",
-    ".rs-prose > blockquote",
-    ".rs-prose > table",
-    ".rs-prose > ul",
-    ".rs-prose > ol",
+    ".rs-prose > :not(.rs-faq):not(script):not(style)",
     ".rs-faq-item",
     ".rs-term-card",
     ".rs-pagination",
@@ -102,6 +94,7 @@
     Array.prototype.forEach.call(elements, function (element) {
       if (!canAnimate(element)) return;
       if (element.hasAttribute("data-aos") || element.closest("[data-aos]")) return;
+      if (element.querySelector("[data-aos]")) return;
 
       var delay = getAutoDelay(element);
       element.setAttribute("data-aos", getAutoVariant(element));
