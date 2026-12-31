@@ -561,6 +561,269 @@ body {
   line-height: 1.5;
 }
 
+.rs-contact-dock {
+  position: fixed;
+  z-index: 45;
+  right: 1rem;
+  bottom: 1rem;
+}
+
+.rs-contact-dock > summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  padding: 0.82rem;
+  color: #fff;
+  background: var(--rs-forest);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 999px;
+  box-shadow: 0 12px 30px rgba(9, 42, 33, 0.24);
+  cursor: pointer;
+  list-style: none;
+  text-decoration: none;
+  touch-action: manipulation;
+  transition:
+    background-color 180ms ease,
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.rs-contact-dock > summary::-webkit-details-marker,
+.rs-contact-channel::-webkit-details-marker {
+  display: none;
+}
+
+.rs-contact-dock > summary::marker,
+.rs-contact-channel::marker {
+  content: "";
+}
+
+.rs-contact-dock > summary:hover {
+  background: var(--rs-forest-deep);
+  box-shadow: 0 15px 34px rgba(9, 42, 33, 0.3);
+  transform: translateY(-2px);
+}
+
+.rs-contact-dock[open] > summary {
+  background: var(--rs-forest-deep);
+}
+
+.rs-contact-dock > summary:focus-visible,
+.rs-contact-channel:focus-visible {
+  outline: 3px solid rgba(178, 138, 82, 0.55);
+  outline-offset: 3px;
+}
+
+.rs-contact-dock > summary svg {
+  width: 1.35rem;
+  height: 1.35rem;
+  fill: currentColor;
+}
+
+.rs-contact-dock > summary svg circle {
+  fill: var(--rs-forest-deep);
+}
+
+.rs-contact-dock > summary > span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.rs-contact-panel {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 0.9rem);
+  width: min(20rem, calc(100vw - 2rem));
+  max-height: calc(100vh - 6.5rem);
+  max-height: calc(100dvh - 6.5rem);
+  padding: 0.7rem;
+  overflow-y: auto;
+  color: var(--rs-ink);
+  background: #fff;
+  border: 1px solid rgba(37, 42, 38, 0.1);
+  border-radius: 1.15rem;
+  box-shadow: 0 20px 55px rgba(9, 42, 33, 0.2);
+  transform-origin: right bottom;
+}
+
+.rs-contact-dock[open] .rs-contact-panel {
+  animation: rs-contact-reveal 180ms ease-out both;
+}
+
+@keyframes rs-contact-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(0.45rem) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.rs-contact-heading {
+  padding: 0.15rem 0.68rem 0.58rem;
+}
+
+.rs-contact-heading p {
+  margin: 0;
+  color: var(--rs-ink);
+  font-size: 1rem;
+  font-weight: 750;
+  line-height: 1.5;
+}
+
+.rs-contact-heading span {
+  display: block;
+  margin-top: 0.12rem;
+  color: rgba(29, 33, 30, 0.64);
+  font-size: 0.76rem;
+  line-height: 1.4;
+}
+
+.rs-contact-channel {
+  display: grid;
+  grid-template-columns: 2.35rem minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.65rem;
+  width: 100%;
+  padding: 0.55rem 0.68rem;
+  color: var(--rs-ink);
+  background: transparent;
+  border: 0;
+  border-radius: 0.85rem;
+  cursor: pointer;
+  font: inherit;
+  list-style: none;
+  text-align: left;
+  text-decoration: none;
+  transition: background-color 150ms ease;
+}
+
+.rs-contact-channel:hover {
+  background: #f6f8f5;
+}
+
+.rs-contact-channel strong,
+.rs-contact-channel small {
+  display: block;
+}
+
+.rs-contact-channel strong {
+  color: var(--rs-ink);
+  font-size: 0.87rem;
+  font-weight: 750;
+  line-height: 1.5;
+}
+
+.rs-contact-channel small {
+  margin-top: 0.08rem;
+  color: rgba(29, 33, 30, 0.64);
+  font-size: 0.71rem;
+  line-height: 1.35;
+}
+
+.rs-contact-channel > span:last-child {
+  color: rgba(29, 33, 30, 0.78);
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.rs-contact-icon {
+  display: grid;
+  width: 2.3rem;
+  height: 2.3rem;
+  place-items: center;
+  color: #fff;
+  border-radius: 999px;
+}
+
+.rs-contact-icon svg {
+  width: 1.55rem;
+  height: 1.55rem;
+  fill: currentColor;
+}
+
+.rs-contact-icon-whatsapp {
+  background: #128c4a;
+}
+
+.rs-contact-icon-whatsapp .whatsapp-phone {
+  fill: #128c4a;
+}
+
+.rs-contact-icon-wechat {
+  background: #07c160;
+}
+
+.rs-contact-icon-wechat .wechat-eye {
+  fill: #07c160;
+}
+
+.rs-contact-icon-email {
+  background: var(--rs-forest);
+  font-size: 1.1rem;
+  font-weight: 750;
+  line-height: 1;
+}
+
+.rs-contact-chevron {
+  transition: transform 160ms ease;
+}
+
+.rs-contact-wechat[open] .rs-contact-chevron {
+  transform: rotate(180deg);
+}
+
+.rs-contact-qr {
+  margin: 0.05rem 0.68rem 0.25rem;
+  padding: 0.68rem 0.75rem 0.6rem;
+  text-align: center;
+  background: #f6f8f5;
+  border-radius: 0.8rem;
+}
+
+.rs-contact-qr img {
+  display: block;
+  width: 8.75rem;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 0.48rem;
+  border-radius: 0.25rem;
+}
+
+.rs-contact-qr p {
+  margin: 0;
+  color: rgba(29, 33, 30, 0.68);
+  font-size: 0.7rem;
+  line-height: 1.4;
+}
+
+.rs-contact-qr strong {
+  color: rgba(29, 33, 30, 0.78);
+}
+
+#scroll-to-top {
+  right: 1rem;
+  bottom: 5.25rem;
+}
+
+.rs-contact-dock-open #scroll-to-top {
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(1rem);
+}
+
 .rs-footer {
   margin-top: 0;
   background: var(--rs-forest-deep);
@@ -1378,6 +1641,35 @@ body {
     padding-inline: 1.5rem;
   }
 
+  .rs-contact-dock {
+    right: 1.25rem;
+    bottom: 1.25rem;
+  }
+
+  .rs-contact-dock > summary {
+    gap: 0.55rem;
+    padding: 0.78rem 1rem;
+    font-size: 0.82rem;
+    font-weight: 700;
+  }
+
+  .rs-contact-dock > summary > span {
+    position: static;
+    width: auto;
+    height: auto;
+    padding: initial;
+    margin: initial;
+    overflow: visible;
+    clip: auto;
+    white-space: nowrap;
+    border: initial;
+  }
+
+  #scroll-to-top {
+    right: 1.25rem;
+    bottom: 5.5rem;
+  }
+
   .rs-card-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -1451,6 +1743,25 @@ body {
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rs-contact-dock > summary,
+  .rs-contact-channel,
+  .rs-contact-chevron {
+    transition: none;
+  }
+
+  .rs-contact-dock[open] .rs-contact-panel {
+    animation: none;
+  }
+}
+
+@media print {
+  .rs-contact-dock,
+  #scroll-to-top {
+    display: none !important;
   }
 }
 
