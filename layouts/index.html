@@ -1,57 +1,79 @@
 {{ define "main" }}
   {{ $pages := where site.RegularPages "Section" "posts" }}
   {{ $latest := first 12 ($pages.ByDate.Reverse) }}
-  {{ $heroImage := resources.Get "images/sang2.jpg" }}
-  {{ $hero360 := $heroImage.Resize "360x webp q82" }}
-  {{ $hero480 := $heroImage.Resize "480x webp q82" }}
-  {{ $hero600 := $heroImage.Resize "600x webp q82" }}
 
   <div class="rs-home">
-    <section class="rs-hero" aria-labelledby="home-heading">
-      <div class="rs-container rs-hero-grid">
-        <div class="rs-hero-copy">
-          <p class="rs-eyebrow" data-aos="fade-up" data-aos-delay="0">Catholic rosary &amp; religious gift sourcing</p>
-          <h1 id="home-heading" class="rs-hero-title" data-aos="fade-up" data-aos-delay="200">
+    <section class="rs-hero rs-home-hero" aria-labelledby="home-heading">
+      <picture class="rs-home-hero-media" data-aos="zoom-in">
+        <img
+          src="{{ "images/20260605192742-pexels.jpg" | relURL }}"
+          width="1880"
+          height="1253"
+          alt=""
+          aria-hidden="true"
+          fetchpriority="high"
+          decoding="async">
+      </picture>
+
+      <div class="rs-container rs-home-hero-inner">
+        <div class="rs-home-hero-grid">
+          <div class="rs-home-hero-copy">
+            <p class="rs-home-hero-eyebrow" data-aos="fade-up" data-aos-delay="0">Catholic rosary &amp; religious gift sourcing</p>
+            <h1 id="home-heading" class="rs-home-hero-title" data-aos="fade-up" data-aos-delay="200">
             Catholic gifts,<br>
             <span>sourced with clarity.</span>
-          </h1>
-          <p class="rs-hero-lede" data-aos="fade-up" data-aos-delay="400">
+            </h1>
+            <p class="rs-home-hero-lede" data-aos="fade-up" data-aos-delay="400">
             Practical guides to rosary beads, devotional jewelry, church supplies, and custom religious gifts for wholesale buyers, parishes, and retailers.
-          </p>
-          <div class="rs-hero-actions" data-aos="fade-up" data-aos-delay="600">
-            <a class="rs-button rs-button-primary" href="{{ "posts/" | relURL }}">
+            </p>
+            <div class="rs-home-hero-actions" data-aos="fade-up" data-aos-delay="600">
+              <a class="rs-button rs-button-primary" href="{{ "posts/" | relURL }}">
               Browse sourcing guides
               <span aria-hidden="true">→</span>
-            </a>
-            <a class="rs-button rs-button-secondary" href="https://mecrt.com/" target="_blank" rel="noopener noreferrer">
+              </a>
+              <a class="rs-button rs-button-secondary" href="https://mecrt.com/" target="_blank" rel="noopener noreferrer">
               Explore wholesale products
               <span aria-hidden="true">↗</span>
-            </a>
+              </a>
+            </div>
           </div>
-          <ul class="rs-hero-topics" aria-label="Guide topics" data-aos="fade-up" data-aos-delay="800">
-            <li><a href="{{ "categories/rosary-beads/" | relURL }}">Rosary Beads</a></li>
-            <li><a href="{{ "categories/catholic-gifts/" | relURL }}">Catholic gifts</a></li>
-            <li><a href="{{ "categories/rosary/" | relURL }}">Rosary guides</a></li>
-            <li><a href="{{ "posts/" | relURL }}">All sourcing guides</a></li>
-          </ul>
+
+          <nav class="rs-home-hero-paths" aria-label="Explore sourcing topics">
+            <p class="rs-home-paths-label" data-aos="fade-up" data-aos-delay="600">Start with the decision you need to make</p>
+            <a href="{{ "categories/rosary-beads/" | relURL }}" data-aos="fade-up" data-aos-delay="800">
+              <span class="rs-home-path-index">01</span>
+              <span class="rs-home-path-copy">
+                <strong>Rosary Beads</strong>
+                <small>Materials, sizes, finishes and construction</small>
+              </span>
+              <span class="rs-home-path-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a href="{{ "categories/catholic-gifts/" | relURL }}" data-aos="fade-up" data-aos-delay="1000">
+              <span class="rs-home-path-index">02</span>
+              <span class="rs-home-path-copy">
+                <strong>Catholic Gifts</strong>
+                <small>Devotional jewelry, medals and church supply</small>
+              </span>
+              <span class="rs-home-path-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a href="{{ "categories/rosary/" | relURL }}" data-aos="fade-up" data-aos-delay="1000">
+              <span class="rs-home-path-index">03</span>
+              <span class="rs-home-path-copy">
+                <strong>Rosary Guides</strong>
+                <small>Buying questions, production and packaging</small>
+              </span>
+              <span class="rs-home-path-arrow" aria-hidden="true">↗</span>
+            </a>
+          </nav>
         </div>
 
-        <figure class="rs-hero-media" data-aos="zoom-in" data-aos-delay="200">
-          <picture>
-            <source
-              type="image/webp"
-              srcset="{{ $hero360.RelPermalink }} 360w, {{ $hero480.RelPermalink }} 480w, {{ $hero600.RelPermalink }} 600w"
-              sizes="(min-width: 920px) 480px, (min-width: 640px) 544px, calc(100vw - 40px)">
-            <img
-              src="{{ "images/sang2.jpg" | relURL }}"
-              width="600"
-              height="676"
-              alt="Artisan carefully assembling a beaded rosary in a workshop"
-              fetchpriority="high"
-              decoding="async">
-          </picture>
-          <figcaption>Handcrafted supply &middot; Custom production</figcaption>
-        </figure>
+        <div class="rs-home-hero-footer">
+          <span>Wholesale buyers &middot; Parishes &middot; Retailers</span>
+          <a href="#latest-guides">
+            <span aria-hidden="true">↓</span>
+            Explore the latest sourcing guides
+          </a>
+        </div>
       </div>
     </section>
 
