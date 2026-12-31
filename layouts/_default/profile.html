@@ -2,15 +2,15 @@
   <div class="rs-listing">
     <section class="rs-listing-hero">
       <div class="rs-container">
-        <nav class="rs-breadcrumbs" aria-label="Breadcrumb">
+        <nav class="rs-breadcrumbs" aria-label="Breadcrumb" data-aos="fade-up" data-aos-delay="0">
           <a href="{{ "/" | relURL }}">Home</a>
           <span aria-hidden="true">/</span>
           <span aria-current="page">{{ .Title }}</span>
         </nav>
-        <p class="rs-eyebrow">{{ .Params.eyebrow | default "RosarySupply" }}</p>
-        <h1>{{ .Title }}</h1>
+        <p class="rs-eyebrow" data-aos="fade-up" data-aos-delay="200">{{ .Params.eyebrow | default "RosarySupply" }}</p>
+        <h1 data-aos="fade-up" data-aos-delay="400">{{ .Title }}</h1>
         {{ with .Description }}
-          <p class="rs-listing-lede">{{ . }}</p>
+          <p class="rs-listing-lede" data-aos="fade-up" data-aos-delay="600">{{ . }}</p>
         {{ end }}
       </div>
     </section>
@@ -18,7 +18,7 @@
     <section class="rs-guides">
       <div class="rs-container">
         <div class="rs-static-page">
-          <div class="rs-prose">{{ .Content }}</div>
+          <div class="rs-prose" data-aos="fade-up">{{ .Content }}</div>
         </div>
       </div>
     </section>

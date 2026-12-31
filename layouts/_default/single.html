@@ -28,7 +28,7 @@
   <article class="rs-article">
     <header class="rs-article-hero">
       <div class="rs-container">
-        <nav class="rs-breadcrumbs" aria-label="Breadcrumb">
+        <nav class="rs-breadcrumbs" aria-label="Breadcrumb" data-aos="fade-up" data-aos-delay="0">
           <a href="{{ "/" | relURL }}">Home</a>
           <span aria-hidden="true">/</span>
           <a href="{{ "posts/" | relURL }}">Guides</a>
@@ -36,11 +36,11 @@
           <span aria-current="page">{{ .Title | plainify }}</span>
         </nav>
 
-        <p class="rs-eyebrow">Sourcing guide</p>
-        <h1>{{ .Title | emojify }}</h1>
-        <p class="rs-article-dek">{{ partial "seo/description.html" (dict "page" . "max" 220) }}</p>
+        <p class="rs-eyebrow" data-aos="fade-up" data-aos-delay="200">Sourcing guide</p>
+        <h1 data-aos="fade-up" data-aos-delay="400">{{ .Title | emojify }}</h1>
+        <p class="rs-article-dek" data-aos="fade-up" data-aos-delay="600">{{ partial "seo/description.html" (dict "page" . "max" 220) }}</p>
 
-        <div class="rs-article-meta">
+        <div class="rs-article-meta" data-aos="fade-up" data-aos-delay="800">
           <span>By RosarySupply Editorial Team</span>
           <span aria-hidden="true">&middot;</span>
           <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
@@ -49,7 +49,7 @@
         </div>
 
         {{ with .GetTerms "tags" }}
-          <div class="rs-article-tags" aria-label="Article topics">
+          <div class="rs-article-tags" aria-label="Article topics" data-aos="fade-up" data-aos-delay="800">
             {{ range . }}
               <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
             {{ end }}
@@ -62,7 +62,7 @@
       <div class="rs-container rs-article-layout">
         <div class="rs-article-main">
           {{ with $image }}
-            <figure class="rs-article-featured">
+            <figure class="rs-article-featured" data-aos="zoom-in" data-aos-delay="200">
               <img
                 src="{{ . }}"
                 alt="{{ $.Title | plainify }}"
@@ -81,10 +81,10 @@
               {{ with index $faq "mainEntity" }}
                 <section class="rs-faq" aria-labelledby="frequently-asked-questions">
                   <h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
-                  {{ range . }}
-                    <div class="rs-faq-item">
-                      <h3>{{ .name }}</h3>
-                      <p>{{ .acceptedAnswer.text }}</p>
+                  {{ range $i, $question := . }}
+                    <div class="rs-faq-item" data-aos="fade-up" data-aos-delay="{{ mul (mod $i 4) 200 }}">
+                      <h3>{{ $question.name }}</h3>
+                      <p>{{ $question.acceptedAnswer.text }}</p>
                     </div>
                   {{ end }}
                 </section>
@@ -114,13 +114,13 @@
           {{ end }}
 
           {{ if and $hasToc (not (.Params.hideTableOfContents | default false)) }}
-            <nav class="rs-toc" aria-label="Table of contents">
+            <nav class="rs-toc" aria-label="Table of contents" data-aos="fade-up" data-aos-delay="200">
               <p>In this guide</p>
               {{ $toc | safeHTML }}
             </nav>
           {{ end }}
           {{ if not .Params.product_url }}
-            <div class="rs-aside-card">
+            <div class="rs-aside-card" data-aos="fade-up" data-aos-delay="200">
               <p class="rs-eyebrow">Wholesale sourcing</p>
               <h2>Explore Catholic gifts and custom production.</h2>
               <a href="https://mecrt.com/" target="_blank" rel="noopener noreferrer">
@@ -136,13 +136,13 @@
       <nav class="rs-post-navigation" aria-label="More guides">
         <div class="rs-container rs-post-navigation-grid">
           {{ with .PrevInSection }}
-            <a href="{{ .RelPermalink }}">
+            <a href="{{ .RelPermalink }}" data-aos="fade-up" data-aos-delay="0">
               <span>Previous guide</span>
               <strong>{{ .Title | plainify }}</strong>
             </a>
           {{ else }}<span></span>{{ end }}
           {{ with .NextInSection }}
-            <a class="is-next" href="{{ .RelPermalink }}">
+            <a class="is-next" href="{{ .RelPermalink }}" data-aos="fade-up" data-aos-delay="200">
               <span>Next guide</span>
               <strong>{{ .Title | plainify }}</strong>
             </a>
@@ -154,7 +154,7 @@
     {{ if gt (len $more) 0 }}
       <section class="rs-related-guides" aria-labelledby="more-guides">
         <div class="rs-container">
-          <div class="rs-section-heading">
+          <div class="rs-section-heading" data-aos="fade-up">
             <div>
               <p class="rs-eyebrow">Keep reading</p>
               <h2 id="more-guides">More sourcing guides.</h2>
@@ -162,8 +162,8 @@
             <a class="rs-text-link" href="{{ "posts/" | relURL }}">View all guides <span aria-hidden="true">→</span></a>
           </div>
           <div class="rs-card-grid">
-            {{ range $more }}
-              {{ partial "article-card.html" . }}
+            {{ range $i, $page := $more }}
+              {{ partial "article-card.html" (dict "page" $page "delay" (mul (mod $i 4) 200)) }}
             {{ end }}
           </div>
         </div>

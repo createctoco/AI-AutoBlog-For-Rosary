@@ -1,6 +1,6 @@
 {{- $paginator := .Paginator -}}
 {{- if gt $paginator.TotalPages 1 -}}
-  <nav class="rs-pagination" aria-label="Guide pages">
+  <nav class="rs-pagination" aria-label="Guide pages" data-aos="fade-up">
     {{- if $paginator.HasPrev -}}
       <a class="rs-pagination-arrow" href="{{ $paginator.Prev.URL }}" rel="prev" aria-label="Previous page">&larr;</a>
     {{- end -}}

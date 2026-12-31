@@ -3,25 +3,25 @@
   <div class="rs-listing">
     <section class="rs-listing-hero">
       <div class="rs-container">
-        <nav class="rs-breadcrumbs" aria-label="Breadcrumb">
+        <nav class="rs-breadcrumbs" aria-label="Breadcrumb" data-aos="fade-up" data-aos-delay="0">
           <a href="{{ "/" | relURL }}">Home</a>
           <span aria-hidden="true">/</span>
           <span aria-current="page">{{ .Title }}</span>
         </nav>
-        <p class="rs-eyebrow">Browse by topic</p>
-        <h1>{{ .Title }}</h1>
-        <p class="rs-listing-lede">Explore RosarySupply guides grouped by product focus and sourcing topic.</p>
+        <p class="rs-eyebrow" data-aos="fade-up" data-aos-delay="200">Browse by topic</p>
+        <h1 data-aos="fade-up" data-aos-delay="400">{{ .Title }}</h1>
+        <p class="rs-listing-lede" data-aos="fade-up" data-aos-delay="600">Explore RosarySupply guides grouped by product focus and sourcing topic.</p>
       </div>
     </section>
 
     <section class="rs-guides" aria-label="{{ .Title }}">
       <div class="rs-container">
         <div class="rs-term-grid">
-          {{ range $terms }}
-            <article class="rs-term-card">
-              <a href="{{ .Page.RelPermalink }}">
-                <p class="rs-term-count">{{ .Count }} guide{{ if ne .Count 1 }}s{{ end }}</p>
-                <h2>{{ .Page.LinkTitle }}</h2>
+          {{ range $i, $term := $terms }}
+            <article class="rs-term-card" data-aos="zoom-in" data-aos-delay="{{ mul (mod $i 3) 200 }}">
+              <a href="{{ $term.Page.RelPermalink }}">
+                <p class="rs-term-count">{{ $term.Count }} guide{{ if ne $term.Count 1 }}s{{ end }}</p>
+                <h2>{{ $term.Page.LinkTitle }}</h2>
                 <span>View guides <span aria-hidden="true">→</span></span>
               </a>
             </article>

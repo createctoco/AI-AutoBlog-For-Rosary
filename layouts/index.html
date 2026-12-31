@@ -10,15 +10,15 @@
     <section class="rs-hero" aria-labelledby="home-heading">
       <div class="rs-container rs-hero-grid">
         <div class="rs-hero-copy">
-          <p class="rs-eyebrow">Catholic rosary &amp; religious gift sourcing</p>
-          <h1 id="home-heading" class="rs-hero-title">
+          <p class="rs-eyebrow" data-aos="fade-up" data-aos-delay="0">Catholic rosary &amp; religious gift sourcing</p>
+          <h1 id="home-heading" class="rs-hero-title" data-aos="fade-up" data-aos-delay="200">
             Catholic gifts,<br>
             <span>sourced with clarity.</span>
           </h1>
-          <p class="rs-hero-lede">
+          <p class="rs-hero-lede" data-aos="fade-up" data-aos-delay="400">
             Practical guides to rosary beads, devotional jewelry, church supplies, and custom religious gifts for wholesale buyers, parishes, and retailers.
           </p>
-          <div class="rs-hero-actions">
+          <div class="rs-hero-actions" data-aos="fade-up" data-aos-delay="600">
             <a class="rs-button rs-button-primary" href="{{ "posts/" | relURL }}">
               Browse sourcing guides
               <span aria-hidden="true">→</span>
@@ -28,7 +28,7 @@
               <span aria-hidden="true">↗</span>
             </a>
           </div>
-          <ul class="rs-hero-topics" aria-label="Guide topics">
+          <ul class="rs-hero-topics" aria-label="Guide topics" data-aos="fade-up" data-aos-delay="800">
             <li><a href="{{ "categories/rosary-beads/" | relURL }}">Rosary Beads</a></li>
             <li><a href="{{ "categories/catholic-gifts/" | relURL }}">Catholic gifts</a></li>
             <li><a href="{{ "categories/rosary/" | relURL }}">Rosary guides</a></li>
@@ -36,7 +36,7 @@
           </ul>
         </div>
 
-        <figure class="rs-hero-media">
+        <figure class="rs-hero-media" data-aos="zoom-in" data-aos-delay="200">
           <picture>
             <source
               type="image/webp"
@@ -58,7 +58,7 @@
     {{ if gt (len $latest) 0 }}
       <section class="rs-guides" aria-labelledby="latest-guides">
         <div class="rs-container">
-          <div class="rs-section-heading">
+          <div class="rs-section-heading" data-aos="fade-up">
             <div>
               <p class="rs-eyebrow">Sourcing guides</p>
               <h2 id="latest-guides">Useful answers before you order.</h2>
@@ -70,8 +70,8 @@
           </div>
 
           <div class="rs-card-grid">
-            {{ range $latest }}
-              {{ partial "article-card.html" . }}
+            {{ range $i, $page := $latest }}
+              {{ partial "article-card.html" (dict "page" $page "delay" (mul (mod $i 4) 200)) }}
             {{ end }}
           </div>
         </div>
@@ -80,24 +80,24 @@
 
     <section class="rs-method" aria-labelledby="buying-decisions">
       <div class="rs-container rs-method-grid">
-        <div>
+        <div data-aos="fade-up">
           <p class="rs-eyebrow rs-eyebrow-gold">Built for better buying decisions</p>
           <h2 id="buying-decisions">From the first sample to the final specification.</h2>
         </div>
         <div class="rs-method-points">
-          <div class="rs-method-point">
+          <div class="rs-method-point" data-aos="fade-up" data-aos-delay="0">
             <span>01</span>
             <p>Compare rosary materials and finishes</p>
           </div>
-          <div class="rs-method-point">
+          <div class="rs-method-point" data-aos="fade-up" data-aos-delay="200">
             <span>02</span>
             <p>Plan custom details and packaging</p>
           </div>
-          <div class="rs-method-point">
+          <div class="rs-method-point" data-aos="fade-up" data-aos-delay="400">
             <span>03</span>
             <p>Understand quantities and production options</p>
           </div>
-          <div class="rs-method-point">
+          <div class="rs-method-point" data-aos="fade-up" data-aos-delay="600">
             <span>04</span>
             <p>Source with clearer wholesale guides</p>
           </div>

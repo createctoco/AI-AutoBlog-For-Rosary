@@ -1,6 +1,12 @@
-{{- $page := . -}}
+{{- $context := . -}}
+{{- $page := $context -}}
+{{- $delay := 0 -}}
+{{- if reflect.IsMap $context -}}
+  {{- $page = $context.page -}}
+  {{- $delay = $context.delay | default 0 -}}
+{{- end -}}
 {{- $image := $page.Params.featureimage | default $page.Params.thumbnail | default "images/ctoco-products.jpg" -}}
-<article class="rs-card">
+<article class="rs-card" data-aos="zoom-in" data-aos-delay="{{ $delay }}">
   <a class="rs-card-link" href="{{ $page.RelPermalink }}" aria-label="Read {{ $page.Title | plainify }}">
     <div class="rs-card-media">
       <img

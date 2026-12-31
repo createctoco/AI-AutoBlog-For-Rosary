@@ -1905,6 +1905,54 @@ body {
   }
 }
 
+html.rs-aos-ready [data-aos]:not(.aos-animate) {
+  opacity: 0;
+  transform: translate3d(0, var(--rs-aos-distance), 0);
+}
+
+html.rs-aos-ready [data-aos="zoom-in"]:not(.aos-animate) {
+  transform: translate3d(0, var(--rs-aos-zoom-distance), 0) scale(var(--rs-aos-scale));
+}
+
+[data-aos].aos-animate {
+  animation-duration: var(--rs-aos-duration);
+  animation-delay: var(--rs-aos-delay, 0ms);
+  animation-fill-mode: backwards;
+  animation-timing-function: var(--rs-aos-ease);
+}
+
+[data-aos="fade-up"].aos-animate {
+  animation-name: rs-aos-fade-up;
+}
+
+[data-aos="zoom-in"].aos-animate {
+  animation-name: rs-aos-zoom-in;
+}
+
+@keyframes rs-aos-fade-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, var(--rs-aos-distance), 0);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes rs-aos-zoom-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, var(--rs-aos-zoom-distance), 0) scale(var(--rs-aos-scale));
+  }
+
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .rs-product-cta {
     animation: rs-product-cta-glow 4.2s ease-in-out infinite;
@@ -1916,6 +1964,22 @@ body {
 
   .rs-product-cta-arrow {
     animation: rs-product-cta-arrow 1.8s ease-in-out infinite;
+  }
+}
+
+:root {
+  --rs-aos-duration: 650ms;
+  --rs-aos-ease: cubic-bezier(0.215, 0.61, 0.355, 1);
+  --rs-aos-distance: 32px;
+  --rs-aos-zoom-distance: 16px;
+  --rs-aos-scale: 0.96;
+}
+
+@media (max-width: 767px) {
+  :root {
+    --rs-aos-distance: 16px;
+    --rs-aos-zoom-distance: 8px;
+    --rs-aos-scale: 0.975;
   }
 }
 
@@ -1935,5 +1999,19 @@ body {
   .rs-product-cta:hover,
   .rs-product-cta:focus-visible {
     transform: none;
+  }
+
+  html.rs-aos-ready [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+  }
+}
+
+@media print {
+  html.rs-aos-ready [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
   }
 }

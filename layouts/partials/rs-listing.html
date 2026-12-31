@@ -3,19 +3,19 @@
 <div class="rs-listing">
   <section class="rs-listing-hero">
     <div class="rs-container">
-      <nav class="rs-breadcrumbs" aria-label="Breadcrumb">
+      <nav class="rs-breadcrumbs" aria-label="Breadcrumb" data-aos="fade-up" data-aos-delay="0">
         <a href="{{ "/" | relURL }}">Home</a>
         <span aria-hidden="true">/</span>
         <span aria-current="page">{{ .Title }}</span>
       </nav>
-      <p class="rs-eyebrow">{{ if eq .Kind "term" }}Sourcing topic{{ else }}Sourcing library{{ end }}</p>
-      <h1>{{ .Title }}</h1>
+      <p class="rs-eyebrow" data-aos="fade-up" data-aos-delay="200">{{ if eq .Kind "term" }}Sourcing topic{{ else }}Sourcing library{{ end }}</p>
+      <h1 data-aos="fade-up" data-aos-delay="400">{{ .Title }}</h1>
       {{ with .Content }}
-        <div class="rs-listing-intro">{{ . }}</div>
+        <div class="rs-listing-intro" data-aos="fade-up" data-aos-delay="600">{{ . }}</div>
       {{ else }}
-        <p class="rs-listing-lede">Practical guidance for comparing materials, specifications, customization, packaging, and wholesale sourcing.</p>
+        <p class="rs-listing-lede" data-aos="fade-up" data-aos-delay="600">Practical guidance for comparing materials, specifications, customization, packaging, and wholesale sourcing.</p>
       {{ end }}
-      <p class="rs-listing-count">{{ len .Pages }} sourcing guides</p>
+      <p class="rs-listing-count" data-aos="fade-up" data-aos-delay="800">{{ len .Pages }} sourcing guides</p>
     </div>
   </section>
 
@@ -23,8 +23,8 @@
     <div class="rs-container">
       {{ if gt (len $paginator.Pages) 0 }}
         <div class="rs-card-grid">
-          {{ range $paginator.Pages }}
-            {{ partial "article-card.html" . }}
+          {{ range $i, $page := $paginator.Pages }}
+            {{ partial "article-card.html" (dict "page" $page "delay" (mul (mod $i 4) 200)) }}
           {{ end }}
         </div>
         {{ partial "rs-pagination.html" . }}
