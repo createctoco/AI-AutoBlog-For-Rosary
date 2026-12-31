@@ -4,6 +4,7 @@ seoTitle: "Editorial Policy | RosarySupply"
 description: "How RosarySupply sources product information, handles uncertain specifications, uses automation, and discloses commercial relationships."
 eyebrow: "Editorial standards"
 layout: "profile"
+profileType: "editorial"
 date: 2026-12-26T00:00:00+08:00
 lastmod: 2026-12-26
 ---

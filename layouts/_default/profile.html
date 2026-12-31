@@ -1,26 +1,264 @@
 {{ define "main" }}
-  <div class="rs-listing">
-    <section class="rs-listing-hero">
-      <div class="rs-container">
-        <nav class="rs-breadcrumbs" aria-label="Breadcrumb" data-aos="fade-up" data-aos-delay="0">
+  {{- $variant := .Params.profileType | default "generic" -}}
+  {{- $isAbout := eq $variant "about" -}}
+  {{- $isEditorial := eq $variant "editorial" -}}
+  {{- $isContact := eq $variant "contact" -}}
+  {{- $toc := .TableOfContents -}}
+  {{- $hasToc := in $toc "<li" -}}
+  {{- $heroImage := "" -}}
+  {{- if $isAbout -}}
+    {{- $heroImage = "images/20260605154343-pexels.jpg" -}}
+  {{- else if $isEditorial -}}
+    {{- $heroImage = "images/20260605172401-pexels.jpg" -}}
+  {{- end -}}
+
+  <div class="rs-profile rs-profile--{{ $variant }}">
+    <header class="rs-profile-hero">
+      {{ with $heroImage }}
+        <picture class="rs-profile-hero-media" data-aos="zoom-in">
+          <img
+            src="{{ . | relURL }}"
+            alt=""
+            width="1880"
+            height="1253"
+            fetchpriority="high"
+            decoding="async"
+            aria-hidden="true">
+        </picture>
+      {{ end }}
+
+      <div class="rs-container rs-profile-hero-inner">
+        <nav class="rs-breadcrumbs rs-profile-breadcrumbs" aria-label="Breadcrumb" data-aos="fade-up" data-aos-delay="0">
           <a href="{{ "/" | relURL }}">Home</a>
           <span aria-hidden="true">/</span>
           <span aria-current="page">{{ .Title }}</span>
         </nav>
-        <p class="rs-eyebrow" data-aos="fade-up" data-aos-delay="200">{{ .Params.eyebrow | default "RosarySupply" }}</p>
-        <h1 data-aos="fade-up" data-aos-delay="400">{{ .Title }}</h1>
-        {{ with .Description }}
-          <p class="rs-listing-lede" data-aos="fade-up" data-aos-delay="600">{{ . }}</p>
-        {{ end }}
-      </div>
-    </section>
 
-    <section class="rs-guides">
-      <div class="rs-container">
-        <div class="rs-static-page">
+        <div class="rs-profile-hero-grid">
+          <div class="rs-profile-hero-copy">
+            <p class="rs-profile-eyebrow" data-aos="fade-up" data-aos-delay="200">{{ .Params.eyebrow | default "RosarySupply" }}</p>
+            <h1 data-aos="fade-up" data-aos-delay="400">{{ .Title }}</h1>
+            {{ with .Description }}
+              <p class="rs-profile-lede" data-aos="fade-up" data-aos-delay="600">{{ . }}</p>
+            {{ end }}
+
+            <div class="rs-profile-hero-actions" data-aos="fade-up" data-aos-delay="800">
+              {{ if $isAbout }}
+                <a class="rs-profile-button rs-profile-button-primary" href="{{ "editorial-policy/" | relURL }}">
+                  Read our standards <span aria-hidden="true">→</span>
+                </a>
+                <a class="rs-profile-button rs-profile-button-secondary" href="{{ "contact/" | relURL }}">
+                  Contact RosarySupply
+                </a>
+              {{ else if $isEditorial }}
+                <a class="rs-profile-button rs-profile-button-primary" href="{{ "about/" | relURL }}">
+                  About RosarySupply <span aria-hidden="true">→</span>
+                </a>
+                <a class="rs-profile-button rs-profile-button-secondary" href="{{ "contact/" | relURL }}">
+                  Report an issue
+                </a>
+              {{ else if $isContact }}
+                <a class="rs-profile-button rs-profile-button-primary" href="#contact-channels">
+                  Choose a channel <span aria-hidden="true">↓</span>
+                </a>
+                <a class="rs-profile-button rs-profile-button-secondary" href="#contact-routing">
+                  Find the right route
+                </a>
+              {{ end }}
+            </div>
+
+            {{ if $isContact }}
+              <ul class="rs-profile-topics" aria-label="Contact topics" data-aos="fade-up" data-aos-delay="800">
+                <li>Wholesale products</li>
+                <li>Custom production</li>
+                <li>Editorial corrections</li>
+              </ul>
+            {{ end }}
+          </div>
+
+          {{ if $isAbout }}
+            {{- $facts := slice
+              (dict "index" "01" "title" "Wholesale focus" "text" "Rosary beads, devotional jewelry, church supplies and religious gifts.")
+              (dict "index" "02" "title" "Supplier context" "text" "Maintained by the team behind CTOCO and Mecrt.")
+              (dict "index" "03" "title" "Editorial transparency" "text" "Sourcing standards and commercial relationships are disclosed.")
+            -}}
+            <div class="rs-profile-signals" aria-label="About RosarySupply">
+              {{ range $i, $fact := $facts }}
+                <div class="rs-profile-signal" data-aos="fade-up" data-aos-delay="{{ add 600 (mul $i 200) }}">
+                  <span>{{ $fact.index }}</span>
+                  <div>
+                    <strong>{{ $fact.title }}</strong>
+                    <p>{{ $fact.text }}</p>
+                  </div>
+                </div>
+              {{ end }}
+            </div>
+          {{ else if $isEditorial }}
+            {{- $facts := slice
+              (dict "index" "01" "title" "Attribution" "text" "Specifications trace back to product or verified supplier information.")
+              (dict "index" "02" "title" "Validation" "text" "Automated checks support consistency before publication.")
+              (dict "index" "03" "title" "Corrections" "text" "Errors are reviewed and updated against the source information.")
+            -}}
+            <div class="rs-profile-signals" aria-label="Editorial standards">
+              {{ range $i, $fact := $facts }}
+                <div class="rs-profile-signal" data-aos="fade-up" data-aos-delay="{{ add 600 (mul $i 200) }}">
+                  <span>{{ $fact.index }}</span>
+                  <div>
+                    <strong>{{ $fact.title }}</strong>
+                    <p>{{ $fact.text }}</p>
+                  </div>
+                </div>
+              {{ end }}
+            </div>
+          {{ end }}
+        </div>
+
+        <a class="rs-profile-scroll-cue" href="{{ if $isContact }}#contact-channels{{ else }}#profile-content{{ end }}" aria-label="Scroll to page content">
+          <span aria-hidden="true">↓</span>
+          Scroll
+        </a>
+      </div>
+    </header>
+
+    {{ if $isContact }}
+      <section class="rs-contact-page-section" id="contact-channels" aria-labelledby="contact-channels-heading">
+        <div class="rs-container">
+          <div class="rs-contact-page-heading" data-aos="fade-up">
+            <p class="rs-eyebrow">Direct contact</p>
+            <h2 id="contact-channels-heading">Choose the channel that works for you.</h2>
+            <p>Reach the supplier team directly for product sourcing, custom production and editorial corrections.</p>
+          </div>
+
+          <div class="rs-contact-page-layout">
+            <aside class="rs-inquiry-card" data-aos="fade-up">
+              <p class="rs-eyebrow">Inquiry details</p>
+              <h2>Help the team route your request.</h2>
+              <p>Send the details below so the team can identify the product, prepare a quotation and confirm the production route.</p>
+              <ul>
+                <li>Product name, reference or image</li>
+                <li>Estimated quantity</li>
+                <li>Destination country</li>
+                <li>Customization or packaging requirements</li>
+              </ul>
+            </aside>
+
+            <div class="rs-contact-page-methods">
+              <a
+                class="rs-contact-page-method"
+                href="https://wa.me/8615669529689?text=Hello%20RosarySupply%2C%20I%20would%20like%20to%20ask%20about%20a%20wholesale%20rosary%20or%20Catholic%20gift%20product.%0A%0AProduct%20or%20category%3A%0AEstimated%20quantity%3A%0ADestination%20country%3A%0ACustomization%20or%20packaging%20requirements%3A"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-aos="fade-up"
+                data-aos-delay="0">
+                <span class="rs-contact-icon rs-contact-icon-whatsapp" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M12 3.25a8.25 8.25 0 0 0-7.08 12.5L3.8 20.2l4.57-1.1A8.25 8.25 0 1 0 12 3.25Z"></path>
+                    <path class="whatsapp-phone" d="M8.35 7.55c.32-.32.64-.25.84-.24.2 0 .42.02.57.38l.78 1.9c.12.3.07.52-.1.74l-.57.7c-.17.2-.14.4-.02.61.67 1.18 1.66 2.15 2.86 2.8.22.12.41.13.6-.07l.76-.88c.2-.23.45-.28.73-.16l1.81.86c.3.14.4.34.36.62-.08.6-.43 1.35-.92 1.72-.48.37-1.12.58-1.84.45-1.1-.2-2.59-.77-4.27-2.23-1.4-1.22-2.42-2.66-2.76-3.79-.36-1.2-.04-2.5.57-3.36Z"></path>
+                  </svg>
+                </span>
+                <span class="rs-contact-page-method-copy">
+                  <strong>WhatsApp</strong>
+                  <small dir="ltr">+86 156 6952 9689</small>
+                  <p>Send product references, quantity, destination country and customization requirements.</p>
+                </span>
+                <span class="rs-contact-page-method-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <details class="rs-contact-page-wechat" data-aos="fade-up" data-aos-delay="200">
+                <summary class="rs-contact-page-method">
+                  <span class="rs-contact-icon rs-contact-icon-wechat" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path d="M10.15 4.1c-4.2 0-7.6 2.77-7.6 6.2 0 1.9 1.05 3.6 2.7 4.73l-.7 2.27 2.65-1.32c.91.34 1.9.52 2.95.52.3 0 .59-.02.87-.05a5.9 5.9 0 0 1-.38-2.06c0-3.42 3.08-6.2 6.9-6.2h.11C16.62 5.8 13.72 4.1 10.15 4.1Zm-2.6 4.5a.91.91 0 1 1 0-1.82.91.91 0 0 1 0 1.82Zm5.2 0a.91.91 0 1 1 0-1.82.91.91 0 0 1 0 1.82Z"></path>
+                      <path d="M21.45 14.4c0-2.78-2.78-5.03-6.2-5.03s-6.2 2.25-6.2 5.03 2.78 5.03 6.2 5.03c.86 0 1.68-.14 2.42-.4l2.16 1.08-.57-1.86c1.34-.92 2.19-2.3 2.19-3.85Zm-8.24-.9a.77.77 0 1 1 0-1.54.77.77 0 0 1 0 1.54Zm4.08 0a.77.77 0 1 1 0-1.54.77.77 0 0 1 0 1.54Z"></path>
+                      <circle class="wechat-eye" cx="7.55" cy="7.69" r="0.62"></circle>
+                      <circle class="wechat-eye" cx="12.75" cy="7.69" r="0.62"></circle>
+                      <circle class="wechat-eye" cx="13.21" cy="12.73" r="0.52"></circle>
+                      <circle class="wechat-eye" cx="17.29" cy="12.73" r="0.52"></circle>
+                    </svg>
+                  </span>
+                  <span class="rs-contact-page-method-copy">
+                    <strong>WeChat</strong>
+                    <small dir="ltr">rosarystore</small>
+                    <p>Scan the WeChat QR code or search the account name.</p>
+                  </span>
+                  <span class="rs-contact-page-method-arrow rs-contact-page-method-qr-label">QR</span>
+                </summary>
+                <div class="rs-contact-page-qr">
+                  <img
+                    src="{{ "images/wechat-rosarystore.jpg" | relURL }}"
+                    alt="WeChat QR code for rosarystore"
+                    width="200"
+                    height="200"
+                    loading="lazy"
+                    decoding="async">
+                  <p>Scan the QR code or search <strong>rosarystore</strong>.</p>
+                </div>
+              </details>
+
+              <a class="rs-contact-page-method" href="mailto:v@mecrt.com" data-aos="fade-up" data-aos-delay="400">
+                <span class="rs-contact-icon rs-contact-icon-email" aria-hidden="true">@</span>
+                <span class="rs-contact-page-method-copy">
+                  <strong>Email</strong>
+                  <small dir="ltr">v@mecrt.com</small>
+                  <p>Send specifications, quantities or editorial correction details by email.</p>
+                </span>
+                <span class="rs-contact-page-method-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="rs-profile-routing" id="contact-routing" aria-labelledby="contact-routing-heading">
+        <div class="rs-container rs-profile-routing-grid">
+          <div class="rs-profile-routing-heading" data-aos="fade-up">
+            <p class="rs-eyebrow">Inquiry routing</p>
+            <h2 id="contact-routing-heading">Contact the right team.</h2>
+            <p>Product quotations, custom manufacturing and editorial corrections are handled through different specialist teams.</p>
+          </div>
           <div class="rs-prose">{{ .Content }}</div>
         </div>
-      </div>
-    </section>
+      </section>
+    {{ else }}
+      <section class="rs-profile-content" id="profile-content">
+        <div class="rs-container">
+          <div class="rs-profile-layout">
+            <aside class="rs-profile-aside">
+              {{ if $hasToc }}
+                <nav class="rs-toc rs-profile-toc" aria-label="On this page" data-aos="fade-up">
+                  <p>On this page</p>
+                  {{ $toc | safeHTML }}
+                </nav>
+              {{ end }}
+
+              <div class="rs-aside-card rs-profile-aside-card" data-aos="fade-up" data-aos-delay="200">
+                {{ if $isEditorial }}
+                  <p class="rs-eyebrow">About RosarySupply</p>
+                  <h2>Understand who publishes the library and why it exists.</h2>
+                  <a href="{{ "about/" | relURL }}">About RosarySupply <span aria-hidden="true">↗</span></a>
+                {{ else }}
+                  <p class="rs-eyebrow">Editorial standards</p>
+                  <h2>See how product facts, automation and commercial links are handled.</h2>
+                  <a href="{{ "editorial-policy/" | relURL }}">Read our standards <span aria-hidden="true">↗</span></a>
+                {{ end }}
+              </div>
+            </aside>
+
+            <div class="rs-profile-main">
+              <div class="rs-profile-section-heading" data-aos="fade-up">
+                {{ if $isEditorial }}
+                  <p class="rs-eyebrow">How we work</p>
+                  <h2>Standards applied before and after publication.</h2>
+                {{ else }}
+                  <p class="rs-eyebrow">Inside RosarySupply</p>
+                  <h2>A sourcing library built around buyer questions.</h2>
+                {{ end }}
+              </div>
+              <div class="rs-prose">{{ .Content }}</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    {{ end }}
   </div>
 {{ end }}

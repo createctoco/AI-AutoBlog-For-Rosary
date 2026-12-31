@@ -4,6 +4,7 @@ seoTitle: "Contact RosarySupply"
 description: "Use these contact routes for wholesale product questions, samples, customization requests, and RosarySupply editorial corrections."
 eyebrow: "Contact"
 layout: "profile"
+profileType: "contact"
 date: 2026-12-26T00:00:00+08:00
 lastmod: 2026-12-26
 ---

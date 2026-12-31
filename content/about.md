@@ -4,6 +4,7 @@ seoTitle: "About RosarySupply"
 description: "Learn who publishes RosarySupply, what the sourcing library covers, and how supplier relationships are handled."
 eyebrow: "About the guide"
 layout: "profile"
+profileType: "about"
 date: 2026-12-26T00:00:00+08:00
 lastmod: 2026-12-26
 ---
